@@ -1,5 +1,21 @@
 [
     {
+        "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+        "date": "Sun, 29 Nov 2026 10:16:42 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+        "source": "BleepingComputer",
+        "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+        "cve": []
+    },
+    {
+        "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+        "date": "Sun, 29 Nov 2026 09:20:29 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+        "source": "BleepingComputer",
+        "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. ",
+        "cve": []
+    },
+    {
         "title": "College Board confirms data breach after unauthorized password changes",
         "date": "Sat, 28 Nov 2026 12:45:59 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
@@ -61,22 +77,6 @@
         "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
         "source": "BleepingComputer",
         "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, ident",
-        "cve": []
-    },
-    {
-        "title": "Microsoft removes WSUS server role in Windows Server 2028",
-        "date": "Fri, 27 Nov 2026 06:18:36 -0500",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-        "source": "BleepingComputer",
-        "summary": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-        "cve": []
-    },
-    {
-        "title": "Drupal warns of new site takeover flaw exploited in attacks",
-        "date": "Fri, 27 Nov 2026 05:10:15 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-        "source": "BleepingComputer",
-        "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
         "cve": []
     },
     {
@@ -160,6 +160,22 @@
         "cve": []
     },
     {
+        "title": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack",
+        "date": "Sun, 29 Nov 2026 16:47:04 +0000",
+        "url": "https://cybersecuritynews.com/new-balance-japan-data-breach/",
+        "source": "CyberSecurityNews",
+        "summary": "New Balance Japan says up to 3.74 million customer records from its official online store were exposed after an attacker gained unauthorized access to KARTE, a service run by Japanese software company",
+        "cve": []
+    },
+    {
+        "title": "SAT Provider College Board Hacked, Exposing User Data and Triggering Password Resets",
+        "date": "Sun, 29 Nov 2026 11:07:42 +0000",
+        "url": "https://cybersecuritynews.com/sat-provider-college-board-hacked/",
+        "source": "CyberSecurityNews",
+        "summary": "College Board, the nonprofit that administers the SAT, disclosed a cyberattack that exposed users’ names and email addresses and allowed hackers to initiate password resets for some accounts. The atta",
+        "cve": []
+    },
+    {
         "title": "Hackers Breach pCloud Pass, Expose User Emails, Then Trigger Login Alerts Despite 2FA",
         "date": "Sun, 29 Nov 2026 02:23:36 +0000",
         "url": "https://cybersecuritynews.com/pcloud-pass-sent-login-alerts/",
@@ -221,22 +237,6 @@
         "url": "https://cybersecuritynews.com/new-sys010-malware/",
         "source": "CyberSecurityNews",
         "summary": "Fake Facebook ads offering free animated Windows wallpapers are spreading SYS010, an information stealer that targets Meta Business accounts and webmail. The download delivers a working wallpaper app,",
-        "cve": []
-    },
-    {
-        "title": "Hackers Use Hidden Chrome Extension to Read Gmail Messages Without Stealing Passwords",
-        "date": "Fri, 27 Nov 2026 12:19:36 +0000",
-        "url": "https://cybersecuritynews.com/hackers-use-hidden-chrome-extension/",
-        "source": "CyberSecurityNews",
-        "summary": "Hackers using Remus Stealer can read unread Gmail messages without stealing the victim’s Google password. The Windows malware installs a Chrome extension disguised as Google Sheets, then uses the Gmai",
-        "cve": []
-    },
-    {
-        "title": "Black Friday or Black Fraud Day? 7 Cyber Traps to Watch Out for Before You Click ‘Buy’",
-        "date": "Fri, 27 Nov 2026 09:28:51 +0000",
-        "url": "https://cybersecuritynews.com/black-friday-or-black-fraud-day/",
-        "source": "CyberSecurityNews",
-        "summary": "Black Friday 2026 has arrived, bringing massive discounts, exclusive offers, and limited-time deals across e-commerce platforms worldwide. However, behind the excitement of discounted smartphones, lap",
         "cve": []
     },
     {
