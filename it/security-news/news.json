@@ -160,6 +160,14 @@
         "cve": []
     },
     {
+        "title": "Hackers Breach pCloud Pass, Expose User Emails, Then Trigger Login Alerts Despite 2FA",
+        "date": "Sun, 29 Nov 2026 02:23:36 +0000",
+        "url": "https://cybersecuritynews.com/pcloud-pass-sent-login-alerts/",
+        "source": "CyberSecurityNews",
+        "summary": "pCloud says a cyberattack on its pCloud Pass password manager exposed a small number of user email addresses and led to login attempts that triggered automatic security alerts. Some users reported get",
+        "cve": []
+    },
+    {
         "title": "Critical Erlang/OTP Flaw Could Let Hackers Impersonate TLS Servers and Intercept Encrypted Traffic",
         "date": "Sat, 28 Nov 2026 10:09:43 +0000",
         "url": "https://cybersecuritynews.com/critical-erlang-otp-flaw/",
@@ -229,14 +237,6 @@
         "url": "https://cybersecuritynews.com/black-friday-or-black-fraud-day/",
         "source": "CyberSecurityNews",
         "summary": "Black Friday 2026 has arrived, bringing massive discounts, exclusive offers, and limited-time deals across e-commerce platforms worldwide. However, behind the excitement of discounted smartphones, lap",
-        "cve": []
-    },
-    {
-        "title": "3,089 Telegram Job Posts Uncovered in Suspected Spy Recruitment Campaigns",
-        "date": "Fri, 27 Nov 2026 09:22:53 +0000",
-        "url": "https://cybersecuritynews.com/telegram-job-posts/",
-        "source": "CyberSecurityNews",
-        "summary": "A Telegram account offered readers in a Hebrew-language sports group 1,500 shekels for one night’s work. The same ad appeared at precisely 9:43:01 p.m. on 51 days. The account later promoted what look",
         "cve": []
     },
     {
