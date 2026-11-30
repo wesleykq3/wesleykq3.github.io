@@ -160,6 +160,14 @@
         "cve": []
     },
     {
+        "title": "Weekly Cybersecurity Newsletter: U.S. Air Force Cloud Breach, SAP Security Incident, 1Password Breach, and More",
+        "date": "Mon, 30 Nov 2026 02:43:55 +0000",
+        "url": "https://cybersecuritynews.com/weekly-cybersecurity-newsletter-nov-2/",
+        "source": "CyberSecurityNews",
+        "summary": "An intrusion into the U.S. Air Force’s Cloud One platform, SAP confirmed a security incident amid reports of unauthorized GitHub activity, and 1Password disclosed the theft of customer account records",
+        "cve": []
+    },
+    {
         "title": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack",
         "date": "Sun, 29 Nov 2026 16:47:04 +0000",
         "url": "https://cybersecuritynews.com/new-balance-japan-data-breach/",
@@ -200,6 +208,14 @@
         "cve": []
     },
     {
+        "title": "Qualified E-Signature Certified a Plaintext Leak: 830-Page GDPR Export Exposes 905,672 Characters Under 1,044 Black Bars",
+        "date": "Sat, 28 Nov 2026 08:18:09 +0000",
+        "url": "https://cybersecuritynews.com/qualified-e-signature-certified-a-plaintext-leak-830-page-gdpr-export-exposes-905672-characters-under-1044-black-bars/",
+        "source": "CyberSecurityNews",
+        "summary": "A Qualified Electronic Signature (QES) validates cleanly on an 830-page GDPR Article 15 export whose 1,044 black redaction bars hide nothing. Running pdftotext or pressing Ctrl+A recovers 905,672 char",
+        "cve": []
+    },
+    {
         "title": "Telegram Warns iPhone Users Are Being Hacked on a Massive Scale; Just Visiting a Website Could Be Enough",
         "date": "Sat, 28 Nov 2026 04:48:49 +0000",
         "url": "https://cybersecuritynews.com/iphone-users-are-being-hacked/",
@@ -221,22 +237,6 @@
         "url": "https://cybersecuritynews.com/nfs2root-linux-vulnerability/",
         "source": "CyberSecurityNews",
         "summary": "A critical Linux kernel flaw called NFS2ROOT could let an attacker take full control of an unpatched Network File System (NFS) server without logging in. The vulnerability, tracked as CVE-2026-99362, ",
-        "cve": []
-    },
-    {
-        "title": "Hackers Break Into U.S. Air Force Cloud Platform Used to Manage Military Operations and Data",
-        "date": "Fri, 27 Nov 2026 14:01:11 +0000",
-        "url": "https://cybersecuritynews.com/hackers-break-u-s-air-force-cloud/",
-        "source": "CyberSecurityNews",
-        "summary": "Hackers broke into Cloud One, the U.S. Air Force’s main cloud computing platform, putting sensitive military, personnel, and logistics data at risk. Three people familiar with the breach told Reuters ",
-        "cve": []
-    },
-    {
-        "title": "New SYS010 Malware Uses Fake Facebook Ads to Steal Meta Business Accounts and Gmail Data",
-        "date": "Fri, 27 Nov 2026 12:29:38 +0000",
-        "url": "https://cybersecuritynews.com/new-sys010-malware/",
-        "source": "CyberSecurityNews",
-        "summary": "Fake Facebook ads offering free animated Windows wallpapers are spreading SYS010, an information stealer that targets Meta Business accounts and webmail. The download delivers a working wallpaper app,",
         "cve": []
     },
     {
