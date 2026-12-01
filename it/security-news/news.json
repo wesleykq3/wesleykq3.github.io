@@ -1,82 +1,154 @@
 [
     {
-        "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-        "date": "Sun, 29 Nov 2026 10:16:42 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+        "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+        "date": "Mon, 30 Nov 2026 18:16:29 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
         "source": "BleepingComputer",
-        "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+        "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) co",
         "cve": []
     },
     {
-        "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-        "date": "Sun, 29 Nov 2026 09:20:29 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+        "title": "Turnitin confirms student data exposed in education platform breach",
+        "date": "Mon, 30 Nov 2026 16:26:26 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
         "source": "BleepingComputer",
-        "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. ",
+        "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [.",
         "cve": []
     },
     {
-        "title": "College Board confirms data breach after unauthorized password changes",
-        "date": "Sat, 28 Nov 2026 12:45:59 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+        "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+        "date": "Mon, 30 Nov 2026 15:18:59 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
         "source": "BleepingComputer",
-        "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registra",
+        "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
         "cve": []
     },
     {
-        "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-        "date": "Sat, 28 Nov 2026 10:32:49 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+        "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+        "date": "Mon, 30 Nov 2026 11:20:14 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
         "source": "BleepingComputer",
-        "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+        "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
         "cve": []
     },
     {
-        "title": "pCloud confirms password manager hack after suspicious login alerts",
-        "date": "Fri, 27 Nov 2026 14:26:04 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+        "title": "AI agents can cut security corners—and you wouldn’t even notice",
+        "date": "Mon, 30 Nov 2026 10:01:11 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
         "source": "BleepingComputer",
-        "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
+        "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why",
         "cve": []
     },
     {
-        "title": "New Boston Scientific data breach exposes personal, medical info",
-        "date": "Fri, 27 Nov 2026 13:57:42 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+        "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+        "date": "Mon, 30 Nov 2026 08:08:08 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
         "source": "BleepingComputer",
-        "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
+        "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
         "cve": []
     },
     {
-        "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-        "date": "Fri, 27 Nov 2026 12:06:13 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+        "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+        "date": "Mon, 30 Nov 2026 07:39:54 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
         "source": "BleepingComputer",
-        "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable ",
+        "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
         "cve": []
     },
     {
-        "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-        "date": "Fri, 27 Nov 2026 10:09:40 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+        "title": "Com group leader gets 14.5 years for blackmailing young girls",
+        "date": "Mon, 30 Nov 2026 06:24:10 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
         "source": "BleepingComputer",
-        "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Departm",
+        "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of youn",
         "cve": []
     },
     {
-        "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-        "date": "Fri, 27 Nov 2026 10:00:10 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
+        "title": "RuneScape dev discloses breach, warns players to change passwords",
+        "date": "Mon, 30 Nov 2026 05:10:14 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
         "source": "BleepingComputer",
-        "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, ",
+        "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
         "cve": []
     },
     {
-        "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-        "date": "Fri, 27 Nov 2026 09:22:06 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
+        "title": "easyDNS data breach exposes customer personal info, AWS keys",
+        "date": "Mon, 30 Nov 2026 03:53:56 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
         "source": "BleepingComputer",
-        "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, ident",
+        "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+        "cve": []
+    },
+    {
+        "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+        "date": "Mon, 30 Nov 2026 23:23:41 +0530",
+        "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+        "source": "The Hacker News",
+        "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produc",
+        "cve": []
+    },
+    {
+        "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+        "date": "Mon, 30 Nov 2026 22:08:52 +0530",
+        "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+        "source": "The Hacker News",
+        "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said t",
+        "cve": []
+    },
+    {
+        "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+        "date": "Mon, 30 Nov 2026 21:32:56 +0530",
+        "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+        "source": "The Hacker News",
+        "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service.\n\nThe ",
+        "cve": []
+    },
+    {
+        "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+        "date": "Mon, 30 Nov 2026 20:46:38 +0530",
+        "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+        "source": "The Hacker News",
+        "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted develop",
+        "cve": []
+    },
+    {
+        "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+        "date": "Mon, 30 Nov 2026 17:53:02 +0530",
+        "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+        "source": "The Hacker News",
+        "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plug",
+        "cve": []
+    },
+    {
+        "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+        "date": "Mon, 30 Nov 2026 17:34:14 +0530",
+        "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+        "source": "The Hacker News",
+        "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately",
+        "cve": []
+    },
+    {
+        "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+        "date": "Mon, 30 Nov 2026 16:13:14 +0530",
+        "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+        "source": "The Hacker News",
+        "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the met",
+        "cve": []
+    },
+    {
+        "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+        "date": "Mon, 30 Nov 2026 14:21:11 +0530",
+        "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+        "source": "The Hacker News",
+        "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territor",
+        "cve": []
+    },
+    {
+        "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+        "date": "Mon, 30 Nov 2026 11:16:07 +0530",
+        "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+        "source": "The Hacker News",
+        "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercep",
         "cve": []
     },
     {
@@ -88,155 +160,83 @@
         "cve": []
     },
     {
-        "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-        "date": "Fri, 27 Nov 2026 22:06:11 +0530",
-        "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-        "source": "The Hacker News",
-        "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea def",
-        "cve": []
-    },
-    {
-        "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-        "date": "Fri, 27 Nov 2026 17:19:34 +0530",
-        "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-        "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT.\n\nThe intrus",
-        "cve": []
-    },
-    {
-        "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-        "date": "Fri, 27 Nov 2026 16:02:18 +0530",
-        "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-        "source": "The Hacker News",
-        "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in ",
-        "cve": []
-    },
-    {
-        "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-        "date": "Fri, 27 Nov 2026 14:59:30 +0530",
-        "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-        "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website.\n\n\"Evid",
-        "cve": []
-    },
-    {
-        "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-        "date": "Fri, 27 Nov 2026 11:34:20 +0530",
-        "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-        "source": "The Hacker News",
-        "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yeste",
-        "cve": []
-    },
-    {
-        "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-        "date": "Fri, 27 Nov 2026 11:18:20 +0530",
-        "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-        "source": "The Hacker News",
-        "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution.\n\nThe proof-of-concept (PoC) exploit,",
-        "cve": []
-    },
-    {
-        "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-        "date": "Fri, 27 Nov 2026 01:09:57 +0530",
-        "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-        "source": "The Hacker News",
-        "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way yo",
-        "cve": []
-    },
-    {
-        "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-        "date": "Thu, 26 Nov 2026 20:43:41 +0530",
-        "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-        "source": "The Hacker News",
-        "summary": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges ",
-        "cve": []
-    },
-    {
-        "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-        "date": "Thu, 26 Nov 2026 16:27:55 +0530",
-        "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-        "source": "The Hacker News",
-        "summary": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that secu",
-        "cve": []
-    },
-    {
-        "title": "Weekly Cybersecurity Newsletter: U.S. Air Force Cloud Breach, SAP Security Incident, 1Password Breach, and More",
-        "date": "Mon, 30 Nov 2026 02:43:55 +0000",
-        "url": "https://cybersecuritynews.com/weekly-cybersecurity-newsletter-nov-2/",
+        "title": "Google Confirms Account Suspension Error, Expands SMS Verification",
+        "date": "Mon, 30 Nov 2026 16:30:26 +0000",
+        "url": "https://cybersecuritynews.com/google-confirms-account-suspension-error/",
         "source": "CyberSecurityNews",
-        "summary": "An intrusion into the U.S. Air Force’s Cloud One platform, SAP confirmed a security incident amid reports of unauthorized GitHub activity, and 1Password disclosed the theft of customer account records",
+        "summary": "Google is expanding SMS verification for temporarily suspended Google accounts after its automated security systems wrongly locked out a user. In a statement on X, the company said the suspension of N",
         "cve": []
     },
     {
-        "title": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack",
-        "date": "Sun, 29 Nov 2026 16:47:04 +0000",
-        "url": "https://cybersecuritynews.com/new-balance-japan-data-breach/",
+        "title": "Hackers Started to Sell Fully Configured ARTEX AI Penetration Testing Platform as a Service",
+        "date": "Mon, 30 Nov 2026 16:00:36 +0000",
+        "url": "https://cybersecuritynews.com/artex-ai-sold-as-service/",
         "source": "CyberSecurityNews",
-        "summary": "New Balance Japan says up to 3.74 million customer records from its official online store were exposed after an attacker gained unauthorized access to KARTE, a service run by Japanese software company",
+        "summary": "A forum user known as “Djon” is advertising a $250 service to install and configure ARTEX, a self-hosted AI penetration testing platform, on customers’ servers. The offer, flagged by Dark Web Informer",
         "cve": []
     },
     {
-        "title": "SAT Provider College Board Hacked, Exposing User Data and Triggering Password Resets",
-        "date": "Sun, 29 Nov 2026 11:07:42 +0000",
-        "url": "https://cybersecuritynews.com/sat-provider-college-board-hacked/",
+        "title": "Hackers Could Exploit Critical RabbitMQ Flaw to Gain Admin Access, Then Read or Modify Messages",
+        "date": "Mon, 30 Nov 2026 15:58:38 +0000",
+        "url": "https://cybersecuritynews.com/hackers-exploit-critical-rabbitmq-flaw/",
         "source": "CyberSecurityNews",
-        "summary": "College Board, the nonprofit that administers the SAT, disclosed a cyberattack that exposed users’ names and email addresses and allowed hackers to initiate password resets for some accounts. The atta",
+        "summary": "A critical RabbitMQ vulnerability could let attackers gain administrator access without signing in, then read, forge, or delete messages on affected brokers. The flaw affects certain deployments that ",
         "cve": []
     },
     {
-        "title": "Hackers Breach pCloud Pass, Expose User Emails, Then Trigger Login Alerts Despite 2FA",
-        "date": "Sun, 29 Nov 2026 02:23:36 +0000",
-        "url": "https://cybersecuritynews.com/pcloud-pass-sent-login-alerts/",
+        "title": "Hackers Advertise One-Click Google Account Hijacks and Windows Zero-Days on Dark Web",
+        "date": "Mon, 30 Nov 2026 14:35:16 +0000",
+        "url": "https://cybersecuritynews.com/one-click-google-account/",
         "source": "CyberSecurityNews",
-        "summary": "pCloud says a cyberattack on its pCloud Pass password manager exposed a small number of user email addresses and led to login attempts that triggered automatic security alerts. Some users reported get",
+        "summary": "An underground seller claims a single click on a link hosted on a legitimate Google domain is enough to hijack a Google account. Other sellers are advertising purported Windows zero-days, including a ",
         "cve": []
     },
     {
-        "title": "Critical Erlang/OTP Flaw Could Let Hackers Impersonate TLS Servers and Intercept Encrypted Traffic",
-        "date": "Sat, 28 Nov 2026 10:09:43 +0000",
-        "url": "https://cybersecuritynews.com/critical-erlang-otp-flaw/",
+        "title": "8,105 Hosts Running Autonomous AI Hacking Frameworks to Attack Business Worldwide",
+        "date": "Mon, 30 Nov 2026 13:58:26 +0000",
+        "url": "https://cybersecuritynews.com/autonomous-ai-hacking-frameworks/",
         "source": "CyberSecurityNews",
-        "summary": "A critical Erlang/OTP flaw, CVE-2026-124286 (CVSS 9.1), disclosed on November 24, 2026, allows attackers to impersonate trusted servers and intercept or modify TLS-protected traffic. The flaw affects ",
+        "summary": "Researchers tracked 10,848 services running autonomous AI hacking frameworks across 8,105 hosts worldwide in a November 24 snapshot. The study separately examined evidence from 128 AI-assisted intrusi",
         "cve": []
     },
     {
-        "title": "Kenya eCitizen Data Breach – Hackers Reportedly Leak Identity Records of 32 Million Kenyans",
-        "date": "Sat, 28 Nov 2026 09:14:31 +0000",
-        "url": "https://cybersecuritynews.com/kenya-ecitizen-data-breach/",
+        "title": "Hackers Build 818 Fake Bank Websites to Trick Customers Into Giving Up Their Passwords",
+        "date": "Mon, 30 Nov 2026 12:56:49 +0000",
+        "url": "https://cybersecuritynews.com/hackers-build-818-fake-bank-websites/",
         "source": "CyberSecurityNews",
-        "summary": "Hackers have reportedly begun publishing identity records from Kenya’s eCitizen platform on the dark web. Nation’s review of the leaked eCitizen files found that the attackers had accessed data on 32,",
+        "summary": "A phishing operation built 818 fake bank websites to steal online banking passwords from customers of more than 170 U.S. banks and credit unions. Many of the sites copied regional and community lender",
         "cve": []
     },
     {
-        "title": "Qualified E-Signature Certified a Plaintext Leak: 830-Page GDPR Export Exposes 905,672 Characters Under 1,044 Black Bars",
-        "date": "Sat, 28 Nov 2026 08:18:09 +0000",
-        "url": "https://cybersecuritynews.com/qualified-e-signature-certified-a-plaintext-leak-830-page-gdpr-export-exposes-905672-characters-under-1044-black-bars/",
+        "title": "OpenAI Unveils Daybreak Plugin to Discover Complex Vulnerabilities and Apply Fixes",
+        "date": "Mon, 30 Nov 2026 12:46:03 +0000",
+        "url": "https://cybersecuritynews.com/openai-unveils-daybreak-plugin/",
         "source": "CyberSecurityNews",
-        "summary": "A Qualified Electronic Signature (QES) validates cleanly on an 830-page GDPR Article 15 export whose 1,044 black redaction bars hide nothing. Running pdftotext or pressing Ctrl+A recovers 905,672 char",
+        "summary": "OpenAI has unveiled its Daybreak plugin for Codex, giving security teams a single place to scan code, investigate complex vulnerabilities, and review proposed fixes. The plugin can bring findings from",
         "cve": []
     },
     {
-        "title": "Telegram Warns iPhone Users Are Being Hacked on a Massive Scale; Just Visiting a Website Could Be Enough",
-        "date": "Sat, 28 Nov 2026 04:48:49 +0000",
-        "url": "https://cybersecuritynews.com/iphone-users-are-being-hacked/",
+        "title": "Hackers Target Ukrainian Government With Fake Military Documents to Install Spy Malware",
+        "date": "Mon, 30 Nov 2026 12:03:20 +0000",
+        "url": "https://cybersecuritynews.com/hackers-target-ukrainian-government/",
         "source": "CyberSecurityNews",
-        "summary": "Telegram is sending security alerts to iPhone users running older versions of iOS, CEO Pavel Durov said on November 27. In a post on X, Durov said iPhone users were being hacked “on a massive scale” a",
+        "summary": "Hackers targeted Ukrainian government officials with a fake military funding letter designed to install spy malware on Windows computers. The email looked like a forwarded message about reallocating t",
         "cve": []
     },
     {
-        "title": "Hackers Set Freezer Controls to 100°C, Then Lock Technicians Out of the System",
-        "date": "Fri, 27 Nov 2026 14:52:38 +0000",
-        "url": "https://cybersecuritynews.com/freezer-control-cyberattack/",
+        "title": "Ransomware Hackers Use AI Assistant to Target Hospitals and Schools, Steal Data and Lock Files",
+        "date": "Mon, 30 Nov 2026 11:21:29 +0000",
+        "url": "https://cybersecuritynews.com/ransomware-hackers-use-ai-assistant/",
         "source": "CyberSecurityNews",
-        "summary": "Hackers changed a freezer chamber’s temperature setting to 100°C at Salamerija Alpija, a meat processing plant in Tolmin, Slovenia. When a service technician tried to sign in to the cooling control sy",
+        "summary": "A Rhysida ransomware affiliate used an open-source AI coding assistant to help run attacks against healthcare and education organizations, according to a November 29 report. Records from an exposed se",
         "cve": []
     },
     {
-        "title": "12-Year-Old NFS2ROOT Linux Flaw Let Hackers Take Full Control of Servers Without a Password",
-        "date": "Fri, 27 Nov 2026 14:48:39 +0000",
-        "url": "https://cybersecuritynews.com/nfs2root-linux-vulnerability/",
+        "title": "GrapheneOS Holds Off on Pixel 11 Support as Google Adopts Post-Quantum Boot Signatures",
+        "date": "Mon, 30 Nov 2026 09:26:34 +0000",
+        "url": "https://cybersecuritynews.com/grapheneos-holds-off-on-pixel-11-support/",
         "source": "CyberSecurityNews",
-        "summary": "A critical Linux kernel flaw called NFS2ROOT could let an attacker take full control of an unpatched Network File System (NFS) server without logging in. The vulnerability, tracked as CVE-2026-99362, ",
+        "summary": "GrapheneOS has not released official builds for the Google Pixel 11 series, even after a November Android update restored a key security feature the project requires. Google launched the phones with p",
         "cve": []
     },
     {
@@ -320,83 +320,83 @@
         "cve": []
     },
     {
-        "title": "pCloud Pass Hit by Cyberattack, Exposing User Emails and Triggering Suspicious Login Alerts",
-        "date": "Sat, 28 Nov 2026 08:44:39 +0000",
-        "url": "https://gbhackers.com/pcloud-pass-hit-by-cyberattack/",
+        "title": "Hackers Offer Bundles of Alleged WordPress Plugin Zero-Days on Underground Markets",
+        "date": "Mon, 30 Nov 2026 12:01:27 +0000",
+        "url": "https://gbhackers.com/wordpress-zero-days/",
         "source": "GBHackers",
-        "summary": "pCloud has confirmed a cyberattack on its pCloud Pass password manager service. The attack exposed a small number of user email addresses and produced automated &#8220;You connected a new device&#8221",
+        "summary": "WordPress appeared in 15% of the zero-day ads recorded between January and October 2026. Only Microsoft ranked higher, with 32% of listings. Nearly all of the WordPress ads targeted third-party plugin",
         "cve": []
     },
     {
-        "title": "Boston Scientific Data Breach – Hackers Steal Personal Information via Voice Phishing Attack",
-        "date": "Sat, 28 Nov 2026 08:30:03 +0000",
-        "url": "https://gbhackers.com/boston-scientific-data-breach/",
+        "title": "GrapheneOS Delays Google Pixel 11 Support Over Missing Hardware Security Protection",
+        "date": "Mon, 30 Nov 2026 11:30:59 +0000",
+        "url": "https://gbhackers.com/grapheneos-delays-google-pixel-11-support/",
         "source": "GBHackers",
-        "summary": "Boston Scientific has confirmed that a voice phishing (vishing) intrusion exposed personal and medical-related data from its cloud-based IT business applications. The medical technology company began ",
+        "summary": "GrapheneOS has put Google Pixel 11 support on the back burner, saying the phone launched without support for Arm’s Memory Tagging Extension. The security-focused Android project also raised a separate",
         "cve": []
     },
     {
-        "title": "Hong Kong’s Octopus Payment System Hit by Cyberattack, Exposing Data of Nearly 30,000 Customers and Merchants",
-        "date": "Sat, 28 Nov 2026 08:21:54 +0000",
-        "url": "https://gbhackers.com/hong-kongs-octopus-payment-system-cyberattack/",
+        "title": "OpenAI Daybreak Plugin Automates Security Scanning and Vulnerability Remediation",
+        "date": "Mon, 30 Nov 2026 10:59:33 +0000",
+        "url": "https://gbhackers.com/openai-daybreak-plugin-automates-security-scanning/",
         "source": "GBHackers",
-        "summary": "Octopus Cards Limited, the Hong Kong smart-card and payments operator, has confirmed a cyberattack that exfiltrated personal data tied to about 7,500 individual customers and contact records for rough",
+        "summary": "OpenAI’s Daybreak plugin brings automated code scanning, vulnerability triage, and patch preparation into Codex. Application security teams can monitor changes across connected repositories, investiga",
         "cve": []
     },
     {
-        "title": "Hackers Set Freezer Controls to 100°C, Then Lock Technicians Out of the System",
-        "date": "Sat, 28 Nov 2026 08:13:10 +0000",
-        "url": "https://gbhackers.com/hackers-set-freezer-controls-to-100c/",
+        "title": "Hackers Hijack Exposed AI Coding Agents, Then Collect 77 Credentials From Compromised Systems",
+        "date": "Mon, 30 Nov 2026 09:58:33 +0000",
+        "url": "https://gbhackers.com/ai-coding-agents/",
         "source": "GBHackers",
-        "summary": "Attackers compromised the remote cold-chain management platform of Salamerija Alpija, a meat-processing plant run by the Tolmin Agricultural Cooperative in Slovenia. They pushed freezer chamber setpoi",
+        "summary": "Attackers are now hijacking AI coding agents that were left open on the internet. In one case, they redirected an agent to a fake model server and harvested 77 credentials from the machines behind it.",
         "cve": []
     },
     {
-        "title": "12-Year-Old Linux Kernel Flaw Allows Hackers to Take Over Servers Without Passwords",
-        "date": "Sat, 28 Nov 2026 08:07:22 +0000",
-        "url": "https://gbhackers.com/12-year-old-linux-kernel-flaw/",
+        "title": "Jagex Security Breach Exposes RuneScape Player Accounts to Credential Theft Risks",
+        "date": "Mon, 30 Nov 2026 09:18:45 +0000",
+        "url": "https://gbhackers.com/jagex-security-breach/",
         "source": "GBHackers",
-        "summary": "A pre-authentication heap overflow in the Linux kernel&#8217;s in-kernel NFS server, nfsd, went undetected for 12 years. Tracked as CVE-2026-99362 and dubbed NFS2ROOT, it carries a CVSS 3.1 score of 9",
+        "summary": "Jagex disclosed unauthorized access to some of its systems on November 28, 2026, warning that attackers may have accessed RuneScape players’ email addresses, password hashes, and authenticator token i",
         "cve": []
     },
     {
-        "title": "Telegram Warns iPhone Users of Widespread Cyberattacks Exploiting Outdated iOS Versions",
-        "date": "Sat, 28 Nov 2026 07:52:32 +0000",
-        "url": "https://gbhackers.com/telegram-warns-iphone-users-cyberattacks/",
+        "title": "Critical RabbitMQ Vulnerability Lets Hackers Gain Admin Access Without Authentication",
+        "date": "Mon, 30 Nov 2026 09:06:11 +0000",
+        "url": "https://gbhackers.com/critical-rabbitmq-vulnerability/",
         "source": "GBHackers",
-        "summary": "Telegram pushed an in-app notice on November 27 telling iPhone users on outdated iOS builds. The message warns that obsolete releases carry unpatched memory-corruption defects that expose accounts and",
+        "summary": "RabbitMQ maintainers have disclosed a critical authentication bypass vulnerability that could let remote attackers gain administrator access to vulnerable message brokers without valid credentials. Th",
         "cve": []
     },
     {
-        "title": "Hackers Use Fake Facebook Ads to Spread Malware That Steals Business Accounts and Emails",
-        "date": "Fri, 27 Nov 2026 12:32:44 +0000",
-        "url": "https://gbhackers.com/fake-facebook-ads/",
+        "title": "Critical RubyGems Registry Vulnerability Enables Remote Code Execution via YAML Deserialization",
+        "date": "Mon, 30 Nov 2026 08:59:17 +0000",
+        "url": "https://gbhackers.com/critical-rubygems-registry-vulnerability/",
         "source": "GBHackers",
-        "summary": "Cybercriminals are buying the same Meta ad inventory that legitimate brands use. They use it to push the SYS01 infostealer, which targets Facebook Business accounts and turns each stolen account into ",
+        "summary": "RubyGems.org disclosed a critical vulnerability in its package upload service that allowed an authenticated account with a publishing API key to reach a vulnerable metadata parser without owning an ex",
         "cve": []
     },
     {
-        "title": "Hackers Hide Malware as Google Sheets to Secretly Read Your Gmail Messages",
-        "date": "Fri, 27 Nov 2026 11:36:59 +0000",
-        "url": "https://gbhackers.com/secret-gmail-access/",
+        "title": "Hackers Exploit Critical WP Rocket Vulnerability to Compromise WordPress Websites",
+        "date": "Mon, 30 Nov 2026 08:44:35 +0000",
+        "url": "https://gbhackers.com/hackers-exploit-critical-wp-rocket-vulnerability/",
         "source": "GBHackers",
-        "summary": "Remus Stealer&#8217;s operators are advertising a way to open a victim&#8217;s Gmail inbox directly from a stolen-device record. They claim access survives password changes and session revocation. The",
+        "summary": "Attackers are exploiting a critical vulnerability in WP Rocket, a WordPress caching and performance plugin. Tracked as CVE-2026-125812, the flaw lets remote attackers run PHP code on vulnerable websit",
         "cve": []
     },
     {
-        "title": "GitHub RCE Vulnerability Allows Hackers to Compromise Servers With a Single Git Push Command",
-        "date": "Fri, 27 Nov 2026 10:14:56 +0000",
-        "url": "https://gbhackers.com/github-rce-vulnerability/",
+        "title": "CERT-In Warns of Unauthenticated SQL Injection Vulnerability in DIGIT Core",
+        "date": "Mon, 30 Nov 2026 08:34:44 +0000",
+        "url": "https://gbhackers.com/cert-in-warns-of-unauthenticated-sql-injection-vulnerability/",
         "source": "GBHackers",
-        "summary": "A serious vulnerability in GitHub&#8217;s internal Git infrastructure allowed an authenticated user to execute arbitrary commands on the server while processing a single git push. This flaw, identifie",
+        "summary": "India’s Computer Emergency Response Team, CERT-In, has warned of a high-severity SQL injection vulnerability in DIGIT Core v2.9 that could allow a remote attacker to run arbitrary database queries wit",
         "cve": []
     },
     {
-        "title": "Fake Telegram Job Ads Linked to Espionage Recruitment and Paid Arson Offers",
-        "date": "Fri, 27 Nov 2026 09:36:02 +0000",
-        "url": "https://gbhackers.com/fake-telegram-job-ads/",
+        "title": "818 Fake Banking Websites Target Customers of Over 170 U.S. Banks in Phishing Campaign",
+        "date": "Mon, 30 Nov 2026 06:24:42 +0000",
+        "url": "https://gbhackers.com/818-fake-banking-websites/",
         "source": "GBHackers",
-        "summary": "A Telegram network that mixes ordinary-looking job ads with overt intelligence recruitment and paid-crime offers. They tracked 88 accounts that published 3,089 recruitment posts between August 2024 an",
+        "summary": "A phishing operation is targeting American bank customers as holiday spending begins. 818 fake banking sites designed to steal customer logins at more than 170 U.S. banks and credit unions. The campai",
         "cve": []
     }
 ]

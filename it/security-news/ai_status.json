@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-11-30T04:37:59.538158",
+    "timestamp": "2026-12-01T00:27:12.680435",
     "services": [
         {
             "service": "OpenAI",
@@ -9,8 +9,8 @@
         },
         {
             "service": "Claude",
-            "status": "minor",
-            "description": "Partially Degraded Service",
+            "status": "none",
+            "description": "All Systems Operational",
             "url": "https://status.claude.com/api/v2/status.json"
         },
         {
@@ -30,7 +30,7 @@
     "claude_components": [
         {
             "name": "claude.ai",
-            "status": "degraded_performance"
+            "status": "operational"
         },
         {
             "name": "Claude Platform on AWS",
