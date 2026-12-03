@@ -1,162 +1,250 @@
 [
     {
-        "title": "Google upgrades Android security and scam protection features",
-        "date": "Wed, 02 Dec 2026 03:54:02 -0500",
-        "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+        "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+        "date": "Thu, 03 Dec 2026 08:30:00 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
         "source": "BleepingComputer",
-        "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
+        "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails witho",
         "cve": []
     },
     {
-        "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-        "date": "Tue, 01 Dec 2026 16:59:05 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+        "title": "UK announces ransomware payment ban for public sector orgs",
+        "date": "Thu, 03 Dec 2026 06:33:14 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
         "source": "BleepingComputer",
-        "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent ki",
+        "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
         "cve": []
     },
     {
-        "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-        "date": "Tue, 01 Dec 2026 15:35:25 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+        "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+        "date": "Thu, 03 Dec 2026 05:20:08 -0500",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
         "source": "BleepingComputer",
-        "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+        "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
         "cve": []
     },
     {
-        "title": "UK probes suspected AI-powered cyberattack on pensions department",
-        "date": "Tue, 01 Dec 2026 14:59:41 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+        "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+        "date": "Thu, 03 Dec 2026 04:08:34 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
         "source": "BleepingComputer",
-        "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+        "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
         "cve": []
     },
     {
-        "title": "Canada says AI-driven attack breached its export permit system",
-        "date": "Tue, 01 Dec 2026 13:07:57 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+        "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+        "date": "Thu, 03 Dec 2026 02:25:58 -0500",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
         "source": "BleepingComputer",
-        "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+        "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
         "cve": []
     },
     {
-        "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-        "date": "Tue, 01 Dec 2026 12:50:15 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+        "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+        "date": "Wed, 02 Dec 2026 17:32:39 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
         "source": "BleepingComputer",
-        "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+        "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
         "cve": []
     },
     {
-        "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-        "date": "Tue, 01 Dec 2026 11:10:33 -0500",
-        "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+        "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+        "date": "Wed, 02 Dec 2026 16:06:22 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
         "source": "BleepingComputer",
-        "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
+        "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
         "cve": []
     },
     {
-        "title": "Why the Service Desk Must Rethink Identity Verification",
-        "date": "Tue, 01 Dec 2026 10:01:11 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+        "title": "New TZRat Android malware silently livestreams victims’ screens",
+        "date": "Wed, 02 Dec 2026 15:57:23 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
         "source": "BleepingComputer",
-        "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification ",
+        "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
         "cve": []
     },
     {
-        "title": "Japan's largest power company JERA hacked, operations unaffected",
-        "date": "Tue, 01 Dec 2026 09:18:36 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+        "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+        "date": "Wed, 02 Dec 2026 14:30:57 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
         "source": "BleepingComputer",
-        "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+        "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
         "cve": []
     },
     {
-        "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-        "date": "Tue, 01 Dec 2026 08:08:08 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+        "title": "Foxconn confirms security breach after hackers demand $15 million",
+        "date": "Wed, 02 Dec 2026 14:28:48 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
         "source": "BleepingComputer",
-        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [.",
+        "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...",
         "cve": []
     },
     {
-        "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-        "date": "Wed, 02 Dec 2026 11:52:12 +0530",
-        "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+        "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+        "date": "Thu, 03 Dec 2026 18:04:55 +0530",
+        "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
         "source": "The Hacker News",
-        "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing plat",
+        "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover.\n\nAttackers are using AI to create phishing kits, carry out voice phishing attacks, and t",
         "cve": []
     },
     {
-        "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-        "date": "Tue, 01 Dec 2026 22:20:26 +0530",
-        "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+        "title": "Patches Take Weeks, Here's What to Do Until Then",
+        "date": "Thu, 03 Dec 2026 17:33:32 +0530",
+        "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
         "source": "The Hacker News",
-        "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of t",
+        "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then.\n\nToday, that waiting time matters more and more",
         "cve": []
     },
     {
-        "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-        "date": "Tue, 01 Dec 2026 22:01:45 +0530",
-        "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+        "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+        "date": "Thu, 03 Dec 2026 15:03:45 +0530",
+        "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
         "source": "The Hacker News",
-        "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on ",
+        "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server.\n\nThe flaw, tracked as CV",
         "cve": []
     },
     {
-        "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-        "date": "Tue, 01 Dec 2026 21:10:23 +0530",
-        "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+        "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+        "date": "Thu, 03 Dec 2026 14:26:46 +0530",
+        "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
         "source": "The Hacker News",
-        "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reac",
+        "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in lat",
         "cve": []
     },
     {
-        "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-        "date": "Tue, 01 Dec 2026 18:06:27 +0530",
-        "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+        "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+        "date": "Thu, 03 Dec 2026 12:33:36 +0530",
+        "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
         "source": "The Hacker News",
-        "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser",
+        "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately.\n\nFrontie",
         "cve": []
     },
     {
-        "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-        "date": "Tue, 01 Dec 2026 17:03:30 +0530",
-        "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+        "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+        "date": "Thu, 03 Dec 2026 12:14:42 +0530",
+        "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
         "source": "The Hacker News",
-        "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses.\n\nSecurity leader",
+        "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.\n\nThe vulner",
         "cve": []
     },
     {
-        "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-        "date": "Tue, 01 Dec 2026 15:53:27 +0530",
-        "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+        "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+        "date": "Thu, 03 Dec 2026 11:14:47 +0530",
+        "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
         "source": "The Hacker News",
-        "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack.\n\nIn ",
+        "summary": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K.\n",
         "cve": []
     },
     {
-        "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-        "date": "Tue, 01 Dec 2026 15:07:01 +0530",
-        "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+        "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+        "date": "Wed, 02 Dec 2026 21:00:43 +0530",
+        "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
         "source": "The Hacker News",
-        "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus.\n\nAccording to a joint investigation by ",
+        "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.\n\nThey sit among 85 f",
         "cve": []
     },
     {
-        "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-        "date": "Tue, 01 Dec 2026 13:08:25 +0530",
-        "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+        "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+        "date": "Wed, 02 Dec 2026 20:27:04 +0530",
+        "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
         "source": "The Hacker News",
-        "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday.",
+        "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker t",
         "cve": []
     },
     {
-        "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-        "date": "Tue, 01 Dec 2026 11:56:48 +0530",
-        "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+        "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+        "date": "Wed, 02 Dec 2026 19:00:23 +0530",
+        "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
         "source": "The Hacker News",
-        "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involv",
+        "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execu",
+        "cve": []
+    },
+    {
+        "title": "Fake CAPTCHA Checks on Hacked Websites Trick Windows and Mac Users Into Installing Malware",
+        "date": "Thu, 03 Dec 2026 13:34:37 +0000",
+        "url": "https://cybersecuritynews.com/fake-captcha-checks/",
+        "source": "CyberSecurityNews",
+        "summary": "A fake “I’m not a robot” check on a hacked website can trick visitors into installing malware on Windows PCs and Macs. The campaign uses ClickFix, a social engineering technique that makes running a m",
+        "cve": []
+    },
+    {
+        "title": "Russian APT29-Linked Hackers Turn Hotel Wi-Fi Logins Into Traps to Steal Credentials",
+        "date": "Thu, 03 Dec 2026 12:04:00 +0000",
+        "url": "https://cybersecuritynews.com/russian-apt29-linked-hackers/",
+        "source": "CyberSecurityNews",
+        "summary": "Hackers linked to Russia’s APT29 espionage group turned hotel and conference Wi-Fi sign-in pages into traps that could steal work credentials, hijack cloud accounts, or install malware. The campaign, ",
+        "cve": []
+    },
+    {
+        "title": "Chinese-Speaking Hackers Using Hidden Backdoors to Spy on Government Networks",
+        "date": "Thu, 03 Dec 2026 11:38:14 +0000",
+        "url": "https://cybersecuritynews.com/chinese-speaking-hackers/",
+        "source": "CyberSecurityNews",
+        "summary": "Chinese-speaking hackers used three linked backdoors to spy on organizations in Russia and Belarus, including government agencies and research institutions. The tools, known as EAGERBEE, ShadowRelay, ",
+        "cve": []
+    },
+    {
+        "title": "European Commission IT Outage Leaves Thousands of Employees Unable to Work",
+        "date": "Thu, 03 Dec 2026 11:05:57 +0000",
+        "url": "https://cybersecuritynews.com/european-commission-it-outage/",
+        "source": "CyberSecurityNews",
+        "summary": "The European Commission’s core internal IT systems went down on Thursday morning, December 3, leaving thousands of employees unable to work. Four EU officials told Euronews that key services were unav",
+        "cve": []
+    },
+    {
+        "title": "AI-Powered Malware Can Decide How to Attack Windows PCs Without Human Instructions",
+        "date": "Thu, 03 Dec 2026 09:43:02 +0000",
+        "url": "https://cybersecuritynews.com/ai-powered-malware-attack/",
+        "source": "CyberSecurityNews",
+        "summary": "A Windows remote access Trojan called Neural Override can choose what to do on an infected computer without waiting for its operator to send a command. The Python malware uses Telegram for remote cont",
+        "cve": []
+    },
+    {
+        "title": "New Wireshark 5.0 Shows You Which App Sent Every Packet",
+        "date": "Thu, 03 Dec 2026 09:42:19 +0000",
+        "url": "https://cybersecuritynews.com/wireshark-5-0-released/",
+        "source": "CyberSecurityNews",
+        "summary": "Wireshark 5.0.0 can now show which local app or background service sent or received a packet, as long as that information was recorded during capture. The first stable release in the 5.0 branch brings",
+        "cve": []
+    },
+    {
+        "title": "Microsoft Confirms Windows 11 Updates Can Trigger Endless Boot Loops",
+        "date": "Thu, 03 Dec 2026 09:16:45 +0000",
+        "url": "https://cybersecuritynews.com/windows-11-pcs-keep-restarting/",
+        "source": "CyberSecurityNews",
+        "summary": "Microsoft has confirmed that Windows 11 updates released on or after October 28, 2026, can stop some PCs from starting. The company traced the issue to an older driver installed by Adobe Photoshop Ele",
+        "cve": []
+    },
+    {
+        "title": "Google, Microsoft, OpenAI and Anthropic Back CISA Call for Post-Quantum Encryption",
+        "date": "Thu, 03 Dec 2026 08:00:21 +0000",
+        "url": "https://cybersecuritynews.com/cisa-call-for-post-quantum-encryption/",
+        "source": "CyberSecurityNews",
+        "summary": "Google, Microsoft, OpenAI, Anthropic, Amazon, Apple, Cloudflare, and Oracle have backed a U.S. government push for post-quantum cryptography, urging organizations to adopt NIST standards and helping b",
+        "cve": []
+    },
+    {
+        "title": "Perplexity Reveals AI Hacker Launched 48,000 Requests in 13 Minutes to Steal Cloud Credentials",
+        "date": "Thu, 03 Dec 2026 07:33:04 +0000",
+        "url": "https://cybersecuritynews.com/perplexity-reveals-ai-hacker/",
+        "source": "CyberSecurityNews",
+        "summary": "An autonomous AI agent sent roughly 48,000 requests to Perplexity in 13 minutes as part of a campaign to steal cloud credentials. The November 2 burst covered about 28,000 guessed API routes and peake",
+        "cve": []
+    },
+    {
+        "title": "Microsoft Warns SoftwareOK Malware Could Give Hackers Persistent Control of Windows PCs",
+        "date": "Thu, 03 Dec 2026 06:48:43 +0000",
+        "url": "https://cybersecuritynews.com/microsoft-warns-softwareok-malware/",
+        "source": "CyberSecurityNews",
+        "summary": "Microsoft has warned that tampered installers and updates for Q-Dir and DesktopOK, two Windows utilities from SoftwareOK, gave attackers a way to control infected PCs after users signed out or restart",
+        "cve": []
+    },
+    {
+        "title": "Lawmakers Probe Data Security at ID Verification Firms",
+        "date": "Wed, 02 Dec 2026 15:17:48 +0000",
+        "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+        "source": "krebsonsecurity",
+        "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital sc",
         "cve": []
     },
     {
@@ -232,171 +320,83 @@
         "cve": []
     },
     {
-        "title": "Microsoft Patches More Than 1,400 Security Flaws",
-        "date": "Tue, 13 Oct 2026 23:24:53 +0000",
-        "url": "https://krebsonsecurity.com/2026/10/microsoft-patches-more-than-1400-security-flaws/",
-        "source": "krebsonsecurity",
-        "summary": "Microsoft today issued updates to fix more than 1,400 security vulnerabilities in its Windows operating systems and other software. Today's epic patch batch dwarfs September's record of nearly 1,000 f",
-        "cve": []
-    },
-    {
-        "title": "Hackers Can Secretly Control Your Browser and Steal Passwords Without You Knowing",
-        "date": "Wed, 02 Dec 2026 08:33:29 +0000",
-        "url": "https://gbhackers.com/browser-security-risks/",
+        "title": "Wireshark 5.0.0 Released With Process-Level Packet Tracking and Enhanced Network Traffic Analysis",
+        "date": "Thu, 03 Dec 2026 12:14:22 +0000",
+        "url": "https://gbhackers.com/wireshark-5-0-0-released/",
         "source": "GBHackers",
-        "summary": "A malware family called PavokwiLoader lets attackers run a victim&#8217;s own logged-in browser on a hidden desktop. At the same time, a companion stealer pulls saved passwords and cookies. Malbear La",
+        "summary": "Wireshark 5.0.0 can now show which application on a Windows, Linux, or macOS machine sent or received a packet. The Wireshark project announced the release on December 2, opening the 5.0 branch with p",
         "cve": []
     },
     {
-        "title": "FlyLegit Botnet Spreads Through Weak Passwords to Hijack Linux Servers",
-        "date": "Wed, 02 Dec 2026 08:11:20 +0000",
-        "url": "https://gbhackers.com/flylegit-botnet-targets-linux/",
+        "title": "Multiple Axios Vulnerabilities Could Let Hackers Steal Credentials and Crash Node.js Applications",
+        "date": "Thu, 03 Dec 2026 12:10:01 +0000",
+        "url": "https://gbhackers.com/multiple-axios-vulnerabilities/",
         "source": "GBHackers",
-        "summary": "A new DDoS-for-hire botnet called FlyLegit is compromising Linux servers and IoT devices through weak Telnet credentials and flaws in old routers. The name comes from the attackers&#8217; Telegram gro",
+        "summary": "Axios maintainers have fixed four high-severity vulnerabilities in the JavaScript HTTP client. One of these vulnerabilities could expose bearer tokens or session cookies if a trusted server redirects ",
         "cve": []
     },
     {
-        "title": "Citizen Lab Warns New Windows Spyware Can Secretly Record Audio and Steal Files",
-        "date": "Wed, 02 Dec 2026 07:24:23 +0000",
-        "url": "https://gbhackers.com/windows-spyware-discovered/",
+        "title": "Fake CAPTCHA Checks on Hacked Websites Trick Windows and Mac Users Into Installing Malware",
+        "date": "Thu, 03 Dec 2026 11:59:51 +0000",
+        "url": "https://gbhackers.com/fake-captcha-checks/",
         "source": "GBHackers",
-        "summary": "A previously unknown Windows remote access tool, dubbed Protopterus, that steals files, logs keystrokes and clipboard data, and records application audio. It targets Azerbaijani civil society. Access ",
+        "summary": "An active ClickFix campaign that hides its delivery scripts on public blockchains. It targets Windows and macOS users through compromised legitimate websites, including the small-business site 4cproce",
         "cve": []
     },
     {
-        "title": "Microsoft Warns AI-Assisted Hackers Are Targeting Linux Servers to Access Sensitive Data",
-        "date": "Wed, 02 Dec 2026 06:13:40 +0000",
-        "url": "https://gbhackers.com/ai-assisted-linux-attacks/",
+        "title": "Hackers Plant Multiple Backdoors in Government Networks to Steal Files and Credentials",
+        "date": "Thu, 03 Dec 2026 10:47:59 +0000",
+        "url": "https://gbhackers.com/government-networks-under-attacks/",
         "source": "GBHackers",
-        "summary": "An intrusion at an internet service provider (ISP) where fast, adaptive activity across Linux systems was consistent with AI-assisted orchestration. Investigators tied the operation&#8217;s infrastruc",
+        "summary": "A Chinese-speaking threat cluster is chaining several modular backdoors (EAGERBEE, ShadowRelay and a rebuilt PhantomNet) to hold long-term access to networks in Russia and Belarus. Telemetry from doze",
         "cve": []
     },
     {
-        "title": "Node.js 24.23.0 Released With Enhanced HTTP Header Validation and Security Improvements",
-        "date": "Wed, 02 Dec 2026 05:56:34 +0000",
-        "url": "https://gbhackers.com/node-js-24-23-0-released/",
+        "title": "Russian APT29-Linked Hackers Abuse Hotel Wi-Fi to Steal Login Credentials",
+        "date": "Thu, 03 Dec 2026 10:21:45 +0000",
+        "url": "https://gbhackers.com/apt29-targets-hotel-wi-fi/",
         "source": "GBHackers",
-        "summary": "Node.js released version 24.23.0 on November 30, 2026, adding two HTTP header validation helpers and hardening several parts of the JavaScript runtime. The update is part of the Krypton long-term supp",
+        "summary": "A cluster tied to Russia&#8217;s APT29 has compromised captive portals at hotels and conference venues. It uses them to redirect travellers to credential-phishing pages. CYFIRMA&#8217;s data links the",
         "cve": []
     },
     {
-        "title": "Australia’s Central Bank Warns of AI-Powered Cyberattacks Threatening Banking and Payment Systems",
-        "date": "Wed, 02 Dec 2026 05:45:42 +0000",
-        "url": "https://gbhackers.com/australias-central-bank-warns-of-ai-powered-cyberattacks/",
+        "title": "Windows 11 Security Update Triggers Boot Failures and Endless Restart Loops",
+        "date": "Thu, 03 Dec 2026 09:52:26 +0000",
+        "url": "https://gbhackers.com/windows-11-security-update-triggers-boot-failures/",
         "source": "GBHackers",
-        "summary": "The Reserve Bank of Australia (RBA) has warned that AI-powered cyberattacks could threaten financial stability if they disrupt the systems banks use to send payments, settle transactions or access cas",
+        "summary": "Microsoft has confirmed a new known issue in which Windows 11 updates released on or after October 28, 2026, can prevent some PCs from starting. The problem traces back to KB5127936 (OS Build 26300.98",
         "cve": []
     },
     {
-        "title": "GreedyRat Malware Hijacks 450,000 Android TV Boxes to Sell Internet Access",
-        "date": "Wed, 02 Dec 2026 05:35:27 +0000",
-        "url": "https://gbhackers.com/greedyrat-malware-campaign/",
+        "title": "Critical WatchGuard Endpoint Security Flaw Enable Remote Code Execution on Windows PCs",
+        "date": "Thu, 03 Dec 2026 09:43:09 +0000",
+        "url": "https://gbhackers.com/critical-watchguard-endpoint-security-flaw/",
         "source": "GBHackers",
-        "summary": "A newly documented botnet called GreedyRat has compromised hundreds of thousands of Android TV boxes. It sells the victims&#8217; bandwidth through commercial proxy platforms and rents out cloud phone",
+        "summary": "WatchGuard has addressed several critical security vulnerabilities in its Endpoint Security product for Windows. These vulnerabilities could allow remote attackers to execute malicious code on corpora",
         "cve": []
     },
     {
-        "title": "WhatsApp Makes iOS Updates Mandatory to Protect Users From Account Takeover Attacks",
-        "date": "Wed, 02 Dec 2026 04:55:35 +0000",
-        "url": "https://gbhackers.com/whatsapp-makes-ios-updates-mandatory/",
+        "title": "Foxconn Data Breach Exposes Potential Risks to Employee Records and Manufacturing Operations",
+        "date": "Thu, 03 Dec 2026 09:19:37 +0000",
+        "url": "https://gbhackers.com/foxconn-data-breach-exposes-potential-risks/",
         "source": "GBHackers",
-        "summary": "WhatsApp is making iOS updates mandatory for users with vulnerable iPhone software after its security teams discovered malware that can compromise devices and take over accounts. In a November 2026 ad",
+        "summary": "Foxconn has confirmed that attackers gained unauthorized access to some of its servers after an extortion group calling itself WhiteArmor claimed it stole 30,120 files. The group is demanding $15 mill",
         "cve": []
     },
     {
-        "title": "Windows Server LDAP Signing Bypass Vulnerability Lets Hackers Compromise Active Directory Domains",
-        "date": "Tue, 01 Dec 2026 13:21:24 +0000",
-        "url": "https://gbhackers.com/windows-server-ldap-signing-bypass-vulnerability/",
+        "title": "Palo Alto Warns AI-Powered Malware Can Attack Windows PCs Without Human Instructions",
+        "date": "Thu, 03 Dec 2026 07:04:54 +0000",
+        "url": "https://gbhackers.com/ai-powered-malware-2/",
         "source": "GBHackers",
-        "summary": "A serious vulnerability in Windows Server could allow attackers to compromise Active Directory domains, even if the domain controllers require LDAP signing. This flaw, identified as CVE-2026-70229, br",
+        "summary": "Neural Override, a Python-based remote access Trojan (RAT) for Windows. The malware is controlled through Telegram and uses a large language model (LLM) to pick attacks on its own. Researchers also fo",
         "cve": []
     },
     {
-        "title": "Hackers Disguise Android Malware as Chrome, Then Secretly Watch Screens and Steal Phone PINs",
-        "date": "Tue, 01 Dec 2026 13:18:21 +0000",
-        "url": "https://gbhackers.com/android-security-risks/",
+        "title": "Critical Telnetd Vulnerability Allows Hackers to Execute Remote Code With Root Privileges",
+        "date": "Thu, 03 Dec 2026 06:19:58 +0000",
+        "url": "https://gbhackers.com/critical-telnetd-vulnerability-2/",
         "source": "GBHackers",
-        "summary": "TZRat, a financially motivated Android remote access trojan (RAT) that impersonates Google Chrome. It abuses Android Debug Bridge (ADB) and the legitimate scrcpy tool to stream victims&#8217; screens ",
-        "cve": []
-    },
-    {
-        "title": "Steam On Linux Use Back Above 4% During November 2026",
-        "date": "Tue, 01 Dec 2026 20:21:57 -0500",
-        "url": "https://www.phoronix.com/news/Steam-Survey-November-2026",
-        "source": "Phoronix",
-        "summary": "Steam on Linux during October 2026 was just under 4% after hovering around the 3% range the past number of months. The Steam Survey results for November 2026 were published tonight and Linux has retur",
-        "cve": []
-    },
-    {
-        "title": "NVIDIA 620.85.02 Linux Driver Brings More \"Minor Bug Fixes & Improvements\"",
-        "date": "Tue, 01 Dec 2026 20:15:30 -0500",
-        "url": "https://www.phoronix.com/news/NVIDIA-620.85.02-Linux",
-        "source": "Phoronix",
-        "summary": "NVIDIA is out today with their newest stable bug-fix release for their latest NVIDIA R620 Linux driver release branch...",
-        "cve": []
-    },
-    {
-        "title": "Debian Expands Its AI Inference Portal",
-        "date": "Tue, 01 Dec 2026 16:43:04 -0500",
-        "url": "https://www.phoronix.com/news/Debian-Expands-Inference-Portal",
-        "source": "Phoronix",
-        "summary": "Back in September the Debian Inference Portal was announced for providing free AI/LLM inferencing to registered Debian developers. The Debian Inference Portal is now expanded with another sponsor onbo",
-        "cve": []
-    },
-    {
-        "title": "KDE Linux Improves Its /etc Handling",
-        "date": "Tue, 01 Dec 2026 14:21:02 -0500",
-        "url": "https://www.phoronix.com/news/KDE-Linux-Improves-etc",
-        "source": "Phoronix",
-        "summary": "KDE Linux as the in-house distribution of the KDE project has overhauled its /etc so now it should be more robust...",
-        "cve": []
-    },
-    {
-        "title": "COSMIC Epoch 1.12 Released With Theme Bundles, Other Improvements",
-        "date": "Tue, 01 Dec 2026 12:49:10 -0500",
-        "url": "https://www.phoronix.com/news/COSMIC-Epoch-1.12",
-        "source": "Phoronix",
-        "summary": "Following the recent release of Pop!_OS 26.04 LTS and a delay due to the US Thanksgiving holiday, COSMIC Epoch 1.12 is now available for this Rust-based desktop environment...",
-        "cve": []
-    },
-    {
-        "title": "Dell XPS 14 Performance With Omarchy vs. Ubuntu Linux",
-        "date": "Tue, 01 Dec 2026 11:27:41 -0500",
-        "url": "https://www.phoronix.com/review/dell-xps-14-omarchy",
-        "source": "Phoronix",
-        "summary": "In addition to Dell offering Ubuntu 26.04 LTS on their new XPS 14 laptop powered by Intel Panther Lake, new this year is Dell beginning to support the Omarchy Linux distribution on their XPS hardware ",
-        "cve": []
-    },
-    {
-        "title": "Linux 7.5 To Introduce An In-Kernel QUIC Implementation",
-        "date": "Tue, 01 Dec 2026 09:16:40 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-Networking-QUIC",
-        "source": "Phoronix",
-        "summary": "A very exciting feature addition to look forward to with the upcoming Linux 7.5 kernel cycle is the addition of a kernel implementation of QUIC as the modern transport layer network protocol designed ",
-        "cve": []
-    },
-    {
-        "title": "Ubuntu Concept ISOs Released For NVIDIA RTX Spark Systems",
-        "date": "Tue, 01 Dec 2026 09:01:17 -0500",
-        "url": "https://www.phoronix.com/news/Ubuntu-Concept-RTX-Spark",
-        "source": "Phoronix",
-        "summary": "Similar to the Ubuntu Concept ISOs released by Canonical for getting Ubuntu Linux running well on Qualcomm Snapdragon X laptops, they have now released an Ubuntu Concept image as a specialized variant",
-        "cve": []
-    },
-    {
-        "title": "NVIDIA's CUDA-Oxide 0.5 Brings Support For Provably Safe GPU Kernels",
-        "date": "Tue, 01 Dec 2026 08:09:18 -0500",
-        "url": "https://www.phoronix.com/news/NVIDIA-CUDA-Oxide-0.5",
-        "source": "Phoronix",
-        "summary": "One of the great open-source projects out of NVIDIA this year has been CUDA-Oxide as their experimental Rust to CUDA compiler. Out today is CUDA-Oxide 0.5 with preview support for provably safe GPU ke",
-        "cve": []
-    },
-    {
-        "title": "Linux 5.10 LTS & 5.15 LTS Kernels Reach End Of Life",
-        "date": "Tue, 01 Dec 2026 06:30:36 -0500",
-        "url": "https://www.phoronix.com/news/Linux-5.10-5.15-LTS-EOL",
-        "source": "Phoronix",
-        "summary": "The Linux 5.10 kernel that was the Long Term Support (LTS) kernel version for 2020 and the Linux 5.15 kernel as the 2021 LTS versions are now both end-of-life...",
+        "summary": "A significant pre-authentication vulnerability in the netkit telnetd implementation allows remote, unauthenticated attackers to inject arbitrary environment variables, potentially leading to root-leve",
         "cve": []
     }
 ]
