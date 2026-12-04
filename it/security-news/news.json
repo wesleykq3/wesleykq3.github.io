@@ -1,5 +1,45 @@
 [
     {
+        "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+        "date": "Fri, 04 Dec 2026 14:18:19 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+        "source": "BleepingComputer",
+        "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+        "cve": []
+    },
+    {
+        "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+        "date": "Fri, 04 Dec 2026 13:09:49 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+        "source": "BleepingComputer",
+        "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quant",
+        "cve": []
+    },
+    {
+        "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+        "date": "Fri, 04 Dec 2026 10:00:10 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+        "source": "BleepingComputer",
+        "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers",
+        "cve": []
+    },
+    {
+        "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+        "date": "Fri, 04 Dec 2026 09:15:23 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+        "source": "BleepingComputer",
+        "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+        "cve": []
+    },
+    {
+        "title": "OpenEMR healthcare software bugs exploited for credential theft",
+        "date": "Fri, 04 Dec 2026 08:05:24 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+        "source": "BleepingComputer",
+        "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+        "cve": []
+    },
+    {
         "title": "Hackers now exploiting critical Veeam flaws patched in August",
         "date": "Fri, 04 Dec 2026 05:50:25 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
@@ -40,43 +80,35 @@
         "cve": []
     },
     {
-        "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-        "date": "Thu, 03 Dec 2026 17:14:03 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-        "source": "BleepingComputer",
-        "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+        "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+        "date": "Fri, 04 Dec 2026 21:46:11 +0530",
+        "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+        "source": "The Hacker News",
+        "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities sinc",
         "cve": []
     },
     {
-        "title": "American Bar Association battles AI-powered cyberattack",
-        "date": "Thu, 03 Dec 2026 16:39:06 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-        "source": "BleepingComputer",
-        "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+        "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+        "date": "Fri, 04 Dec 2026 17:32:04 +0530",
+        "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+        "source": "The Hacker News",
+        "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an a",
         "cve": []
     },
     {
-        "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-        "date": "Thu, 03 Dec 2026 16:04:26 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-        "source": "BleepingComputer",
-        "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+        "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+        "date": "Fri, 04 Dec 2026 17:06:14 +0530",
+        "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+        "source": "The Hacker News",
+        "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own ",
         "cve": []
     },
     {
-        "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-        "date": "Thu, 03 Dec 2026 14:21:39 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-        "source": "BleepingComputer",
-        "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-        "cve": []
-    },
-    {
-        "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-        "date": "Thu, 03 Dec 2026 10:01:11 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-        "source": "BleepingComputer",
-        "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
+        "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+        "date": "Fri, 04 Dec 2026 16:31:47 +0530",
+        "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+        "source": "The Hacker News",
+        "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framewor",
         "cve": []
     },
     {
@@ -128,35 +160,59 @@
         "cve": []
     },
     {
-        "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-        "date": "Thu, 03 Dec 2026 23:13:10 +0530",
-        "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-        "source": "The Hacker News",
-        "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and wi",
+        "title": "80,409 Espionage Commands by Chinese-Speaking Hackers Exposed on GitHub",
+        "date": "Fri, 04 Dec 2026 14:24:17 +0000",
+        "url": "https://cybersecuritynews.com/chinese-espionage-commands-exposed/",
+        "source": "CyberSecurityNews",
+        "summary": "A Chinese-speaking cyber espionage operation used public GitHub repositories to send commands to compromised computers for two years. In a December 2 report, Apiiro said it recovered 80,409 commands l",
         "cve": []
     },
     {
-        "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-        "date": "Thu, 03 Dec 2026 22:54:41 +0530",
-        "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-        "source": "The Hacker News",
-        "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key t",
+        "title": "Hackers Exploit N-able N-central 4EverAble2Shell Flaw to Gain Root Access on IT Servers",
+        "date": "Fri, 04 Dec 2026 14:10:29 +0000",
+        "url": "https://cybersecuritynews.com/4everable2shell-flaw/",
+        "source": "CyberSecurityNews",
+        "summary": "Hackers are exploiting 4EverAble2Shell to gain root access on vulnerable N-able N-central servers, giving them control of the operating system that runs the remote IT management platform. The first kn",
         "cve": []
     },
     {
-        "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-        "date": "Thu, 03 Dec 2026 22:34:49 +0530",
-        "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-        "source": "The Hacker News",
-        "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week.\n\nThe servers pose ",
+        "title": "DeepSeek May Restrict Open-Source AI Models Over Risks of Large-Scale Cyberattacks",
+        "date": "Fri, 04 Dec 2026 14:04:12 +0000",
+        "url": "https://cybersecuritynews.com/deepseek-restrict-open-source-ai-models/",
+        "source": "CyberSecurityNews",
+        "summary": "DeepSeek may withhold downloads of some of its most advanced AI models if internal testing cannot show a sufficient margin of safety against risks such as large-scale cyberattacks. The Chinese AI deve",
         "cve": []
     },
     {
-        "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-        "date": "Thu, 03 Dec 2026 19:43:09 +0530",
-        "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-        "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeti",
+        "title": "PhantomScan Malware Abuses Signed Canon Utility to Execute Malicious Code on Windows PCs",
+        "date": "Fri, 04 Dec 2026 13:56:29 +0000",
+        "url": "https://cybersecuritynews.com/phantomscan-malware/",
+        "source": "CyberSecurityNews",
+        "summary": "PhantomScan uses a legitimate, digitally signed Canon scanning utility to run malicious code on 64-bit Windows PCs. The intrusion began with a password-protected RAR attachment sent within an existing",
+        "cve": []
+    },
+    {
+        "title": "New Linux Backdoor Could Let Hackers Secretly Control Devices Through Encrypted Networks",
+        "date": "Fri, 04 Dec 2026 13:27:46 +0000",
+        "url": "https://cybersecuritynews.com/new-linux-backdoor/",
+        "source": "CyberSecurityNews",
+        "summary": "A newly documented Linux backdoor called CJDoor could let hackers run commands on compromised devices through an encrypted peer-to-peer network. Instead of repeatedly contacting a command server for i",
+        "cve": []
+    },
+    {
+        "title": "Exposed ARTEX Servers Reveal 19 AI Hacking Skills Used in South Korean Bank Attack",
+        "date": "Fri, 04 Dec 2026 12:09:36 +0000",
+        "url": "https://cybersecuritynews.com/artex-ai-hacking-skills-exposed/",
+        "source": "CyberSecurityNews",
+        "summary": "Exposed servers linked to the ARTEX attacks on South Korean financial institutions revealed 19 custom AI skills, ranging from web application testing to Android device automation. Hunt.io found the sk",
+        "cve": []
+    },
+    {
+        "title": "Patchwork Hackers Hijack Trusted Emails to Spread Malware That Steals Files and Spies on Computers",
+        "date": "Fri, 04 Dec 2026 11:51:30 +0000",
+        "url": "https://cybersecuritynews.com/patchwork-hackers-hijack-trusted-emails/",
+        "source": "CyberSecurityNews",
+        "summary": "Patchwork hackers used compromised enterprise mailboxes and stolen documents to spread Windows malware capable of stealing files, taking screenshots and recording keystrokes. The cyberespionage campai",
         "cve": []
     },
     {
@@ -181,62 +237,6 @@
         "url": "https://cybersecuritynews.com/lets-encrypt-quantum-safe-https-certificates/",
         "source": "CyberSecurityNews",
         "summary": "Let&#8217;s Encrypt is speeding up work on quantum-safe HTTPS certificates and aims to make them generally available in early February 2027. The free certificate authority plans to issue Merkle Tree C",
-        "cve": []
-    },
-    {
-        "title": "React Router Security Flaw Could Let Hackers Crash Web Applications Without Login",
-        "date": "Fri, 04 Dec 2026 10:05:02 +0000",
-        "url": "https://cybersecuritynews.com/react-router-security-flaw/",
-        "source": "CyberSecurityNews",
-        "summary": "A high-severity flaw in React Router could let remote attackers make vulnerable web applications slow down or stop responding without logging in. The flaw, tracked as CVE-2026-139995, affects certain ",
-        "cve": []
-    },
-    {
-        "title": "Lunex Malware Could Let Hackers Steal Passwords and Secretly Control Windows PCs",
-        "date": "Fri, 04 Dec 2026 09:52:50 +0000",
-        "url": "https://cybersecuritynews.com/lunex-windows-malware/",
-        "source": "CyberSecurityNews",
-        "summary": "A new Lunex malware campaign is targeting Windows computers, mainly at European hospitality businesses. The malware can steal saved passwords, browser session cookies, and cryptocurrency wallet data. ",
-        "cve": []
-    },
-    {
-        "title": "Critical PLC2Shell Flaw Could Let Hackers Take Over Industrial Controllers Without Login",
-        "date": "Fri, 04 Dec 2026 09:20:21 +0000",
-        "url": "https://cybersecuritynews.com/critical-plc2shell-flaw/",
-        "source": "CyberSecurityNews",
-        "summary": "A critical flaw in CODESYS Control could let an attacker run code on a vulnerable industrial controller over the network without logging in. Tracked as CVE-2026-127148, the flaw has a severity score o",
-        "cve": []
-    },
-    {
-        "title": "Critical Veeam Backup and Replication Flaws Let Hackers Take Control of Backup Servers",
-        "date": "Fri, 04 Dec 2026 09:02:18 +0000",
-        "url": "https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/",
-        "source": "CyberSecurityNews",
-        "summary": "Veeam has disclosed critical flaws in Veeam Backup &#38; Replication that could let attackers gain administrator access, run code on backup servers, or expose saved credentials. The company expanded i",
-        "cve": []
-    },
-    {
-        "title": "Hackers Actively Exploit Acronis Backup Flaw to Access Sensitive Server Data",
-        "date": "Fri, 04 Dec 2026 08:54:02 +0000",
-        "url": "https://cybersecuritynews.com/hackers-exploit-acronis-backup-flaw/",
-        "source": "CyberSecurityNews",
-        "summary": "Acronis has confirmed that hackers are exploiting a high-severity flaw in its Backup plugin for cPanel &#38; WHM on Linux. Tracked as CVE-2026-87887, the flaw can expose sensitive information without ",
-        "cve": []
-    },
-    {
-        "title": "Google Chrome to Issue Security Warnings for Websites Using Certain HTTPS Certificates Starting 2027",
-        "date": "Fri, 04 Dec 2026 08:52:21 +0000",
-        "url": "https://cybersecuritynews.com/chrome-stop-trusting-https-certificates-in-2027/",
-        "source": "CyberSecurityNews",
-        "summary": "Google Chrome will stop trusting HTTPS certificates issued by certificate authorities using ECDSA P-256 keys from March 15, 2027, displaying full-page security warnings for affected websites. Website ",
-        "cve": []
-    },
-    {
-        "title": "AWS Detects AI Agent Attempting 94 Cyberattack Actions in Just 13 Minutes",
-        "date": "Fri, 04 Dec 2026 08:30:21 +0000",
-        "url": "https://cybersecuritynews.com/aws-detects-ai-agent/",
-        "source": "CyberSecurityNews",
-        "summary": "Amazon Web Services (AWS) recorded 94 actions in 12.7 minutes during an intrusion attempt against a decoy server. AWS assessed with moderate confidence that an autonomous AI agent was behind the activ",
         "cve": []
     },
     {
@@ -320,6 +320,70 @@
         "cve": []
     },
     {
+        "title": "Let’s Encrypt to Introduce Post-Quantum TLS Certificates in February 2027",
+        "date": "Fri, 04 Dec 2026 13:00:14 +0000",
+        "url": "https://gbhackers.com/lets-encrypt-post-quantum-tls-certificates/",
+        "source": "GBHackers",
+        "summary": "Let’s Encrypt is accelerating development of post-quantum TLS certificates and aims to make them generally available in early February 2027. Josh Aas said the certificate authority is building the sof",
+        "cve": []
+    },
+    {
+        "title": "Hackers Hijack IT Management Servers Used to Control Customers’ Computers",
+        "date": "Fri, 04 Dec 2026 12:45:56 +0000",
+        "url": "https://gbhackers.com/it-management-servers-hijacked/",
+        "source": "GBHackers",
+        "summary": "Threat actors are exploiting a public proof-of-concept for N-able N-central. The flaw, tracked as CVE-2026-90436, gives them root on servers that manage every customer endpoint behind a managed servic",
+        "cve": []
+    },
+    {
+        "title": "DoorDash Confirms Data Breach After Hackers Use AI Tools to Steal User Information",
+        "date": "Fri, 04 Dec 2026 12:45:21 +0000",
+        "url": "https://gbhackers.com/doordash-confirms-data-breach-2/",
+        "source": "GBHackers",
+        "summary": "DoorDash has confirmed that attackers used automated AI tools to access user information in a data breach discovered in November 2026. DoorDash notified affected users in the United States, Canada, Au",
+        "cve": []
+    },
+    {
+        "title": "OpenMage Magento Zero-Day Vulnerability Actively Exploited to Deploy Web Shells on Online Stores",
+        "date": "Fri, 04 Dec 2026 12:36:27 +0000",
+        "url": "https://gbhackers.com/openmage-magento-zero-day-vulnerability/",
+        "source": "GBHackers",
+        "summary": "OpenMage maintainers have patched a zero-day vulnerability in the platform’s legacy product media API after attackers used it to install a web shell on an online store running OpenMage LTS 20.19.1. Th",
+        "cve": []
+    },
+    {
+        "title": "Google Chrome to Display Full-Page Security Warnings for Websites Using Older HTTPS Certificates",
+        "date": "Fri, 04 Dec 2026 12:27:10 +0000",
+        "url": "https://gbhackers.com/google-chrome-to-display-warnings-older-https-certificates/",
+        "source": "GBHackers",
+        "summary": "Google Chrome intends to stop trusting website certificates that link to a certification authority using an ECDSA P-256 key on March 15, 2027. The Chrome Security Team announced this change on Decembe",
+        "cve": []
+    },
+    {
+        "title": "Multiple Synology NAS Vulnerabilities Let Hackers Steal Sensitive Files and Disrupt Services",
+        "date": "Fri, 04 Dec 2026 12:18:31 +0000",
+        "url": "https://gbhackers.com/multiple-synology-nas-vulnerabilities/",
+        "source": "GBHackers",
+        "summary": "Synology has released patches for eight vulnerabilities in the Central Management System package for DiskStation Manager. These vulnerabilities could expose sensitive files, allow unauthorized file mo",
+        "cve": []
+    },
+    {
+        "title": "Hackers Use Trusted Canon Software to Secretly Run Malware on Windows Computers",
+        "date": "Fri, 04 Dec 2026 11:52:40 +0000",
+        "url": "https://gbhackers.com/trusted-canon-software/",
+        "source": "GBHackers",
+        "summary": "A newly documented intrusion chain, which investigators call PhantomScan, abuses a signed Canon scanning utility to load a malicious DLL on Windows x64 systems. The name labels this investigated chain",
+        "cve": []
+    },
+    {
+        "title": "CJDoor Malware Could Let Hackers Take Control of Linux Devices While Hiding Network Traffic",
+        "date": "Fri, 04 Dec 2026 11:07:48 +0000",
+        "url": "https://gbhackers.com/cjdoor-malware-attack/",
+        "source": "GBHackers",
+        "summary": "CJDoor, a Linux backdoor that abuses the open-source cjdns mesh networking suite. It gives attackers encrypted, inbound-only control of compromised devices, so infected hosts never beacon to a fixed c",
+        "cve": []
+    },
+    {
         "title": "Lunex Stealer Uses Fake Google Translate Extension to Steal Passwords and Control PCs",
         "date": "Fri, 04 Dec 2026 09:36:16 +0000",
         "url": "https://gbhackers.com/fake-google-translate/",
@@ -333,70 +397,6 @@
         "url": "https://gbhackers.com/woolworths-data-breach/",
         "source": "GBHackers",
         "summary": "Woolworths announced on Friday that cybercriminals gained unauthorized access to a database containing personal information of approximately 14 million Australian customers and members. As a precautio",
-        "cve": []
-    },
-    {
-        "title": "Acronis Backup Vulnerability Actively Exploited to Steal Sensitive Data Without Authentication",
-        "date": "Fri, 04 Dec 2026 09:17:27 +0000",
-        "url": "https://gbhackers.com/acronis-backup-vulnerability/",
-        "source": "GBHackers",
-        "summary": "Acronis has confirmed that attackers exploited a high-severity vulnerability in its Backup plugin for cPanel &#38; WHM in limited, targeted attacks. Tracked as CVE-2026-87887, the flaw can expose sens",
-        "cve": []
-    },
-    {
-        "title": "Critical PLC2Shell Vulnerability Lets Hackers Take Control of Industrial PLCs Without Authentication",
-        "date": "Fri, 04 Dec 2026 09:09:22 +0000",
-        "url": "https://gbhackers.com/critical-plc2shell-vulnerability/",
-        "source": "GBHackers",
-        "summary": "A significant vulnerability in the CODESYS Control Runtime allows remote attackers to execute arbitrary code on affected industrial controllers without credentials or user interaction. This issue is t",
-        "cve": []
-    },
-    {
-        "title": "Critical Veeam Backup Server Vulnerabilities Enable Remote Command Execution and Authorization Bypass",
-        "date": "Fri, 04 Dec 2026 08:56:01 +0000",
-        "url": "https://gbhackers.com/critical-veeam-backup-server-vulnerabilities/",
-        "source": "GBHackers",
-        "summary": "Veeam has disclosed critical vulnerabilities in Backup &#38; Replication that can let attackers run commands on backup servers, bypass service authorization, or gain Backup Administrator privileges. T",
-        "cve": []
-    },
-    {
-        "title": "Hackers Use Stolen Government Documents to Trick Employees Into Installing Spyware",
-        "date": "Fri, 04 Dec 2026 08:50:20 +0000",
-        "url": "https://gbhackers.com/stolen-government-documents/",
-        "source": "GBHackers",
-        "summary": "The two exposed workspaces attributed with high confidence to the India-nexus threat actor known as Patchwork.  Two publicly accessible directories revealed tooling and phishing infrastructure used ag",
-        "cve": []
-    },
-    {
-        "title": "Cisco Uncovers AI-Assisted Hackers Targeting Over 650,000 Servers Worldwide",
-        "date": "Fri, 04 Dec 2026 07:17:20 +0000",
-        "url": "https://gbhackers.com/ai-assisted-intrusion/",
-        "source": "GBHackers",
-        "summary": "Cisco Talos has reconstructed a large AI-assisted intrusion campaign from an exposed command-and-control server run by UAT-10147. The server held target lists and scanning records for 656,857 internet",
-        "cve": []
-    },
-    {
-        "title": "Best Open-Source Antivirus Software: Top 10 Free Tools (2027)",
-        "date": "Fri, 04 Dec 2026 07:12:39 +0000",
-        "url": "https://gbhackers.com/best-open-source-antivirus-software/",
-        "source": "GBHackers",
-        "summary": "The verdict up front: true open-source antivirus is a small, specialized field and that honesty matters, because most “free antivirus” marketed as open is nothing of the sort. Genuinely open-source to",
-        "cve": []
-    },
-    {
-        "title": "Best Free Antivirus Software: Top 10 No-Cost Tools (2027)",
-        "date": "Fri, 04 Dec 2026 07:09:13 +0000",
-        "url": "https://gbhackers.com/best-free-antivirus-software/",
-        "source": "GBHackers",
-        "summary": "The verdict up front: free antivirus in 2027 is genuinely capable several no-cost engines post protection scores that rival paid products but “free” comes with strings. Most free tiers are licensed fo",
-        "cve": []
-    },
-    {
-        "title": "Best Antivirus Software for the Financial Services Sector: Top 10 (2027)",
-        "date": "Fri, 04 Dec 2026 07:05:51 +0000",
-        "url": "https://gbhackers.com/best-antivirus-software-financial-services/",
-        "source": "GBHackers",
-        "summary": "The verdict up front: financial-services antivirus operates under a microscope. It must protect card and customer data under PCI DSS and GLBA, satisfy operational-resilience rules like the EU’s DORA, ",
         "cve": []
     }
 ]
