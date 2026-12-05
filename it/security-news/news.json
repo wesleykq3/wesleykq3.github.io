@@ -1,5 +1,13 @@
 [
     {
+        "title": "G.SKILL website hacked to distribute malware in software downloads",
+        "date": "Fri, 04 Dec 2026 16:56:42 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+        "source": "BleepingComputer",
+        "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows device",
+        "cve": []
+    },
+    {
         "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
         "date": "Fri, 04 Dec 2026 14:18:19 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
@@ -69,14 +77,6 @@
         "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
         "source": "BleepingComputer",
         "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-        "cve": []
-    },
-    {
-        "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-        "date": "Thu, 03 Dec 2026 20:08:48 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-        "source": "BleepingComputer",
-        "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
         "cve": []
     },
     {
@@ -160,6 +160,14 @@
         "cve": []
     },
     {
+        "title": "G.SKILL’s Official Website Hacked to Deliver Windows Malware Via Software Downloads",
+        "date": "Sat, 05 Dec 2026 02:12:14 +0000",
+        "url": "https://cybersecuritynews.com/g-skills-official-website-hacked/",
+        "source": "CyberSecurityNews",
+        "summary": "Download links on G.SKILL’s official website sent Windows users to a lookalike domain serving malicious installers disguised as the company’s software. The issue came to light on December 4, 2026, whe",
+        "cve": []
+    },
+    {
         "title": "80,409 Espionage Commands by Chinese-Speaking Hackers Exposed on GitHub",
         "date": "Fri, 04 Dec 2026 14:24:17 +0000",
         "url": "https://cybersecuritynews.com/chinese-espionage-commands-exposed/",
@@ -229,14 +237,6 @@
         "url": "https://cybersecuritynews.com/hackers-use-ai-to-exploit/",
         "source": "CyberSecurityNews",
         "summary": "Hackers tracked as UAT-10147 used artificial intelligence to adapt tools for attacks on CyberPanel, cPanel and WordPress servers. Files recovered from the group’s exposed infrastructure showed target ",
-        "cve": []
-    },
-    {
-        "title": "Let’s Encrypt Accelerates Quantum-Safe HTTPS Certificates Following NSA Warning",
-        "date": "Fri, 04 Dec 2026 10:42:05 +0000",
-        "url": "https://cybersecuritynews.com/lets-encrypt-quantum-safe-https-certificates/",
-        "source": "CyberSecurityNews",
-        "summary": "Let&#8217;s Encrypt is speeding up work on quantum-safe HTTPS certificates and aims to make them generally available in early February 2027. The free certificate authority plans to issue Merkle Tree C",
         "cve": []
     },
     {
