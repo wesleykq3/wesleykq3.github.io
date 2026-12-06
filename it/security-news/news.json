@@ -1,5 +1,29 @@
 [
     {
+        "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+        "date": "Sun, 06 Dec 2026 13:36:49 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+        "source": "BleepingComputer",
+        "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+        "cve": []
+    },
+    {
+        "title": "FBI urges automated defenses against AI-powered cyberattacks",
+        "date": "Sun, 06 Dec 2026 12:23:14 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+        "source": "BleepingComputer",
+        "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident",
+        "cve": []
+    },
+    {
+        "title": "Monash IVF data breach exposes fertility, patient data",
+        "date": "Sun, 06 Dec 2026 10:13:25 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+        "source": "BleepingComputer",
+        "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+        "cve": []
+    },
+    {
         "title": "Mixpanel discloses new security breach impacting customers",
         "date": "Sat, 05 Dec 2026 15:33:30 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
@@ -53,30 +77,6 @@
         "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
         "source": "BleepingComputer",
         "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quant",
-        "cve": []
-    },
-    {
-        "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-        "date": "Fri, 04 Dec 2026 10:00:10 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-        "source": "BleepingComputer",
-        "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers",
-        "cve": []
-    },
-    {
-        "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-        "date": "Fri, 04 Dec 2026 09:15:23 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-        "source": "BleepingComputer",
-        "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-        "cve": []
-    },
-    {
-        "title": "OpenEMR healthcare software bugs exploited for credential theft",
-        "date": "Fri, 04 Dec 2026 08:05:24 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-        "source": "BleepingComputer",
-        "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
         "cve": []
     },
     {
@@ -160,6 +160,22 @@
         "cve": []
     },
     {
+        "title": "Hackers Use AI to Breach DoorDash and Steal Users’ Home Addresses and Phone Numbers",
+        "date": "Sun, 06 Dec 2026 12:56:50 +0000",
+        "url": "https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/",
+        "source": "CyberSecurityNews",
+        "summary": "On December 3, 2026, DoorDash disclosed that hackers used automated artificial intelligence tools to access user data, including phone numbers and delivery addresses. DoorDash discovered the breach in",
+        "cve": []
+    },
+    {
+        "title": "FBI Warns Hackers Are Using ARTEX AI to Automate Cyberattacks on US Government and Businesses",
+        "date": "Sun, 06 Dec 2026 06:08:51 +0000",
+        "url": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/",
+        "source": "CyberSecurityNews",
+        "summary": "The Federal Bureau of Investigation (FBI) has warned that hackers are using an AI tool called ARTEX to automate cyberattacks against US government agencies and private companies. The warning came on D",
+        "cve": []
+    },
+    {
         "title": "Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
         "date": "Sun, 06 Dec 2026 02:34:06 +0000",
         "url": "https://cybersecuritynews.com/woolworths-data-breach-2/",
@@ -221,22 +237,6 @@
         "url": "https://cybersecuritynews.com/4everable2shell-flaw/",
         "source": "CyberSecurityNews",
         "summary": "Hackers are exploiting 4EverAble2Shell to gain root access on vulnerable N-able N-central servers, giving them control of the operating system that runs the remote IT management platform. The first kn",
-        "cve": []
-    },
-    {
-        "title": "DeepSeek May Restrict Open-Source AI Models Over Risks of Large-Scale Cyberattacks",
-        "date": "Fri, 04 Dec 2026 14:04:12 +0000",
-        "url": "https://cybersecuritynews.com/deepseek-restrict-open-source-ai-models/",
-        "source": "CyberSecurityNews",
-        "summary": "DeepSeek may withhold downloads of some of its most advanced AI models if internal testing cannot show a sufficient margin of safety against risks such as large-scale cyberattacks. The Chinese AI deve",
-        "cve": []
-    },
-    {
-        "title": "PhantomScan Malware Abuses Signed Canon Utility to Execute Malicious Code on Windows PCs",
-        "date": "Fri, 04 Dec 2026 13:56:29 +0000",
-        "url": "https://cybersecuritynews.com/phantomscan-malware/",
-        "source": "CyberSecurityNews",
-        "summary": "PhantomScan uses a legitimate, digitally signed Canon scanning utility to run malicious code on 64-bit Windows PCs. The intrusion began with a password-protected RAR attachment sent within an existing",
         "cve": []
     },
     {
