@@ -1,5 +1,13 @@
 [
     {
+        "title": "Mixpanel discloses new security breach impacting customers",
+        "date": "Sat, 05 Dec 2026 15:33:30 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+        "source": "BleepingComputer",
+        "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+        "cve": []
+    },
+    {
         "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
         "date": "Sat, 05 Dec 2026 14:29:11 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
@@ -69,14 +77,6 @@
         "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
         "source": "BleepingComputer",
         "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-        "cve": []
-    },
-    {
-        "title": "Hackers now exploiting critical Veeam flaws patched in August",
-        "date": "Fri, 04 Dec 2026 05:50:25 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-        "source": "BleepingComputer",
-        "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
         "cve": []
     },
     {
@@ -160,6 +160,14 @@
         "cve": []
     },
     {
+        "title": "Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
+        "date": "Sun, 06 Dec 2026 02:34:06 +0000",
+        "url": "https://cybersecuritynews.com/woolworths-data-breach-2/",
+        "source": "CyberSecurityNews",
+        "summary": "Woolworths Group has confirmed that cybercriminals stole customer information after breaking into a database holding about 14 million Australian customer and Everyday Rewards member records. The super",
+        "cve": []
+    },
+    {
         "title": "OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography",
         "date": "Sat, 05 Dec 2026 18:25:15 +0000",
         "url": "https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/",
@@ -229,14 +237,6 @@
         "url": "https://cybersecuritynews.com/phantomscan-malware/",
         "source": "CyberSecurityNews",
         "summary": "PhantomScan uses a legitimate, digitally signed Canon scanning utility to run malicious code on 64-bit Windows PCs. The intrusion began with a password-protected RAR attachment sent within an existing",
-        "cve": []
-    },
-    {
-        "title": "New Linux Backdoor Could Let Hackers Secretly Control Devices Through Encrypted Networks",
-        "date": "Fri, 04 Dec 2026 13:27:46 +0000",
-        "url": "https://cybersecuritynews.com/new-linux-backdoor/",
-        "source": "CyberSecurityNews",
-        "summary": "A newly documented Linux backdoor called CJDoor could let hackers run commands on compromised devices through an encrypted peer-to-peer network. Instead of repeatedly contacting a command server for i",
         "cve": []
     },
     {
