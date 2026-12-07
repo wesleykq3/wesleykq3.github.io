@@ -1,5 +1,21 @@
 [
     {
+        "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+        "date": "Sun, 06 Dec 2026 16:27:55 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+        "source": "BleepingComputer",
+        "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+        "cve": []
+    },
+    {
+        "title": "Liberty Mutual investigates data breach after hackers email customers",
+        "date": "Sun, 06 Dec 2026 16:01:30 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+        "source": "BleepingComputer",
+        "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their person",
+        "cve": []
+    },
+    {
         "title": "Principal Financial Group hit by cyberattack, takes systems offline",
         "date": "Sun, 06 Dec 2026 13:36:49 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
@@ -61,22 +77,6 @@
         "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
         "source": "BleepingComputer",
         "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows device",
-        "cve": []
-    },
-    {
-        "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-        "date": "Fri, 04 Dec 2026 14:18:19 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-        "source": "BleepingComputer",
-        "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-        "cve": []
-    },
-    {
-        "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-        "date": "Fri, 04 Dec 2026 13:09:49 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-        "source": "BleepingComputer",
-        "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quant",
         "cve": []
     },
     {
@@ -160,6 +160,22 @@
         "cve": []
     },
     {
+        "title": "Hackers Are Actively Exploiting Exchange 0-Day Flaw to Target Outlook Webmail Users",
+        "date": "Mon, 07 Dec 2026 03:55:05 +0000",
+        "url": "https://cybersecuritynews.com/exchange-server-0-day-exploited/",
+        "source": "CyberSecurityNews",
+        "summary": "Microsoft has confirmed that attackers are exploiting a critical Microsoft Exchange Server vulnerability that can let them read or send email through a victim’s Outlook webmail session. The vulnerabil",
+        "cve": []
+    },
+    {
+        "title": "OpenSSH Dropped Ed25519 as Default Key and Upgraded to ECDSA P-384 Curve",
+        "date": "Mon, 07 Dec 2026 01:40:19 +0000",
+        "url": "https://cybersecuritynews.com/openssh-ecdsa-p-384-default-key/",
+        "source": "CyberSecurityNews",
+        "summary": "OpenSSH developers changed the project’s development branch on December 3, 2026, so ssh-keygen creates an ECDSA key using the NIST P-384 curve when users run it without options. The upstream commit re",
+        "cve": []
+    },
+    {
         "title": "Hackers Use AI to Breach DoorDash and Steal Users’ Home Addresses and Phone Numbers",
         "date": "Sun, 06 Dec 2026 12:56:50 +0000",
         "url": "https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/",
@@ -200,6 +216,14 @@
         "cve": []
     },
     {
+        "title": "DDoS Protection: How PingPlayers Defends Small Game ServersDDoS Protection: How PingPlayers Defends Small Game Servers",
+        "date": "Sat, 05 Dec 2026 10:39:08 +0000",
+        "url": "https://cybersecuritynews.com/ddos-protection-for-small-game-servers/",
+        "source": "CyberSecurityNews",
+        "summary": "Owners of small multiplayer servers often assume that DDoS attackers have bigger targets to chase. The attack data, however, points the other way. In Cloudflare&#8217;s DDoS Threat Report for the firs",
+        "cve": []
+    },
+    {
         "title": "NIST Urges Urgent Shift to Quantum-Safe Encryption Following Anthropic AI Research",
         "date": "Sat, 05 Dec 2026 06:47:40 +0000",
         "url": "https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/",
@@ -213,30 +237,6 @@
         "url": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/",
         "source": "CyberSecurityNews",
         "summary": "The Cybersecurity and Infrastructure Security Agency has warned that attackers are exploiting a critical Microsoft Azure API Management vulnerability that allows unauthorized administrative operations",
-        "cve": []
-    },
-    {
-        "title": "G.SKILL’s Official Website Hacked to Deliver Windows Malware Via Software Downloads",
-        "date": "Sat, 05 Dec 2026 02:12:14 +0000",
-        "url": "https://cybersecuritynews.com/g-skills-official-website-hacked/",
-        "source": "CyberSecurityNews",
-        "summary": "Download links on G.SKILL’s official website sent Windows users to a lookalike domain serving malicious installers disguised as the company’s software. The issue came to light on December 4, 2026, whe",
-        "cve": []
-    },
-    {
-        "title": "80,409 Espionage Commands by Chinese-Speaking Hackers Exposed on GitHub",
-        "date": "Fri, 04 Dec 2026 14:24:17 +0000",
-        "url": "https://cybersecuritynews.com/chinese-espionage-commands-exposed/",
-        "source": "CyberSecurityNews",
-        "summary": "A Chinese-speaking cyber espionage operation used public GitHub repositories to send commands to compromised computers for two years. In a December 2 report, Apiiro said it recovered 80,409 commands l",
-        "cve": []
-    },
-    {
-        "title": "Hackers Exploit N-able N-central 4EverAble2Shell Flaw to Gain Root Access on IT Servers",
-        "date": "Fri, 04 Dec 2026 14:10:29 +0000",
-        "url": "https://cybersecuritynews.com/4everable2shell-flaw/",
-        "source": "CyberSecurityNews",
-        "summary": "Hackers are exploiting 4EverAble2Shell to gain root access on vulnerable N-able N-central servers, giving them control of the operating system that runs the remote IT management platform. The first kn",
         "cve": []
     },
     {
@@ -320,6 +320,14 @@
         "cve": []
     },
     {
+        "title": "No Password to Steal: How Passkeys Are Changing Gaming Account Security",
+        "date": "Sat, 05 Dec 2026 14:27:43 +0000",
+        "url": "https://gbhackers.com/no-password-to-steal-how-passkeys-are-changing-gaming-account-security/",
+        "source": "GBHackers",
+        "summary": "Gaming accounts can hold more value than many players realize. Depending on the platform, a single password could protect years of purchases and a library of games worth thousands of dollars. That’s n",
+        "cve": []
+    },
+    {
         "title": "Hackers Deploy New PhantomNet Backdoor to Target Government and Enterprise Networks",
         "date": "Sat, 05 Dec 2026 08:46:10 +0000",
         "url": "https://gbhackers.com/new-phantomnet-backdoor/",
@@ -389,14 +397,6 @@
         "url": "https://gbhackers.com/openmage-magento-zero-day-vulnerability/",
         "source": "GBHackers",
         "summary": "OpenMage maintainers have patched a zero-day vulnerability in the platform’s legacy product media API after attackers used it to install a web shell on an online store running OpenMage LTS 20.19.1. Th",
-        "cve": []
-    },
-    {
-        "title": "Google Chrome to Display Full-Page Security Warnings for Websites Using Older HTTPS Certificates",
-        "date": "Fri, 04 Dec 2026 12:27:10 +0000",
-        "url": "https://gbhackers.com/google-chrome-to-display-warnings-older-https-certificates/",
-        "source": "GBHackers",
-        "summary": "Google Chrome intends to stop trusting website certificates that link to a certification authority using an ECDSA P-256 key on March 15, 2027. The Chrome Security Team announced this change on Decembe",
         "cve": []
     }
 ]
