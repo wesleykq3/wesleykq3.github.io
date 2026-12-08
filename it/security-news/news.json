@@ -1,82 +1,148 @@
 [
     {
-        "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-        "date": "Sun, 06 Dec 2026 16:27:55 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+        "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+        "date": "Mon, 07 Dec 2026 17:32:02 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
         "source": "BleepingComputer",
-        "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+        "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
         "cve": []
     },
     {
-        "title": "Liberty Mutual investigates data breach after hackers email customers",
-        "date": "Sun, 06 Dec 2026 16:01:30 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+        "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+        "date": "Mon, 07 Dec 2026 17:15:18 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
         "source": "BleepingComputer",
-        "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their person",
+        "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
         "cve": []
     },
     {
-        "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-        "date": "Sun, 06 Dec 2026 13:36:49 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+        "title": "LG Energy Solution cyberattack disrupts global production",
+        "date": "Mon, 07 Dec 2026 15:30:40 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
         "source": "BleepingComputer",
-        "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+        "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
         "cve": []
     },
     {
-        "title": "FBI urges automated defenses against AI-powered cyberattacks",
-        "date": "Sun, 06 Dec 2026 12:23:14 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+        "title": "HashiCorp GitHub breach exposes keys used to publish software",
+        "date": "Mon, 07 Dec 2026 13:25:28 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
         "source": "BleepingComputer",
-        "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident",
+        "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. ",
         "cve": []
     },
     {
-        "title": "Monash IVF data breach exposes fertility, patient data",
-        "date": "Sun, 06 Dec 2026 10:13:25 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+        "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+        "date": "Mon, 07 Dec 2026 10:00:10 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
         "source": "BleepingComputer",
-        "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+        "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's",
         "cve": []
     },
     {
-        "title": "Mixpanel discloses new security breach impacting customers",
-        "date": "Sat, 05 Dec 2026 15:33:30 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+        "title": "DoorDash hack allegedly exposed 274 million email addresses",
+        "date": "Mon, 07 Dec 2026 09:51:42 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
         "source": "BleepingComputer",
-        "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+        "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
         "cve": []
     },
     {
-        "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-        "date": "Sat, 05 Dec 2026 14:29:11 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+        "title": "TeamViewer urges customers to patch max severity RCE chain",
+        "date": "Mon, 07 Dec 2026 07:21:42 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
         "source": "BleepingComputer",
-        "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+        "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
         "cve": []
     },
     {
-        "title": "GL.iNet admits using reverse shells on routers during breach response",
-        "date": "Sat, 05 Dec 2026 10:05:15 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+        "title": "NRG Energy discloses data breach exposing customer information",
+        "date": "Mon, 07 Dec 2026 06:18:27 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
         "source": "BleepingComputer",
-        "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as susp",
+        "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
         "cve": []
     },
     {
-        "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-        "date": "Sat, 05 Dec 2026 09:10:19 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+        "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+        "date": "Mon, 07 Dec 2026 04:34:17 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
         "source": "BleepingComputer",
-        "summary": "[...]",
+        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited",
         "cve": []
     },
     {
-        "title": "G.SKILL website hacked to distribute malware in software downloads",
-        "date": "Fri, 04 Dec 2026 16:56:42 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+        "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+        "date": "Mon, 07 Dec 2026 03:30:41 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
         "source": "BleepingComputer",
-        "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows device",
+        "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+        "cve": []
+    },
+    {
+        "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+        "date": "Mon, 07 Dec 2026 23:20:04 +0530",
+        "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+        "source": "The Hacker News",
+        "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the l",
+        "cve": []
+    },
+    {
+        "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+        "date": "Mon, 07 Dec 2026 21:42:42 +0530",
+        "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+        "source": "The Hacker News",
+        "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscriptio",
+        "cve": []
+    },
+    {
+        "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+        "date": "Mon, 07 Dec 2026 19:14:30 +0530",
+        "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+        "source": "The Hacker News",
+        "summary": "Attackers using AI only have to change one thing to beat a single-stage detection.\n\nAn AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, a",
+        "cve": []
+    },
+    {
+        "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+        "date": "Mon, 07 Dec 2026 18:26:26 +0530",
+        "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+        "source": "The Hacker News",
+        "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.\n\nThe vulnera",
+        "cve": []
+    },
+    {
+        "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+        "date": "Mon, 07 Dec 2026 17:09:40 +0530",
+        "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+        "source": "The Hacker News",
+        "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gath",
+        "cve": []
+    },
+    {
+        "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+        "date": "Mon, 07 Dec 2026 13:58:10 +0530",
+        "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+        "source": "The Hacker News",
+        "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover,",
+        "cve": []
+    },
+    {
+        "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+        "date": "Mon, 07 Dec 2026 11:46:21 +0530",
+        "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+        "source": "The Hacker News",
+        "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.\n\nA specially crafted email ",
+        "cve": [
+            "CVE-2026-145693"
+        ]
+    },
+    {
+        "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+        "date": "Mon, 07 Dec 2026 11:12:14 +0530",
+        "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+        "source": "The Hacker News",
+        "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.\n\nThe vulnerability, tracke",
         "cve": []
     },
     {
@@ -96,147 +162,83 @@
         "cve": []
     },
     {
-        "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-        "date": "Sat, 05 Dec 2026 16:47:01 +0530",
-        "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-        "source": "The Hacker News",
-        "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2",
-        "cve": []
-    },
-    {
-        "title": "The State of Cybersecurity in the Age of AI",
-        "date": "Sat, 05 Dec 2026 16:46:48 +0530",
-        "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-        "source": "The Hacker News",
-        "summary": "Insights and innovations from the companies shaping what comes next\n\nFeaturing:\n\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, an",
-        "cve": []
-    },
-    {
-        "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-        "date": "Sat, 05 Dec 2026 16:34:59 +0530",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-        "source": "The Hacker News",
-        "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.\n\nThe vulnerabilities, whic",
-        "cve": []
-    },
-    {
-        "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-        "date": "Sat, 05 Dec 2026 11:25:22 +0530",
-        "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-        "source": "The Hacker News",
-        "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from ",
-        "cve": []
-    },
-    {
-        "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-        "date": "Sat, 05 Dec 2026 11:21:09 +0530",
-        "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-        "source": "The Hacker News",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management",
-        "cve": []
-    },
-    {
-        "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-        "date": "Fri, 04 Dec 2026 21:46:11 +0530",
-        "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-        "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities sinc",
-        "cve": []
-    },
-    {
-        "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-        "date": "Fri, 04 Dec 2026 17:32:04 +0530",
-        "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-        "source": "The Hacker News",
-        "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an a",
-        "cve": []
-    },
-    {
-        "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-        "date": "Fri, 04 Dec 2026 17:06:14 +0530",
-        "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-        "source": "The Hacker News",
-        "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own ",
-        "cve": []
-    },
-    {
-        "title": "Hackers Are Actively Exploiting Exchange 0-Day Flaw to Target Outlook Webmail Users",
-        "date": "Mon, 07 Dec 2026 03:55:05 +0000",
-        "url": "https://cybersecuritynews.com/exchange-server-0-day-exploited/",
+        "title": "Hackers Steal HashiCorp Release Keys That Could Turn Trusted Terraform and Vault Updates Malicious",
+        "date": "Mon, 07 Dec 2026 14:41:58 +0000",
+        "url": "https://cybersecuritynews.com/steal-hashicorp-release-keys/",
         "source": "CyberSecurityNews",
-        "summary": "Microsoft has confirmed that attackers are exploiting a critical Microsoft Exchange Server vulnerability that can let them read or send email through a victim’s Outlook webmail session. The vulnerabil",
+        "summary": "Hackers used two HashiCorp automation accounts to push malicious branches to 12 GitHub repositories on December 5, 2026, exposing what appear to be production and staging release keys. The theft could",
         "cve": []
     },
     {
-        "title": "OpenSSH Dropped Ed25519 as Default Key and Upgraded to ECDSA P-384 Curve",
-        "date": "Mon, 07 Dec 2026 01:40:19 +0000",
-        "url": "https://cybersecuritynews.com/openssh-ecdsa-p-384-default-key/",
+        "title": "Hackers Use Stolen Payment Certificate to Process $265,000 in Fraudulent Payouts in Under an Hour",
+        "date": "Mon, 07 Dec 2026 14:20:55 +0000",
+        "url": "https://cybersecuritynews.com/payment-certificate/",
         "source": "CyberSecurityNews",
-        "summary": "OpenSSH developers changed the project’s development branch on December 3, 2026, so ssh-keygen creates an ECDSA key using the NIST P-384 curve when users run it without options. The upstream commit re",
+        "summary": "Hackers used a Chilean logistics and e-commerce company’s stolen payment certificate and private key to submit 49 fraudulent payouts worth 249 million Chilean pesos, or about $265,000, in under an hou",
         "cve": []
     },
     {
-        "title": "Hackers Use AI to Breach DoorDash and Steal Users’ Home Addresses and Phone Numbers",
-        "date": "Sun, 06 Dec 2026 12:56:50 +0000",
-        "url": "https://cybersecuritynews.com/hackers-use-ai-to-breach-doordash/",
+        "title": "Critical TeamViewer Vulnerability Lets an Attacker Execute Code Over a Network",
+        "date": "Mon, 07 Dec 2026 14:17:45 +0000",
+        "url": "https://cybersecuritynews.com/teamviewer-remote-code-execution/",
         "source": "CyberSecurityNews",
-        "summary": "On December 3, 2026, DoorDash disclosed that hackers used automated artificial intelligence tools to access user data, including phone numbers and delivery addresses. DoorDash discovered the breach in",
+        "summary": "TeamViewer released security updates on December 7, 2026, to fix a critical vulnerability chain that could let an attacker run code on an affected device over a network without signing in. The issue, ",
         "cve": []
     },
     {
-        "title": "FBI Warns Hackers Are Using ARTEX AI to Automate Cyberattacks on US Government and Businesses",
-        "date": "Sun, 06 Dec 2026 06:08:51 +0000",
-        "url": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/",
+        "title": "AppViewX Strengthens Leadership Team Following Year of Growth and Product Expansion",
+        "date": "Mon, 07 Dec 2026 14:14:58 +0000",
+        "url": "https://cybersecuritynews.com/appviewx-strengthens-leadership-team-following-year-of-growth-and-product-expansion/",
         "source": "CyberSecurityNews",
-        "summary": "The Federal Bureau of Investigation (FBI) has warned that hackers are using an AI tool called ARTEX to automate cyberattacks against US government agencies and private companies. The warning came on D",
+        "summary": "New York, USA, December 7th, 2026, CyberNewswire Former Microsoft, CyberArk, and SafeBreach executives join as company accelerates machine and agent identity security strategy heading into 2027. AppVi",
         "cve": []
     },
     {
-        "title": "Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
-        "date": "Sun, 06 Dec 2026 02:34:06 +0000",
-        "url": "https://cybersecuritynews.com/woolworths-data-breach-2/",
+        "title": "Panorays Research: 94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure",
+        "date": "Mon, 07 Dec 2026 14:12:58 +0000",
+        "url": "https://cybersecuritynews.com/panorays-research-94-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure/",
         "source": "CyberSecurityNews",
-        "summary": "Woolworths Group has confirmed that cybercriminals stole customer information after breaking into a database holding about 14 million Australian customer and Everyday Rewards member records. The super",
+        "summary": "NEW YORK, USA, December 7th, 2026, CyberNewswire Panorays, a global provider of third-party security risk management software, has released new research examining the extent of enterprise supply chain",
         "cve": []
     },
     {
-        "title": "OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography",
-        "date": "Sat, 05 Dec 2026 18:25:15 +0000",
-        "url": "https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/",
+        "title": "Telegram Voice Message Flaw Lets Attackers Hack Devices with One Tap",
+        "date": "Mon, 07 Dec 2026 13:22:54 +0000",
+        "url": "https://cybersecuritynews.com/telegram-voice-message-flaw/",
         "source": "CyberSecurityNews",
-        "summary": "OpenAI and Anthropic confirmed that researchers at the two companies independently discovered weaknesses in some of the cryptography that protects the internet while testing unreleased AI models. The ",
+        "summary": "Playing a Telegram voice message can hand an attacker control of a phone or computer. Kirill Firsov, co-founder and CTO of the security firm FearsOff, disclosed the remote code execution flaw on Decem",
         "cve": []
     },
     {
-        "title": "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents",
-        "date": "Sat, 05 Dec 2026 11:52:13 +0000",
-        "url": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/",
+        "title": "SnowSoul Ransomware Can Destroy Original Files and Leave Victims Unable to Recover Data",
+        "date": "Mon, 07 Dec 2026 13:08:17 +0000",
+        "url": "https://cybersecuritynews.com/snowsoul-ransomwareyou/",
         "source": "CyberSecurityNews",
-        "summary": "Attackers began targeting a critical vulnerability in JetBrains TeamCity On-Premises just one day after its public disclosure. The issue, tracked as CVE-2026-136858, allows an attacker without a TeamC",
+        "summary": "SnowSoul ransomware can destroy original files before confirming that their encrypted replacements are usable. One version can accept an incomplete replacement and destroy the original anyway. Another",
         "cve": []
     },
     {
-        "title": "DDoS Protection: How PingPlayers Defends Small Game ServersDDoS Protection: How PingPlayers Defends Small Game Servers",
-        "date": "Sat, 05 Dec 2026 10:39:08 +0000",
-        "url": "https://cybersecuritynews.com/ddos-protection-for-small-game-servers/",
+        "title": "Hackers Use AI to Breach Interac and Access Customer Data and Payment Card Numbers",
+        "date": "Mon, 07 Dec 2026 12:18:05 +0000",
+        "url": "https://cybersecuritynews.com/interac-data-breach/",
         "source": "CyberSecurityNews",
-        "summary": "Owners of small multiplayer servers often assume that DDoS attackers have bigger targets to chase. The attack data, however, points the other way. In Cloudflare&#8217;s DDoS Threat Report for the firs",
+        "summary": "Interac detected an AI-assisted breach of its back-office reporting tools on November 23, exposing customer contact details and partial card numbers, and contained it within 24 hours. Interac Debit, I",
         "cve": []
     },
     {
-        "title": "NIST Urges Urgent Shift to Quantum-Safe Encryption Following Anthropic AI Research",
-        "date": "Sat, 05 Dec 2026 06:47:40 +0000",
-        "url": "https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/",
+        "title": "NSA Weighs Sweeping Restrictions on AI-Powered Cryptography Research Over Encryption Risks",
+        "date": "Mon, 07 Dec 2026 12:13:44 +0000",
+        "url": "https://cybersecuritynews.com/nsa-weighs-ai-cryptography-restrictions/",
         "source": "CyberSecurityNews",
-        "summary": "The U.S. National Institute of Standards and Technology (NIST) plans to speed up the retirement of cryptography that future quantum computers could break. In a Dec. 3 statement, the agency said it wou",
+        "summary": "The U.S. National Security Agency is weighing broad restrictions on AI-powered cryptography research, including requiring government security clearances for some sensitive work. Reuters, citing two pe",
         "cve": []
     },
     {
-        "title": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
-        "date": "Sat, 05 Dec 2026 06:30:10 +0000",
-        "url": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/",
+        "title": "Google Formbox Vulnerability Exposed Cloud Credentials and Enabled Remote Code Execution",
+        "date": "Mon, 07 Dec 2026 12:06:54 +0000",
+        "url": "https://cybersecuritynews.com/google-formbox-rce-vulnerability/",
         "source": "CyberSecurityNews",
-        "summary": "The Cybersecurity and Infrastructure Security Agency has warned that attackers are exploiting a critical Microsoft Azure API Management vulnerability that allows unauthorized administrative operations",
+        "summary": "Google fixed a vulnerability in Formbox, its web form hosting service, that let security researcher Simon Koeck run Python code on a Google server without signing in. The affected application was reac",
         "cve": []
     },
     {
@@ -320,83 +322,83 @@
         "cve": []
     },
     {
-        "title": "No Password to Steal: How Passkeys Are Changing Gaming Account Security",
-        "date": "Sat, 05 Dec 2026 14:27:43 +0000",
-        "url": "https://gbhackers.com/no-password-to-steal-how-passkeys-are-changing-gaming-account-security/",
+        "title": "AppViewX Strengthens Leadership Team Following Year of Growth and Product Expansion",
+        "date": "Mon, 07 Dec 2026 14:15:07 +0000",
+        "url": "https://gbhackers.com/appviewx-strengthens-leadership-team-following-year-of-growth-and-product-expansion/",
         "source": "GBHackers",
-        "summary": "Gaming accounts can hold more value than many players realize. Depending on the platform, a single password could protect years of purchases and a library of games worth thousands of dollars. That’s n",
+        "summary": "New York, USA, December 7th, 2026, CyberNewswire Former Microsoft, CyberArk, and SafeBreach executives join as company accelerates machine and agent identity security strategy heading into 2027. AppVi",
         "cve": []
     },
     {
-        "title": "Hackers Deploy New PhantomNet Backdoor to Target Government and Enterprise Networks",
-        "date": "Sat, 05 Dec 2026 08:46:10 +0000",
-        "url": "https://gbhackers.com/new-phantomnet-backdoor/",
+        "title": "Panorays Research: 94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure",
+        "date": "Mon, 07 Dec 2026 14:13:06 +0000",
+        "url": "https://gbhackers.com/panorays-research-94-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure/",
         "source": "GBHackers",
-        "summary": "Hackers deployed an updated PhantomNet backdoor in Russia’s HelloNet espionage campaign, using a WebAssembly loader to maintain access and modular plugins to execute commands and transfer files. Kaspe",
+        "summary": "NEW YORK, USA, December 7th, 2026, CyberNewswire Panorays, a global provider of third-party security risk management software, has released new research examining the extent of enterprise supply chain",
         "cve": []
     },
     {
-        "title": "Hackers Use 1,075 YouTube Videos to Spread Malicious Chrome Extensions Targeting Roblox Players",
-        "date": "Sat, 05 Dec 2026 08:08:38 +0000",
-        "url": "https://gbhackers.com/1075-youtube-videos-malicious-chrome-extensions/",
+        "title": "Telegram RCE Vulnerability Lets Hackers Execute Malicious Code via Voice Messages",
+        "date": "Mon, 07 Dec 2026 13:34:31 +0000",
+        "url": "https://gbhackers.com/telegram-rce-vulnerability/",
         "source": "GBHackers",
-        "summary": "A newly identified 1,075 YouTube videos promoting malicious Chrome extensions disguised as Roblox utilities. Published across 334 channels, the videos amassed 3.57 million views by November 23, 2026, ",
+        "summary": "Security researchers revealed a vulnerability in Telegram on December 7, 2026, that could let an attacker execute malicious code when a recipient plays a voice message. Researcher Kirill Firsov noted ",
         "cve": []
     },
     {
-        "title": "AWS Launches Open-Source Credential Daemon to Protect Cloud Credentials From AI Agent Attacks",
-        "date": "Sat, 05 Dec 2026 07:47:30 +0000",
-        "url": "https://gbhackers.com/aws-launches-open-source-credential-daemon/",
+        "title": "Mozilla Firefox Use-After-Free Vulnerability Lets Attackers Crash Browsers via Malicious Web Pages",
+        "date": "Mon, 07 Dec 2026 11:46:15 +0000",
+        "url": "https://gbhackers.com/mozilla-firefox-use-after-free-vulnerability/",
         "source": "GBHackers",
-        "summary": "Amazon Web Services released AWS Credential Daemon (credsd) on December 4, 2026, to protect cloud credentials on developer workstations. Licensed under Apache 2.0, the daemon encrypts long-lived secre",
+        "summary": "Mozilla patched a use-after-free vulnerability in Firefox’s WebRender graphics component that lets a malicious web page crash an affected browser process. Tracked as CVE-2026-124906, the flaw was disc",
         "cve": []
     },
     {
-        "title": "Microsoft Edge to Introduce Merkle Tree Certificates for Post-Quantum Authentication",
-        "date": "Sat, 05 Dec 2026 07:30:44 +0000",
-        "url": "https://gbhackers.com/microsoft-edge-merkle-tree-certificates/",
+        "title": "NSA Considers Sweeping Restrictions on AI-Powered Cryptography Research",
+        "date": "Mon, 07 Dec 2026 11:40:07 +0000",
+        "url": "https://gbhackers.com/nsa-considers-sweeping-restrictions-on-ai/",
         "source": "GBHackers",
-        "summary": "Microsoft plans to introduce Merkle Tree Certificates (MTCs) in Edge in early 2027, bringing post-quantum server authentication to HTTPS. In its December 4 announcement, the Edge team also set a March",
+        "summary": "The US National Security Agency (NSA) is considering implementing restrictions on AI-powered cryptography research. These measures could include requiring security clearances for sensitive projects, l",
         "cve": []
     },
     {
-        "title": "Hackers Exploit GeoVision Camera Software to Deploy XMRig Cryptominer on Windows Systems",
-        "date": "Sat, 05 Dec 2026 07:07:14 +0000",
-        "url": "https://gbhackers.com/exploit-geovision-camera-software/",
+        "title": "Hackers Steal HashiCorp Release Keys, Putting Terraform and Vault Updates at Risk",
+        "date": "Mon, 07 Dec 2026 10:52:53 +0000",
+        "url": "https://gbhackers.com/hashicorp-release-keys/",
         "source": "GBHackers",
-        "summary": "Attackers abused internet-exposed GeoVision camera management software to execute commands on Windows hosts, tamper with Microsoft Defender, and deploy the XMRig cryptominer. Huntress reported malicio",
+        "summary": "Attackers used two HashiCorp bot accounts to steal CI/CD secrets, including release-signing credentials, from at least six repositories. They have not published a malicious release yet. The next relea",
         "cve": []
     },
     {
-        "title": "Let’s Encrypt to Introduce Post-Quantum TLS Certificates in February 2027",
-        "date": "Fri, 04 Dec 2026 13:00:14 +0000",
-        "url": "https://gbhackers.com/lets-encrypt-post-quantum-tls-certificates/",
+        "title": "Hackers Exploit NVIDIA GPU Driver Vulnerability to Breach NHN Cloud Data Center",
+        "date": "Mon, 07 Dec 2026 10:50:28 +0000",
+        "url": "https://gbhackers.com/hackers-exploit-nvidia-gpu-driver-vulnerability/",
         "source": "GBHackers",
-        "summary": "Let’s Encrypt is accelerating development of post-quantum TLS certificates and aims to make them generally available in early February 2027. Josh Aas said the certificate authority is building the sof",
+        "summary": "NHN Cloud confirmed that an attacker exploited a vulnerability in an NVIDIA graphics processing unit driver to breach its Gwangju, South Korea, data center. The attacker gained unauthorized access to ",
         "cve": []
     },
     {
-        "title": "Hackers Hijack IT Management Servers Used to Control Customers’ Computers",
-        "date": "Fri, 04 Dec 2026 12:45:56 +0000",
-        "url": "https://gbhackers.com/it-management-servers-hijacked/",
+        "title": "Cyberattack Forces LG Energy Solution to Shut Down All Global Production Facilities",
+        "date": "Mon, 07 Dec 2026 10:31:37 +0000",
+        "url": "https://gbhackers.com/cyberattack-forces-lg-energy-solution-to-shut-down/",
         "source": "GBHackers",
-        "summary": "Threat actors are exploiting a public proof-of-concept for N-able N-central. The flaw, tracked as CVE-2026-90436, gives them root on servers that manage every customer endpoint behind a managed servic",
+        "summary": "LG Energy Solution temporarily halted production at all its manufacturing facilities worldwide after confirming an external cyberattack in the early hours of December 6, 2026. The South Korean battery",
         "cve": []
     },
     {
-        "title": "DoorDash Confirms Data Breach After Hackers Use AI Tools to Steal User Information",
-        "date": "Fri, 04 Dec 2026 12:45:21 +0000",
-        "url": "https://gbhackers.com/doordash-confirms-data-breach-2/",
+        "title": "Microsoft Active Directory Vulnerability Allows Hackers to Hijack Kerberos Service Tickets",
+        "date": "Mon, 07 Dec 2026 10:01:44 +0000",
+        "url": "https://gbhackers.com/microsoft-active-directory-vulnerability/",
         "source": "GBHackers",
-        "summary": "DoorDash has confirmed that attackers used automated AI tools to access user information in a data breach discovered in November 2026. DoorDash notified affected users in the United States, Canada, Au",
+        "summary": "A vulnerability in Microsoft Active Directory Domain Services can let an authenticated attacker with delegated permissions hijack newly issued Kerberos service tickets. Tracked as CVE-2026-118148, the",
         "cve": []
     },
     {
-        "title": "OpenMage Magento Zero-Day Vulnerability Actively Exploited to Deploy Web Shells on Online Stores",
-        "date": "Fri, 04 Dec 2026 12:36:27 +0000",
-        "url": "https://gbhackers.com/openmage-magento-zero-day-vulnerability/",
+        "title": "Parrot OS 7.5 Released With New Hacking Tools, Linux Kernel 7.2.11 and Hyprland Desktop",
+        "date": "Mon, 07 Dec 2026 09:35:06 +0000",
+        "url": "https://gbhackers.com/parrot-os-7-5-released-with-new-hacking-tools/",
         "source": "GBHackers",
-        "summary": "OpenMage maintainers have patched a zero-day vulnerability in the platform’s legacy product media API after attackers used it to install a web shell on an online store running OpenMage LTS 20.19.1. Th",
+        "summary": "Parrot Security released Parrot OS 7.5 on December 5, 2026. This update includes new security tools, the Linux kernel version 7.2.11, and a live image featuring the Hyprland desktop environment. While",
         "cve": []
     }
 ]
