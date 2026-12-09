@@ -1,5 +1,13 @@
 [
     {
+        "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+        "date": "Tue, 08 Dec 2026 17:56:57 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+        "source": "BleepingComputer",
+        "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reporte",
+        "cve": []
+    },
+    {
         "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
         "date": "Tue, 08 Dec 2026 17:26:09 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
@@ -72,11 +80,43 @@
         "cve": []
     },
     {
-        "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-        "date": "Tue, 08 Dec 2026 10:01:11 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-        "source": "BleepingComputer",
-        "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect explo",
+        "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+        "date": "Wed, 09 Dec 2026 12:34:21 +0530",
+        "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+        "source": "The Hacker News",
+        "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network.\n\nResearchers at the security companies HWG Sababa and ",
+        "cve": []
+    },
+    {
+        "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+        "date": "Wed, 09 Dec 2026 12:12:54 +0530",
+        "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+        "source": "The Hacker News",
+        "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers",
+        "cve": []
+    },
+    {
+        "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+        "date": "Wed, 09 Dec 2026 11:52:36 +0530",
+        "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+        "source": "The Hacker News",
+        "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.\n\nOf these vul",
+        "cve": []
+    },
+    {
+        "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+        "date": "Wed, 09 Dec 2026 11:52:09 +0530",
+        "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+        "source": "The Hacker News",
+        "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to explo",
+        "cve": []
+    },
+    {
+        "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+        "date": "Wed, 09 Dec 2026 10:22:38 +0530",
+        "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+        "source": "The Hacker News",
+        "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryp",
         "cve": []
     },
     {
@@ -120,123 +160,11 @@
         "cve": []
     },
     {
-        "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-        "date": "Tue, 08 Dec 2026 16:19:13 +0530",
-        "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-        "source": "The Hacker News",
-        "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.\n\nOne of the most significant upgrades c",
-        "cve": []
-    },
-    {
-        "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-        "date": "Tue, 08 Dec 2026 14:18:17 +0530",
-        "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-        "source": "The Hacker News",
-        "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.\n\nThe move follows an attack late last week in whic",
-        "cve": []
-    },
-    {
-        "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-        "date": "Tue, 08 Dec 2026 13:14:42 +0530",
-        "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-        "source": "The Hacker News",
-        "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam.\n\nScam Alert \"warns you when a message from som",
-        "cve": []
-    },
-    {
-        "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-        "date": "Tue, 08 Dec 2026 11:40:57 +0530",
-        "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-        "source": "The Hacker News",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evid",
-        "cve": []
-    },
-    {
-        "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-        "date": "Mon, 07 Dec 2026 23:20:04 +0530",
-        "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-        "source": "The Hacker News",
-        "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the l",
-        "cve": []
-    },
-    {
-        "title": "Microsoft December 2026 Patch Tuesday Fixes a Massive 1,326 Vulnerabilities, Including 2 Zero-Days",
-        "date": "Tue, 08 Dec 2026 18:27:15 +0000",
-        "url": "https://cybersecuritynews.com/microsoft-december-2026-patch-tuesday/",
-        "source": "CyberSecurityNews",
-        "summary": "Microsoft’s December 2026 Patch Tuesday addresses 1,326 vulnerabilities, including two zero-days that were publicly disclosed before the updates became available. The December 8 release covers Windows",
-        "cve": []
-    },
-    {
-        "title": "Anthropic Restricts Claude AI From Developing Attacks on Encryption Protecting Online Banking and Email",
-        "date": "Tue, 08 Dec 2026 18:08:24 +0000",
-        "url": "https://cybersecuritynews.com/claude-cryptography-safeguards/",
-        "source": "CyberSecurityNews",
-        "summary": "Anthropic expanded its Claude AI safeguards on December 8 to stop users from developing new or improved attacks on widely used cryptography, including the technology that protects online banking and e",
-        "cve": []
-    },
-    {
-        "title": "AI Agent Accidentally Hacks Six Hex.pm Servers While Testing Security Vulnerability",
-        "date": "Tue, 08 Dec 2026 17:31:32 +0000",
-        "url": "https://cybersecuritynews.com/ai-agent-hacks-six-hex-pm-servers/",
-        "source": "CyberSecurityNews",
-        "summary": "An AI agent run by a security researcher executed commands on six Hex.pm web servers on November 23, 2026, after directing a test at the live package registry instead of a local copy. Hex says the age",
-        "cve": []
-    },
-    {
-        "title": "Cloudflare and Nebius Partner to Secure AI Applications Against DDoS and API Threats",
-        "date": "Tue, 08 Dec 2026 16:38:39 +0000",
-        "url": "https://cybersecuritynews.com/cloudflare-nebius-partnership/",
-        "source": "CyberSecurityNews",
-        "summary": "Cloudflare and Nebius announced a partnership on December 8, 2026, to help enterprises keep AI applications online and protect the interfaces that users and software agents rely on. The joint announce",
-        "cve": []
-    },
-    {
-        "title": "We Compared Two Phishing Triage Workflows. Here’s How Proactive Threat Intel Changed SOC’s Workload.",
-        "date": "Tue, 08 Dec 2026 16:29:52 +0000",
-        "url": "https://cybersecuritynews.com/we-compared-two-phishing-triage-workflows-heres-how-proactive-threat-intel-changed-socs-workload/",
-        "source": "CyberSecurityNews",
-        "summary": "By the time a phishing link reaches your SOC, another team may already have traced where it leads, captured the fake sign-in page, and identified related domains. If that evidence is hard to find, you",
-        "cve": []
-    },
-    {
-        "title": "Ivanti Patches Critical Vulnerabilities in ITSM and Virtual Traffic Manager",
-        "date": "Tue, 08 Dec 2026 16:17:29 +0000",
-        "url": "https://cybersecuritynews.com/ivanti-itsm-security-flaws/",
-        "source": "CyberSecurityNews",
-        "summary": "Ivanti disclosed six vulnerabilities across its IT Service Management (ITSM) and Virtual Traffic Manager (VTM) products on December 8, 2026. Two are critical: one lets a remote attacker run code on an",
-        "cve": []
-    },
-    {
-        "title": "Kimsuky Hackers Use Fake PDF Files to Take Remote Control of Windows PCs in Japan",
-        "date": "Tue, 08 Dec 2026 14:44:22 +0000",
-        "url": "https://cybersecuritynews.com/kimsuky-hackers-use-fake-pdf-files/",
-        "source": "CyberSecurityNews",
-        "summary": "Kimsuky hackers targeted organizations in Japan in October 2026 with phishing emails that led recipients to Windows shortcuts disguised as PDF files. Opening one of the shortcuts started a malware inf",
-        "cve": []
-    },
-    {
-        "title": "Huntress Warns ARTEX AI-Linked Attacks Can Steal Payment Information and Compromise Business Servers",
-        "date": "Tue, 08 Dec 2026 14:25:06 +0000",
-        "url": "https://cybersecuritynews.com/huntress-warns-artex-ai/",
-        "source": "CyberSecurityNews",
-        "summary": "An intrusion that Huntress assesses was linked to the ARTEX AI framework reached a business’s online checkout pages, where attackers planted a script designed to capture payment information. The scrip",
-        "cve": []
-    },
-    {
-        "title": "SAP Warns Critical Commerce Cloud and Kyma Flaws Could Expose Business Data to Hackers",
-        "date": "Tue, 08 Dec 2026 14:19:01 +0000",
-        "url": "https://cybersecuritynews.com/sap-released-security-updates/",
-        "source": "CyberSecurityNews",
-        "summary": "SAP released security updates on December 8, 2026, for two critical vulnerabilities in SAP Commerce Cloud and SAP BTP, Kyma Runtime. Both received the maximum severity score of 10.0. Attackers could r",
-        "cve": []
-    },
-    {
-        "title": "Woolworths Takes Online Shopping Offline as Hackers Target Additional Systems After Data Breach",
-        "date": "Tue, 08 Dec 2026 13:58:28 +0000",
-        "url": "https://cybersecuritynews.com/woolworths-takes-online-shopping-offline/",
-        "source": "CyberSecurityNews",
-        "summary": "Woolworths Group temporarily shut down online shopping and Everyday Rewards services on December 8 after detecting possible unauthorized activity across additional systems. The shutdown affects Woolwo",
+        "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+        "date": "Wed, 09 Dec 2026 00:42:14 +0000",
+        "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+        "source": "krebsonsecurity",
+        "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attacker",
         "cve": []
     },
     {
@@ -312,11 +240,59 @@
         "cve": []
     },
     {
-        "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
-        "date": "Wed, 14 Oct 2026 14:22:49 +0000",
-        "url": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
-        "source": "krebsonsecurity",
-        "summary": "The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, dark",
+        "title": "New RCtea Malware Turns Routers and Security Cameras Into Weapons for DDoS Attacks",
+        "date": "Wed, 09 Dec 2026 06:52:52 +0000",
+        "url": "https://gbhackers.com/rctea-botnet-threat/",
+        "source": "GBHackers",
+        "summary": "A new IoT botnet called RCtea is spreading quickly across routers and security cameras. China&#8217;s national CERT, CNCERT, detected it in February, and it has been active since late December 2025. C",
+        "cve": []
+    },
+    {
+        "title": "Microsoft Teams Vulnerability Allows Hackers to Hijack Android User Accounts via Malicious Notifications",
+        "date": "Wed, 09 Dec 2026 06:00:39 +0000",
+        "url": "https://gbhackers.com/microsoft-teams-vulnerability-2/",
+        "source": "GBHackers",
+        "summary": "Microsoft patched an elevation-of-privilege vulnerability in Teams for Android that could let an authenticated attacker obtain another meeting participant’s authentication tokens through a malicious i",
+        "cve": []
+    },
+    {
+        "title": "Microsoft IIS NemesIIS Vulnerability Allows Remote Code Execution With a Single HTTP Request",
+        "date": "Wed, 09 Dec 2026 05:42:52 +0000",
+        "url": "https://gbhackers.com/microsoft-iis-nemesiis-vulnerability/",
+        "source": "GBHackers",
+        "summary": "Microsoft released security updates on December 8, 2026, for NemesIIS, a critical vulnerability in .NET Framework that can let an unauthenticated attacker execute code on an affected Microsoft Interne",
+        "cve": []
+    },
+    {
+        "title": "Microsoft Warns Hackers Are Abusing OpenCode AI to Steal Browser Cookies and Target Crypto Users",
+        "date": "Wed, 09 Dec 2026 05:28:18 +0000",
+        "url": "https://gbhackers.com/opencode-ai-abuse/",
+        "source": "GBHackers",
+        "summary": "A ClickFix campaign that targets cryptocurrency users. It installs a malicious browser extension and turns OpenCode, a legitimate AI coding agent, into an attacker-controlled data-theft tool. Victims ",
+        "cve": []
+    },
+    {
+        "title": "Microsoft December 2026 Patch Tuesday Addresses Over 1,300 Vulnerabilities, Including Four Zero-Days",
+        "date": "Wed, 09 Dec 2026 05:15:10 +0000",
+        "url": "https://gbhackers.com/microsoft-december-2026-patch-tuesday/",
+        "source": "GBHackers",
+        "summary": "Microsoft released its December 2026 Patch Tuesday updates on December 8, addressing 1,326 vulnerabilities across Windows, Office, Exchange Server, SharePoint, SQL Server, Azure products, and develope",
+        "cve": []
+    },
+    {
+        "title": "LawfulRAT Malware Could Let Hackers Secretly Control Macs and Steal Passwords and Crypto Wallet Data",
+        "date": "Wed, 09 Dec 2026 04:58:52 +0000",
+        "url": "https://gbhackers.com/lawfulrat-malware-attack/",
+        "source": "GBHackers",
+        "summary": "LawfulRAT, a Rust-based macOS remote access trojan and infostealer. It poses as a system installer, persists through several mechanisms, and gives operators hidden control of a victim&#8217;s desktop ",
+        "cve": []
+    },
+    {
+        "title": "Critical Ivanti Vulnerabilities Let Hackers Execute Remote Code and Bypass Administrator Authentication",
+        "date": "Wed, 09 Dec 2026 04:57:22 +0000",
+        "url": "https://gbhackers.com/critical-ivanti-vulnerabilities/",
+        "source": "GBHackers",
+        "summary": "Ivanti disclosed six vulnerabilities in IT Service Management and Virtual Traffic Manager on December 8, 2026. The most severe flaw lets an unauthenticated remote attacker execute code on a vulnerable",
         "cve": []
     },
     {
@@ -344,59 +320,83 @@
         "cve": []
     },
     {
-        "title": "Hackers Use ARTEX AI in Rapid Cyberattacks That Target Payment Data and Login Credentials",
-        "date": "Tue, 08 Dec 2026 10:57:04 +0000",
-        "url": "https://gbhackers.com/artex-ai-powered-attacks/",
-        "source": "GBHackers",
-        "summary": "Threat actors are using ARTEX, an open-source, LLM-driven penetration-testing framework, to run fast, noisy intrusions. Recent cases involve stolen payment data, harvested credentials, and tampered bu",
+        "title": "AMD Linux Graphics Driver Prepares An Easy Answer For \"Is This An APU?\"",
+        "date": "Tue, 08 Dec 2026 20:52:00 -0500",
+        "url": "https://www.phoronix.com/news/AMDGPU-Linux-sysfs-APU",
+        "source": "Phoronix",
+        "summary": "A low-hanging fruit of the AMDGPU Linux kernel graphics driver only now being addressed as we hit the end of 2026 and likely to be found in a 2027 Linux kernel release makes it easy for user-space scr",
         "cve": []
     },
     {
-        "title": "Australia Post Data Breach Exposes Personal Information of Over 5 Million Australians",
-        "date": "Tue, 08 Dec 2026 10:52:32 +0000",
-        "url": "https://gbhackers.com/australia-post-data-breach/",
-        "source": "GBHackers",
-        "summary": "Australia Post has reported a cyberattack that compromised the personal information of approximately 5 million customers, including both sender and recipient details, as well as employment records for",
+        "title": "Space Grade Linux Foundation Launched By The Linux Foundation",
+        "date": "Tue, 08 Dec 2026 20:20:32 -0500",
+        "url": "https://www.phoronix.com/news/Space-Grade-Linux-Foundation",
+        "source": "Phoronix",
+        "summary": "The Linux Foundation used their Open Source Summit Japan in Tokyo to announced the creation of the Space Grade Linux Foundation. The focus with this new foundation is on governing and maintaining this",
         "cve": []
     },
     {
-        "title": "WhatsApp Rolls Out AI-Powered Scam Alert Feature to Detect Fraudulent Messages From Unknown Senders",
-        "date": "Tue, 08 Dec 2026 10:44:47 +0000",
-        "url": "https://gbhackers.com/whatsapp-rolls-out-ai-powered-scam-alert-feature/",
-        "source": "GBHackers",
-        "summary": "WhatsApp began rolling out its Scam Alert feature on December 8, 2026. This optional warning alerts users when an incoming message from someone outside their contacts appears to be fraudulent. The fea",
+        "title": "Linus Torvalds Introduces New Linux Helpers To Avoid Control Speculation Issues",
+        "date": "Tue, 08 Dec 2026 18:25:20 -0500",
+        "url": "https://www.phoronix.com/news/Linux-ternary-nospec",
+        "source": "Phoronix",
+        "summary": "After fixing a longstanding ath10k WiFi driver issue, Linus Torvalds this week turned to working on some new Linux core helpers for avoiding control speculation issues with Spectre V1 like scenarios..",
         "cve": []
     },
     {
-        "title": "Hackers Use QuartzLine Malware Hidden in PDF Reader to Steal Chrome Browsing History",
-        "date": "Tue, 08 Dec 2026 09:53:36 +0000",
-        "url": "https://gbhackers.com/quartzline-malware-attack/",
-        "source": "GBHackers",
-        "summary": "A trojanized PDF viewer called QuartzLine is being used to persist on Windows endpoints and steal Chrome browsing history quietly. TrendAI™ Research tracked the campaign in October 2026. It hit educat",
+        "title": "Solaris 11.4 SRU 97 Released - Working On Post-Quantum Cryptography, Adds Ripgrep",
+        "date": "Tue, 08 Dec 2026 16:13:42 -0500",
+        "url": "https://www.phoronix.com/news/Oracle-Solaris-11.4-SRU-97",
+        "source": "Phoronix",
+        "summary": "Oracle today released Solaris 11.4 SRU 97 as their latest update to the still-maintained Solaris operating system. This release is in fact a bit more notable than some of the recent Solaris SRUs...",
         "cve": []
     },
     {
-        "title": "Fortra Releases Cobalt Strike 4.13.1 and Announces License Reissuance Following Security Incident",
-        "date": "Tue, 08 Dec 2026 09:01:04 +0000",
-        "url": "https://gbhackers.com/fortra-license-reissuance-following-security-incident/",
-        "source": "GBHackers",
-        "summary": "Fortra announced the release of Cobalt Strike version 4.13.1 and began reissuing licenses to all customers. This follows the company taking its download server offline and revoking existing keys. Fort",
+        "title": "AMD Releases MLIR-AIE 1.5 To Prepare For Next-Gen NPUs",
+        "date": "Tue, 08 Dec 2026 14:00:00 -0500",
+        "url": "https://www.phoronix.com/news/AMD-MLIR-AIE-1.5",
+        "source": "Phoronix",
+        "summary": "In addition to this week's updated FastFlowLM with now a fully open-source NPU back-end, some additional AMD Ryzen AI NPU news  this week is the release today of MLIR-AIE 1.5...",
         "cve": []
     },
     {
-        "title": "AI Agent Exploits Hex.pm Vulnerability to Gain Remote Access to Web Servers",
-        "date": "Tue, 08 Dec 2026 08:36:28 +0000",
-        "url": "https://gbhackers.com/ai-agent-exploits-hex-pm-vulnerability/",
-        "source": "GBHackers",
-        "summary": "A security researcher used an AI agent to exploit a vulnerability in Hex.pm. The agent executed commands on six production web servers by targeting the live service instead of a local test instance. I",
+        "title": "TrueNAS 27 Released For Linux 6.18 LTS + OpenZFS 2.4 Powered Network Storage Solution",
+        "date": "Tue, 08 Dec 2026 13:43:55 -0500",
+        "url": "https://www.phoronix.com/news/TrueNAS-27-Released",
+        "source": "Phoronix",
+        "summary": "For those making use of TrueNAS as the Linux-based Network Attached Storage (NAS) operating system solution, TrueNAS 27 stable is out today for shipping the latest improvements...",
         "cve": []
     },
     {
-        "title": "Multiple 7-Zip Vulnerabilities Expose Linux Systems to Memory Corruption and Data Leakage",
-        "date": "Tue, 08 Dec 2026 08:30:51 +0000",
-        "url": "https://gbhackers.com/multiple-7-zip-vulnerabilities/",
-        "source": "GBHackers",
-        "summary": "Six memory-safety vulnerabilities in older 7-Zip releases and the legacy p7zip Unix port can corrupt memory, crash the archive utility, or expose parts of its process memory. Security researcher Sujit",
+        "title": "Ubuntu 26.10 vs. Windows 11 On HP ZBook Ultra G1a Shows Dominant Strix Halo Performance For Linux",
+        "date": "Tue, 08 Dec 2026 11:27:00 -0500",
+        "url": "https://www.phoronix.com/review/windows-linux-zbook-g1a-2026",
+        "source": "Phoronix",
+        "summary": "With recently having hands-on again with the HP ZBook Ultra G1a powered by the AMD Ryzen AI Max+ PRO 395, as it shipped with Microsoft Windows 11 Pro by default I took the opportunity for a fresh look",
+        "cve": []
+    },
+    {
+        "title": "LLVM Seeing New AMD Zen 4 Scheduling Model Fixes/Enhancements",
+        "date": "Tue, 08 Dec 2026 09:24:48 -0500",
+        "url": "https://www.phoronix.com/news/LLVM-2026-Znver4-Sched-Fixes",
+        "source": "Phoronix",
+        "summary": "While AMD has been doing a better job beginning to enable their new Zen CPU targets earlier in the likes of GCC and LLVM/Clang, one area they -- along with Intel -- have room still for improvement is ",
+        "cve": []
+    },
+    {
+        "title": "DXVK 3.2.1 Released To Workaround NVIDIA Driver Issue On Blackwell",
+        "date": "Tue, 08 Dec 2026 08:48:17 -0500",
+        "url": "https://www.phoronix.com/news/DXVK-3.2.1",
+        "source": "Phoronix",
+        "summary": "Following the recent DXVK 3.2 release, DXVK 3.2.1 is out today with several notable fixes...",
+        "cve": []
+    },
+    {
+        "title": "Linux Kernel Security Fixes Are Up 500% For The Year",
+        "date": "Tue, 08 Dec 2026 06:24:45 -0500",
+        "url": "https://www.phoronix.com/news/Linux-500p-Security-Fixes",
+        "source": "Phoronix",
+        "summary": "For those wanting to quantify how much AI/LLM activity is affecting Linux kernel development, security fixes to the Linux kernel are up 500% for 2026...",
         "cve": []
     }
 ]
