@@ -1,82 +1,138 @@
 [
     {
-        "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-        "date": "Tue, 08 Dec 2026 17:56:57 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+        "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+        "date": "Wed, 09 Dec 2026 18:05:10 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
         "source": "BleepingComputer",
-        "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reporte",
+        "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a securi",
         "cve": []
     },
     {
-        "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-        "date": "Tue, 08 Dec 2026 17:26:09 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+        "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+        "date": "Wed, 09 Dec 2026 15:57:15 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
         "source": "BleepingComputer",
-        "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+        "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
         "cve": []
     },
     {
-        "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-        "date": "Tue, 08 Dec 2026 16:55:55 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+        "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+        "date": "Wed, 09 Dec 2026 15:11:08 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
         "source": "BleepingComputer",
-        "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+        "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
         "cve": []
     },
     {
-        "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-        "date": "Tue, 08 Dec 2026 15:55:48 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+        "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+        "date": "Wed, 09 Dec 2026 10:52:58 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
         "source": "BleepingComputer",
-        "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+        "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code e",
         "cve": []
     },
     {
-        "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-        "date": "Tue, 08 Dec 2026 14:55:16 -0500",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+        "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+        "date": "Wed, 09 Dec 2026 10:01:11 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
         "source": "BleepingComputer",
-        "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+        "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks a",
         "cve": []
     },
     {
-        "title": "Texas Workforce Commission down for days amid account hijack reports",
-        "date": "Tue, 08 Dec 2026 14:34:56 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+        "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+        "date": "Wed, 09 Dec 2026 06:56:28 -0500",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
         "source": "BleepingComputer",
-        "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residen",
+        "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
         "cve": []
     },
     {
-        "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-        "date": "Tue, 08 Dec 2026 14:03:53 -0500",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+        "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+        "date": "Wed, 09 Dec 2026 06:00:00 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
         "source": "BleepingComputer",
-        "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attack",
+        "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
         "cve": []
     },
     {
-        "title": "New macOS malware hides remote access behind virtual display",
-        "date": "Tue, 08 Dec 2026 13:55:03 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+        "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+        "date": "Wed, 09 Dec 2026 05:50:25 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
         "source": "BleepingComputer",
-        "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+        "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
         "cve": []
     },
     {
-        "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-        "date": "Tue, 08 Dec 2026 13:41:02 -0500",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+        "title": "Microsoft fixes boot issues caused by recent Windows updates",
+        "date": "Wed, 09 Dec 2026 04:44:22 -0500",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
         "source": "BleepingComputer",
-        "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
+        "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
         "cve": []
     },
     {
-        "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-        "date": "Tue, 08 Dec 2026 11:41:24 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+        "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+        "date": "Wed, 09 Dec 2026 04:00:37 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
         "source": "BleepingComputer",
-        "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+        "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to brea",
+        "cve": []
+    },
+    {
+        "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+        "date": "Wed, 09 Dec 2026 22:58:54 +0530",
+        "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+        "source": "The Hacker News",
+        "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.\n\nThe activity, tr",
+        "cve": []
+    },
+    {
+        "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+        "date": "Wed, 09 Dec 2026 20:24:01 +0530",
+        "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+        "source": "The Hacker News",
+        "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday",
+        "cve": []
+    },
+    {
+        "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+        "date": "Wed, 09 Dec 2026 19:57:04 +0530",
+        "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+        "source": "The Hacker News",
+        "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic cont",
+        "cve": []
+    },
+    {
+        "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+        "date": "Wed, 09 Dec 2026 18:10:00 +0530",
+        "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+        "source": "The Hacker News",
+        "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the ",
+        "cve": []
+    },
+    {
+        "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+        "date": "Wed, 09 Dec 2026 17:00:00 +0530",
+        "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+        "source": "The Hacker News",
+        "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate.",
+        "cve": []
+    },
+    {
+        "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+        "date": "Wed, 09 Dec 2026 16:56:24 +0530",
+        "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+        "source": "The Hacker News",
+        "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.\n\nThe vulnerability in question ",
+        "cve": []
+    },
+    {
+        "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+        "date": "Wed, 09 Dec 2026 16:37:42 +0530",
+        "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+        "source": "The Hacker News",
+        "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to r",
         "cve": []
     },
     {
@@ -104,59 +160,83 @@
         "cve": []
     },
     {
-        "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-        "date": "Wed, 09 Dec 2026 11:52:09 +0530",
-        "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-        "source": "The Hacker News",
-        "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to explo",
+        "title": "26-Year-Old Linux glibc Security Flaws Let Attackers Escalate Privileges and Execute Code",
+        "date": "Wed, 09 Dec 2026 16:19:47 +0000",
+        "url": "https://cybersecuritynews.com/26-year-old-linux-glibc-security-flaws/",
+        "source": "CyberSecurityNews",
+        "summary": "The GNU C Library project disclosed four glibc vulnerabilities on December 8, 2026. One dates back to glibc 2.2 and can let a local attacker gain higher privileges. Another, present since glibc 2.0, m",
         "cve": []
     },
     {
-        "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-        "date": "Wed, 09 Dec 2026 10:22:38 +0530",
-        "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-        "source": "The Hacker News",
-        "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryp",
+        "title": "Critical Fortinet Flaws Threaten Remote Server Takeover as Censys Finds 3,100 Exposed Hosts",
+        "date": "Wed, 09 Dec 2026 14:52:14 +0000",
+        "url": "https://cybersecuritynews.com/critical-fortinet-vulnerabilities/",
+        "source": "CyberSecurityNews",
+        "summary": "Two critical Fortinet vulnerabilities could let remote attackers run code or commands on vulnerable FortiAnalyzer and FortiManager appliances without logging in. Censys identified 3,065 hosts running ",
         "cve": []
     },
     {
-        "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-        "date": "Tue, 08 Dec 2026 22:11:03 +0530",
-        "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-        "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domai",
+        "title": "Emperador Ransomware Uses SystemKiller to Disable Security Software From 30 Vendors",
+        "date": "Wed, 09 Dec 2026 14:39:59 +0000",
+        "url": "https://cybersecuritynews.com/emperador-ransomware-uses-systemkiller/",
+        "source": "CyberSecurityNews",
+        "summary": "Emperador ransomware operators are using a custom Windows tool called SystemKiller to shut down endpoint protection before encrypting files. The tool abuses a Microsoft-signed driver and contains a ta",
         "cve": []
     },
     {
-        "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-        "date": "Tue, 08 Dec 2026 19:01:48 +0530",
-        "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-        "source": "The Hacker News",
-        "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\"\n\nAlthough an investigation int",
+        "title": "HasanBroker’s Hidden Identity Allegedly Exposed as Researchers Trace Telegram and Social Media Accounts",
+        "date": "Wed, 09 Dec 2026 14:28:31 +0000",
+        "url": "https://cybersecuritynews.com/hasanbrokers-hidden-identity/",
+        "source": "CyberSecurityNews",
+        "summary": "Threat intelligence researchers say they have linked HasanBroker, an alleged operator of the stolen-data forum Breached.st, to a person in Bosnia and Herzegovina. The investigation began with a Telegr",
         "cve": []
     },
     {
-        "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-        "date": "Tue, 08 Dec 2026 18:20:20 +0530",
-        "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-        "source": "The Hacker News",
-        "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident.\n\nThe company has to",
+        "title": "New AI-Powered Malware Can Decide When to Encrypt Files and Disable Windows Security",
+        "date": "Wed, 09 Dec 2026 14:08:31 +0000",
+        "url": "https://cybersecuritynews.com/ai-powered-malware-2/",
+        "source": "CyberSecurityNews",
+        "summary": "A Windows Trojan called Neural Override can use an AI model to decide what to do on an infected computer without waiting for its operator to issue each command. The Python-based malware takes instruct",
         "cve": []
     },
     {
-        "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-        "date": "Tue, 08 Dec 2026 17:09:46 +0530",
-        "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-        "source": "The Hacker News",
-        "summary": "TL;DR\n\n\n  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns.\n  Several campaigns repurposed",
+        "title": "Hackers Abuse DocSend to Spread Fake Ledger and Trezor Apps That Can Steal Crypto Wallet Recovery Phrases",
+        "date": "Wed, 09 Dec 2026 13:51:47 +0000",
+        "url": "https://cybersecuritynews.com/hackers-abuse-docsend/",
+        "source": "CyberSecurityNews",
+        "summary": "A phishing campaign is using a document hosted on Dropbox DocSend to lure Windows users into installing malware that deploys fake Ledger and Trezor apps. The lookalikes can send cryptocurrency wallet ",
         "cve": []
     },
     {
-        "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-        "date": "Tue, 08 Dec 2026 16:50:18 +0530",
-        "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-        "source": "The Hacker News",
-        "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the a",
+        "title": "Hackers Email Patients Links to Stolen Health Data as Redwire Targets US Healthcare Providers",
+        "date": "Wed, 09 Dec 2026 13:29:21 +0000",
+        "url": "https://cybersecuritynews.com/hackers-email-patients-links/",
+        "source": "CyberSecurityNews",
+        "summary": "An extortion group calling itself Redwire emailed some LifeStance Health patients links to stolen data after claiming the U.S. mental health provider had refused to pay. LifeStance traced the exposure",
+        "cve": []
+    },
+    {
+        "title": "Hackers Use AI-Assisted SCMBANKER Malware to Hijack Banking Sessions and Redirect Payments",
+        "date": "Wed, 09 Dec 2026 13:06:04 +0000",
+        "url": "https://cybersecuritynews.com/scmbanker-malware/",
+        "source": "CyberSecurityNews",
+        "summary": "A Windows malware toolkit called SCMBANKER can change where a bank transfer goes without taking the victim off the real banking website. It watches for copied payment details and replaces them with nu",
+        "cve": []
+    },
+    {
+        "title": "NemesIIS – Microsoft IIS RCE Exploitation Observed in the Wild",
+        "date": "Wed, 09 Dec 2026 11:47:07 +0000",
+        "url": "https://cybersecuritynews.com/nemesiis-microsoft-iis-rce/",
+        "source": "CyberSecurityNews",
+        "summary": "Hackers began exploiting NemesIIS, a critical remote code execution (RCE) vulnerability affecting Microsoft Internet Information Services (IIS) servers running classic ASP.NET. The vulnerability, trac",
+        "cve": []
+    },
+    {
+        "title": "Hackers Use Fake Payment Documents to Install Farfli RAT and Gain Remote Access to Windows PCs",
+        "date": "Wed, 09 Dec 2026 11:31:45 +0000",
+        "url": "https://cybersecuritynews.com/fake-payment-documents-farfli-rat/",
+        "source": "CyberSecurityNews",
+        "summary": "Hackers sent ZIP archives disguised as payment summaries and account reconciliation reports to deliver Farfli RAT to Windows PCs. The archives arrived through a popular messaging platform and containe",
         "cve": []
     },
     {
@@ -240,163 +320,83 @@
         "cve": []
     },
     {
-        "title": "New RCtea Malware Turns Routers and Security Cameras Into Weapons for DDoS Attacks",
-        "date": "Wed, 09 Dec 2026 06:52:52 +0000",
-        "url": "https://gbhackers.com/rctea-botnet-threat/",
+        "title": "Researchers Claim to Unmask HasanBroker, Founder of BreachForums Rival, Through Social Media Clues",
+        "date": "Wed, 09 Dec 2026 13:32:46 +0000",
+        "url": "https://gbhackers.com/hasanbroker-alleged-identity/",
         "source": "GBHackers",
-        "summary": "A new IoT botnet called RCtea is spreading quickly across routers and security cameras. China&#8217;s national CERT, CNCERT, detected it in February, and it has been active since late December 2025. C",
+        "summary": "A chain of ordinary operational security mistakes linked HasanBroker, a figure in the 2026 BreachForums succession fight, to a Sarajevo resident named Hasan Bašić. The findings come from open-source r",
         "cve": []
     },
     {
-        "title": "Microsoft Teams Vulnerability Allows Hackers to Hijack Android User Accounts via Malicious Notifications",
-        "date": "Wed, 09 Dec 2026 06:00:39 +0000",
-        "url": "https://gbhackers.com/microsoft-teams-vulnerability-2/",
+        "title": "Neural Override AI Malware Can Encrypt Files and Disable Windows Defender Without Human Commands",
+        "date": "Wed, 09 Dec 2026 13:07:16 +0000",
+        "url": "https://gbhackers.com/neural-override-ai-malware/",
         "source": "GBHackers",
-        "summary": "Microsoft patched an elevation-of-privilege vulnerability in Teams for Android that could let an authenticated attacker obtain another meeting participant’s authentication tokens through a malicious i",
+        "summary": "Neural Override is a Python-based Windows remote access Trojan controlled through Telegram, using large language models to choose attacks on its own. The core feature is the autopilot_loop() function.",
         "cve": []
     },
     {
-        "title": "Microsoft IIS NemesIIS Vulnerability Allows Remote Code Execution With a Single HTTP Request",
-        "date": "Wed, 09 Dec 2026 05:42:52 +0000",
-        "url": "https://gbhackers.com/microsoft-iis-nemesiis-vulnerability/",
+        "title": "Critical Microsoft IIS NemesIIS Vulnerability Actively Exploited in the Wild",
+        "date": "Wed, 09 Dec 2026 12:28:49 +0000",
+        "url": "https://gbhackers.com/critical-microsoft-iis-nemesiis-vulnerability/",
         "source": "GBHackers",
-        "summary": "Microsoft released security updates on December 8, 2026, for NemesIIS, a critical vulnerability in .NET Framework that can let an unauthenticated attacker execute code on an affected Microsoft Interne",
+        "summary": "Security researchers reported attempts to exploit the NemesIIS vulnerability on December 9, 2026, just one day after Microsoft released a patch for a critical remote code execution flaw affecting Inte",
         "cve": []
     },
     {
-        "title": "Microsoft Warns Hackers Are Abusing OpenCode AI to Steal Browser Cookies and Target Crypto Users",
-        "date": "Wed, 09 Dec 2026 05:28:18 +0000",
-        "url": "https://gbhackers.com/opencode-ai-abuse/",
+        "title": "Node.js Vulnerabilities Allow Hackers to Bypass Authentication and Launch DoS Attacks",
+        "date": "Wed, 09 Dec 2026 12:06:51 +0000",
+        "url": "https://gbhackers.com/node-js-vulnerabilities/",
         "source": "GBHackers",
-        "summary": "A ClickFix campaign that targets cryptocurrency users. It installs a malicious browser extension and turns OpenCode, a legitimate AI coding agent, into an attacker-controlled data-theft tool. Victims ",
+        "summary": "The Node.js Project released security updates on December 9, 2026, to fix 17 vulnerabilities across the 26.x, 24.x, and 22.x release lines. The flaws can let remote attackers crash HTTP/2 servers, imp",
         "cve": []
     },
     {
-        "title": "Microsoft December 2026 Patch Tuesday Addresses Over 1,300 Vulnerabilities, Including Four Zero-Days",
-        "date": "Wed, 09 Dec 2026 05:15:10 +0000",
-        "url": "https://gbhackers.com/microsoft-december-2026-patch-tuesday/",
+        "title": "Hackers Use Fake DocSend Download Prompts to Target Crypto Wallet Passwords and Recovery Phrases",
+        "date": "Wed, 09 Dec 2026 12:01:21 +0000",
+        "url": "https://gbhackers.com/fake-docsend-download-prompts/",
         "source": "GBHackers",
-        "summary": "Microsoft released its December 2026 Patch Tuesday updates on December 8, addressing 1,326 vulnerabilities across Windows, Office, Exchange Server, SharePoint, SQL Server, Azure products, and develope",
+        "summary": "A phishing campaign abuses the trusted DocSend platform to push a malicious ClickOnce application. The application installs counterfeit Ledger and Trezor wallets that send passwords and mnemonic phras",
         "cve": []
     },
     {
-        "title": "LawfulRAT Malware Could Let Hackers Secretly Control Macs and Steal Passwords and Crypto Wallet Data",
-        "date": "Wed, 09 Dec 2026 04:58:52 +0000",
-        "url": "https://gbhackers.com/lawfulrat-malware-attack/",
+        "title": "UK Government Unveils National Cyber Action Plan to Combat AI-Enabled Cyberattacks",
+        "date": "Wed, 09 Dec 2026 11:52:11 +0000",
+        "url": "https://gbhackers.com/uk-government-unveils-national-cyber-action-plan/",
         "source": "GBHackers",
-        "summary": "LawfulRAT, a Rust-based macOS remote access trojan and infostealer. It poses as a system installer, persists through several mechanisms, and gives operators hidden control of a victim&#8217;s desktop ",
+        "summary": "The UK government unveiled its National Cyber Action Plan on December 9, 2026, setting out more than 40 measures to counter state-backed and AI-enabled cyberattacks. Security Minister Dan Jarvis calle",
         "cve": []
     },
     {
-        "title": "Critical Ivanti Vulnerabilities Let Hackers Execute Remote Code and Bypass Administrator Authentication",
-        "date": "Wed, 09 Dec 2026 04:57:22 +0000",
-        "url": "https://gbhackers.com/critical-ivanti-vulnerabilities/",
+        "title": "Best Free Antivirus Software: Top 10 No-Cost Tools (2027)",
+        "date": "Wed, 09 Dec 2026 11:25:11 +0000",
+        "url": "https://gbhackers.com/best-free-antivirus-software-2/",
         "source": "GBHackers",
-        "summary": "Ivanti disclosed six vulnerabilities in IT Service Management and Virtual Traffic Manager on December 8, 2026. The most severe flaw lets an unauthenticated remote attacker execute code on a vulnerable",
+        "summary": "The verdict up front: free antivirus in 2027 is genuinely capable several no-cost engines post protection scores that rival paid products but “free” comes with strings. Most free tiers are licensed fo",
         "cve": []
     },
     {
-        "title": "Claude and OpenClaw AI Agent Accounts Targeted in Massive SSH Brute-Force Campaign",
-        "date": "Tue, 08 Dec 2026 12:41:44 +0000",
-        "url": "https://gbhackers.com/claude-and-openclaw-ai-agent-accounts-targeted/",
+        "title": "Redwire Extortion Gang Exploits Healthcare Vendor Breaches to Threaten Patient Data Exposure",
+        "date": "Wed, 09 Dec 2026 11:24:29 +0000",
+        "url": "https://gbhackers.com/healthcare-vendor-breaches/",
         "source": "GBHackers",
-        "summary": "Automated SSH bots are attempting to guess passwords for Linux accounts named &#8220;claude&#8221; and &#8220;openclaw,&#8221; which puts internet-facing servers that host AI agents at risk. This acti",
+        "summary": "Redwire, a data-theft extortion group that surfaced in early December 2026, listed six US organizations on its Tor leak site within about five days. Its targets are mostly healthcare and insurance. Pu",
         "cve": []
     },
     {
-        "title": "North Korean Hackers Use Fake PDF Documents to Take Over Computers in Japan",
-        "date": "Tue, 08 Dec 2026 12:13:21 +0000",
-        "url": "https://gbhackers.com/fake-pdf-documents/",
+        "title": "Best Antivirus Software for the Financial Services Sector: Top 10 (2027)",
+        "date": "Wed, 09 Dec 2026 11:22:41 +0000",
+        "url": "https://gbhackers.com/best-antivirus-software-for-financial-services/",
         "source": "GBHackers",
-        "summary": "North Korea-linked threat actors are using fake PDF documents as lures to compromise computers in Japan and the wider region. The tactic is a long-running part of Pyongyang&#8217;s espionage toolkit. ",
+        "summary": "The verdict up front: financial-services antivirus operates under a microscope. It must protect card and customer data under PCI DSS and GLBA, satisfy operational-resilience rules like the EU’s DORA, ",
         "cve": []
     },
     {
-        "title": "Woolworths Shuts Down Online Shopping and Rewards Services Following Fresh Cyberattack",
-        "date": "Tue, 08 Dec 2026 11:28:59 +0000",
-        "url": "https://gbhackers.com/woolworths-shuts-down-online-shopping/",
+        "title": "Best Antivirus Software for the Healthcare Sector: Top 10 (2027)",
+        "date": "Wed, 09 Dec 2026 11:19:50 +0000",
+        "url": "https://gbhackers.com/best-antivirus-software-for-the-healthcare-sector-top-10-2027/",
         "source": "GBHackers",
-        "summary": "Woolworths Group temporarily suspended online shopping and Everyday Rewards services on December 8, 2026, after discovering potentially unauthorized activity across several systems. This shutdown impa",
-        "cve": []
-    },
-    {
-        "title": "AMD Linux Graphics Driver Prepares An Easy Answer For \"Is This An APU?\"",
-        "date": "Tue, 08 Dec 2026 20:52:00 -0500",
-        "url": "https://www.phoronix.com/news/AMDGPU-Linux-sysfs-APU",
-        "source": "Phoronix",
-        "summary": "A low-hanging fruit of the AMDGPU Linux kernel graphics driver only now being addressed as we hit the end of 2026 and likely to be found in a 2027 Linux kernel release makes it easy for user-space scr",
-        "cve": []
-    },
-    {
-        "title": "Space Grade Linux Foundation Launched By The Linux Foundation",
-        "date": "Tue, 08 Dec 2026 20:20:32 -0500",
-        "url": "https://www.phoronix.com/news/Space-Grade-Linux-Foundation",
-        "source": "Phoronix",
-        "summary": "The Linux Foundation used their Open Source Summit Japan in Tokyo to announced the creation of the Space Grade Linux Foundation. The focus with this new foundation is on governing and maintaining this",
-        "cve": []
-    },
-    {
-        "title": "Linus Torvalds Introduces New Linux Helpers To Avoid Control Speculation Issues",
-        "date": "Tue, 08 Dec 2026 18:25:20 -0500",
-        "url": "https://www.phoronix.com/news/Linux-ternary-nospec",
-        "source": "Phoronix",
-        "summary": "After fixing a longstanding ath10k WiFi driver issue, Linus Torvalds this week turned to working on some new Linux core helpers for avoiding control speculation issues with Spectre V1 like scenarios..",
-        "cve": []
-    },
-    {
-        "title": "Solaris 11.4 SRU 97 Released - Working On Post-Quantum Cryptography, Adds Ripgrep",
-        "date": "Tue, 08 Dec 2026 16:13:42 -0500",
-        "url": "https://www.phoronix.com/news/Oracle-Solaris-11.4-SRU-97",
-        "source": "Phoronix",
-        "summary": "Oracle today released Solaris 11.4 SRU 97 as their latest update to the still-maintained Solaris operating system. This release is in fact a bit more notable than some of the recent Solaris SRUs...",
-        "cve": []
-    },
-    {
-        "title": "AMD Releases MLIR-AIE 1.5 To Prepare For Next-Gen NPUs",
-        "date": "Tue, 08 Dec 2026 14:00:00 -0500",
-        "url": "https://www.phoronix.com/news/AMD-MLIR-AIE-1.5",
-        "source": "Phoronix",
-        "summary": "In addition to this week's updated FastFlowLM with now a fully open-source NPU back-end, some additional AMD Ryzen AI NPU news  this week is the release today of MLIR-AIE 1.5...",
-        "cve": []
-    },
-    {
-        "title": "TrueNAS 27 Released For Linux 6.18 LTS + OpenZFS 2.4 Powered Network Storage Solution",
-        "date": "Tue, 08 Dec 2026 13:43:55 -0500",
-        "url": "https://www.phoronix.com/news/TrueNAS-27-Released",
-        "source": "Phoronix",
-        "summary": "For those making use of TrueNAS as the Linux-based Network Attached Storage (NAS) operating system solution, TrueNAS 27 stable is out today for shipping the latest improvements...",
-        "cve": []
-    },
-    {
-        "title": "Ubuntu 26.10 vs. Windows 11 On HP ZBook Ultra G1a Shows Dominant Strix Halo Performance For Linux",
-        "date": "Tue, 08 Dec 2026 11:27:00 -0500",
-        "url": "https://www.phoronix.com/review/windows-linux-zbook-g1a-2026",
-        "source": "Phoronix",
-        "summary": "With recently having hands-on again with the HP ZBook Ultra G1a powered by the AMD Ryzen AI Max+ PRO 395, as it shipped with Microsoft Windows 11 Pro by default I took the opportunity for a fresh look",
-        "cve": []
-    },
-    {
-        "title": "LLVM Seeing New AMD Zen 4 Scheduling Model Fixes/Enhancements",
-        "date": "Tue, 08 Dec 2026 09:24:48 -0500",
-        "url": "https://www.phoronix.com/news/LLVM-2026-Znver4-Sched-Fixes",
-        "source": "Phoronix",
-        "summary": "While AMD has been doing a better job beginning to enable their new Zen CPU targets earlier in the likes of GCC and LLVM/Clang, one area they -- along with Intel -- have room still for improvement is ",
-        "cve": []
-    },
-    {
-        "title": "DXVK 3.2.1 Released To Workaround NVIDIA Driver Issue On Blackwell",
-        "date": "Tue, 08 Dec 2026 08:48:17 -0500",
-        "url": "https://www.phoronix.com/news/DXVK-3.2.1",
-        "source": "Phoronix",
-        "summary": "Following the recent DXVK 3.2 release, DXVK 3.2.1 is out today with several notable fixes...",
-        "cve": []
-    },
-    {
-        "title": "Linux Kernel Security Fixes Are Up 500% For The Year",
-        "date": "Tue, 08 Dec 2026 06:24:45 -0500",
-        "url": "https://www.phoronix.com/news/Linux-500p-Security-Fixes",
-        "source": "Phoronix",
-        "summary": "For those wanting to quantify how much AI/LLM activity is affecting Linux kernel development, security fixes to the Linux kernel are up 500% for 2026...",
+        "summary": "The verdict up front: healthcare antivirus has a harder job than almost any other sector. It must protect electronic protected health information (ePHI) under HIPAA, shield legacy clinical systems tha",
         "cve": []
     }
 ]
