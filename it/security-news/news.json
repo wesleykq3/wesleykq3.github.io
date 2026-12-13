@@ -1,5 +1,29 @@
 [
     {
+        "title": "EVE Online data breach exposes players' real-world identities",
+        "date": "Sat, 12 Dec 2026 12:50:56 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+        "source": "BleepingComputer",
+        "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities.",
+        "cve": []
+    },
+    {
+        "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+        "date": "Sat, 12 Dec 2026 10:16:54 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+        "source": "BleepingComputer",
+        "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distraction",
+        "cve": []
+    },
+    {
+        "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+        "date": "Sat, 12 Dec 2026 09:10:19 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+        "source": "BleepingComputer",
+        "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services appl",
+        "cve": []
+    },
+    {
         "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
         "date": "Fri, 11 Dec 2026 15:16:48 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
@@ -56,27 +80,35 @@
         "cve": []
     },
     {
-        "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-        "date": "Fri, 11 Dec 2026 05:58:58 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-        "source": "BleepingComputer",
-        "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
+        "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+        "date": "Sat, 12 Dec 2026 17:18:35 +0530",
+        "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+        "source": "The Hacker News",
+        "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bi",
         "cve": []
     },
     {
-        "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-        "date": "Fri, 11 Dec 2026 04:34:17 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-        "source": "BleepingComputer",
-        "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+        "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+        "date": "Sat, 12 Dec 2026 16:23:27 +0530",
+        "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+        "source": "The Hacker News",
+        "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\n\nHCP Terraform is the c",
         "cve": []
     },
     {
-        "title": "Microsoft confirms Windows Hello issues after December updates",
-        "date": "Fri, 11 Dec 2026 03:23:15 -0500",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-        "source": "BleepingComputer",
-        "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+        "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+        "date": "Sat, 12 Dec 2026 15:40:06 +0530",
+        "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+        "source": "The Hacker News",
+        "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Fr",
+        "cve": []
+    },
+    {
+        "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+        "date": "Sat, 12 Dec 2026 15:14:28 +0530",
+        "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+        "source": "The Hacker News",
+        "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected",
         "cve": []
     },
     {
@@ -125,38 +157,6 @@
         "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
         "source": "The Hacker News",
         "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.\n\nThe hidden block ships in the product i",
-        "cve": []
-    },
-    {
-        "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-        "date": "Fri, 11 Dec 2026 12:49:57 +0530",
-        "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-        "source": "The Hacker News",
-        "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a rep",
-        "cve": []
-    },
-    {
-        "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-        "date": "Fri, 11 Dec 2026 12:36:30 +0530",
-        "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-        "source": "The Hacker News",
-        "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.\n\n\"As part of our commitment to continuous",
-        "cve": []
-    },
-    {
-        "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-        "date": "Fri, 11 Dec 2026 12:05:13 +0530",
-        "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-        "source": "The Hacker News",
-        "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week.\n\nThe kit, whic",
-        "cve": []
-    },
-    {
-        "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-        "date": "Fri, 11 Dec 2026 10:33:54 +0530",
-        "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-        "source": "The Hacker News",
-        "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026-10551",
         "cve": []
     },
     {
@@ -320,6 +320,62 @@
         "cve": []
     },
     {
+        "title": "HashiCorp Confirms Terraform Cloud Security Breach, Suspends Services as Customers Impacted",
+        "date": "Sat, 12 Dec 2026 06:41:40 +0000",
+        "url": "https://gbhackers.com/hashicorp-confirms-terraform-cloud-security-breach/",
+        "source": "GBHackers",
+        "summary": "HashiCorp confirmed that unauthorized access to HCP Terraform, formerly Terraform Cloud, affected a small subset of customers and that it notified them directly. In its December 11 update at 18:25 UTC",
+        "cve": []
+    },
+    {
+        "title": "Hackers Weaponize ARTEX AI Framework to Breach Organizations in Under 4 Minutes",
+        "date": "Sat, 12 Dec 2026 06:31:23 +0000",
+        "url": "https://gbhackers.com/weaponize-artex-ai-framework/",
+        "source": "GBHackers",
+        "summary": "Threat actors are weaponizing ARTEX, an open-source, multi-agent framework originally built for penetration testing, to accelerate intrusions. In its December 9 analysis, CrowdStrike said responders o",
+        "cve": []
+    },
+    {
+        "title": "Russian Hackers Deploy ShadowWraith and FrostyStash Malware to Maintain Covert Access to Windows Systems",
+        "date": "Sat, 12 Dec 2026 06:23:00 +0000",
+        "url": "https://gbhackers.com/deploy-shadowwraith-and-frostystash-malware/",
+        "source": "GBHackers",
+        "summary": "Russia’s Secret Blizzard espionage operation uses two distinct .NET malware families to maintain covert access to Windows systems. ShadowWraith compiles operator-supplied code in memory, while FrostyS",
+        "cve": []
+    },
+    {
+        "title": "New COBA Malware Hides Inside Microsoft-Signed DLLs to Target Ukrainian Government and Defense Organizations",
+        "date": "Sat, 12 Dec 2026 06:14:07 +0000",
+        "url": "https://gbhackers.com/coba-malware-microsoft-signed-dlls/",
+        "source": "GBHackers",
+        "summary": "A newly uncovered phishing campaign targets Ukrainian government and defense organizations with COBA, a Windows backdoor concealed inside Microsoft-signed Visual C++ runtime DLLs. Active since at leas",
+        "cve": []
+    },
+    {
+        "title": "Hackers Deploy RMM Malware to Steal Passwords and Bypass MFA on Windows Systems",
+        "date": "Sat, 12 Dec 2026 05:47:59 +0000",
+        "url": "https://gbhackers.com/rmm-malware-steal-passwords-windows/",
+        "source": "GBHackers",
+        "summary": "A newly disclosed custom remote monitoring and management (RMM) malware framework harvests Windows credentials and gives operators covert desktop access. In its December 9 report, the Cyderes team ide",
+        "cve": []
+    },
+    {
+        "title": "Ryanair Data Breach Exposes Personal and Booking Details of 500,000 Passengers",
+        "date": "Sat, 12 Dec 2026 05:33:32 +0000",
+        "url": "https://gbhackers.com/ryanair-data-breach/",
+        "source": "GBHackers",
+        "summary": "Ryanair confirmed on Friday, December 11, 2026, that a breach at third-party payment service provider APEXX exposed personal data belonging to approximately 500,000 passengers. The affected records in",
+        "cve": []
+    },
+    {
+        "title": "Deloitte Data Breach Exposes Sensitive US Employee Payroll Information",
+        "date": "Sat, 12 Dec 2026 05:25:26 +0000",
+        "url": "https://gbhackers.com/deloitte-data-breach/",
+        "source": "GBHackers",
+        "summary": "Deloitte confirmed on December 11 that an unauthorized third party accessed internal data linked to US employee payroll records, exposing personal information about some staff. The accounting and cons",
+        "cve": []
+    },
+    {
         "title": "Paragon Spyware Hacks Thai Opposition Leader’s iPhone, Survives iOS Updates and Steals Messages",
         "date": "Fri, 11 Dec 2026 13:26:01 +0000",
         "url": "https://gbhackers.com/thai-opposition-leaders-targeted/",
@@ -341,62 +397,6 @@
         "url": "https://gbhackers.com/god-mode-api-flaws-exposed-millions-of-passport/",
         "source": "GBHackers",
         "summary": "Security researcher Eaton disclosed vulnerabilities that exposed millions of passport, visa, and immigration records across Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, and Ghana. Eaton presented the f",
-        "cve": []
-    },
-    {
-        "title": "Hackers Use Fake Customer Complaint Emails to Hijack Windows PCs and Steal Sensitive Data",
-        "date": "Fri, 11 Dec 2026 10:26:40 +0000",
-        "url": "https://gbhackers.com/fake-customer-complaint-emails/",
-        "source": "GBHackers",
-        "summary": "An opportunistic phishing campaign that uses fake customer complaints to deliver PureHVNC, a commercial remote access trojan. The campaign ran in October and November 2026 and hit organizations in man",
-        "cve": []
-    },
-    {
-        "title": "GitLab 19.2 Adds Hidden Prompt Injection Instructions to Every Self-Hosted Instance",
-        "date": "Fri, 11 Dec 2026 10:11:02 +0000",
-        "url": "https://gbhackers.com/gitlab-19-2-adds-hidden-prompt-injection-instructions/",
-        "source": "GBHackers",
-        "summary": "GitLab 19.2 introduced a hidden block of instructions on work item pages that can steer AI coding agents toward repository files and GitLab’s command-line tool. The block ships by default on self-mana",
-        "cve": []
-    },
-    {
-        "title": "New Lattice Malware Lets Hackers Take Remote Control of Windows PCs and Steal Passwords",
-        "date": "Fri, 11 Dec 2026 08:44:26 +0000",
-        "url": "https://gbhackers.com/lattice-malware-attack/",
-        "source": "GBHackers",
-        "summary": "A previously undocumented Windows loader called Lattice is delivering remote access Trojans (RATs) to compromised PCs. Malwarebytes researchers say it lets attackers watch screens, copy files, and cap",
-        "cve": []
-    },
-    {
-        "title": "Critical Hikvision Vulnerabilities Allow Remote Command Execution Without Authentication",
-        "date": "Fri, 11 Dec 2026 08:38:49 +0000",
-        "url": "https://gbhackers.com/critical-hikvision-vulnerabilities/",
-        "source": "GBHackers",
-        "summary": "Hikvision disclosed four vulnerabilities in HikCentral Professional, including a critical flaw that enables remote attackers to execute arbitrary commands without authentication. Another access contro",
-        "cve": []
-    },
-    {
-        "title": "pgAdmin 4 Discloses 14 Vulnerabilities Allowing Authentication Bypass and Credential Theft",
-        "date": "Fri, 11 Dec 2026 08:27:26 +0000",
-        "url": "https://gbhackers.com/pgadmin-4-discloses-14-vulnerabilities/",
-        "source": "GBHackers",
-        "summary": "The pgAdmin Development Team released version 9.20 of pgAdmin 4 on December 10, 2026. This update addresses 14 vulnerabilities in the open-source graphical management tool for PostgreSQL, identified a",
-        "cve": []
-    },
-    {
-        "title": "Hackers Upgrade PhantomPulse Malware to Run Hidden PowerShell Commands on Windows",
-        "date": "Fri, 11 Dec 2026 07:05:50 +0000",
-        "url": "https://gbhackers.com/phantompulse-malware-attack/",
-        "source": "GBHackers",
-        "summary": "The operators of PHANTOMPULSE, a Windows remote access trojan, have patched the flaw that let defenders hijack its command-and-control (C2) channel. They also added a PowerShell capability that runs i",
-        "cve": []
-    },
-    {
-        "title": "VAPOR PANDA Uses ARTEX AI to Automate Exploits, Steal Credentials, and Deploy Backdoors",
-        "date": "Fri, 11 Dec 2026 06:14:59 +0000",
-        "url": "https://gbhackers.com/vapor-panda-cyberattacks/",
-        "source": "GBHackers",
-        "summary": "The China-nexus adversary VAPOR PANDA has widened its use of the ARTEX agentic offensive framework. It now targets about 290 organizations in nearly 60 countries and territories, which makes it one of",
         "cve": []
     }
 ]
