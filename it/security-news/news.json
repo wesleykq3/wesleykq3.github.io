@@ -1,5 +1,13 @@
 [
     {
+        "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+        "date": "Sun, 13 Dec 2026 10:26:13 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+        "source": "BleepingComputer",
+        "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+        "cve": []
+    },
+    {
         "title": "EVE Online data breach exposes players' real-world identities",
         "date": "Sat, 12 Dec 2026 12:50:56 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -72,11 +80,11 @@
         "cve": []
     },
     {
-        "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-        "date": "Fri, 11 Dec 2026 10:01:11 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-        "source": "BleepingComputer",
-        "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile co",
+        "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+        "date": "Sun, 13 Dec 2026 11:44:43 +0530",
+        "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+        "source": "The Hacker News",
+        "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant.\n\nThe target",
         "cve": []
     },
     {
@@ -152,11 +160,19 @@
         "cve": []
     },
     {
-        "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-        "date": "Fri, 11 Dec 2026 13:43:21 +0530",
-        "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-        "source": "The Hacker News",
-        "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.\n\nThe hidden block ships in the product i",
+        "title": "AI Agent Breaks Into Financial Firm and Accesses 15.6 Million Records in 54 Hours",
+        "date": "Sun, 13 Dec 2026 15:58:46 +0000",
+        "url": "https://cybersecuritynews.com/ai-agent-breach-financial-firms/",
+        "source": "CyberSecurityNews",
+        "summary": "An AI agent operated inside an unnamed financial company for 54 hours and accessed 15.6 million records, according to Group-IB’s Dec. 10 disclosure. Investigators recovered the agent’s logs from a ser",
+        "cve": []
+    },
+    {
+        "title": "Microsoft 365 Outage Leaves Users Stuck in Desktop Sign-In Loops",
+        "date": "Sun, 13 Dec 2026 05:41:30 +0000",
+        "url": "https://cybersecuritynews.com/microsoft-365-outage-sign-in-loops/",
+        "source": "CyberSecurityNews",
+        "summary": "Microsoft has resolved a Microsoft 365 outage that caused sign-in errors for some users of its desktop apps on December 12, 2026. The company tracked the disruption as OP1589375 and said it confirmed ",
         "cve": []
     },
     {
@@ -173,6 +189,14 @@
         "url": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
         "source": "CyberSecurityNews",
         "summary": "Deloitte confirmed on December 11 that an unauthorized third party accessed internal data tied to US employee payroll records, exposing personal information belonging to some staff. The accounting and",
+        "cve": []
+    },
+    {
+        "title": "PHP2Shell Fixes Cluster Among Big Providers as Direct Vendor Exposure Lingers, Panorays Finds",
+        "date": "Fri, 11 Dec 2026 18:11:57 +0000",
+        "url": "https://cybersecuritynews.com/php2shell-fixes-cluster-among-big-providers-as-direct-vendor-exposure-lingers-panorays-finds/",
+        "source": "CyberSecurityNews",
+        "summary": "A small group of large infrastructure providers accounts for much of the progress enterprises have made against PHP2Shell, while the vendors that companies contract with directly have been far slower ",
         "cve": []
     },
     {
@@ -213,30 +237,6 @@
         "url": "https://cybersecuritynews.com/pgadmin-4/",
         "source": "CyberSecurityNews",
         "summary": "The pgAdmin Development Team released pgAdmin 4 version 9.20 on December 10, 2026, fixing 14 vulnerabilities in the open-source tool used to manage PostgreSQL databases. The update closes a critical K",
-        "cve": []
-    },
-    {
-        "title": "Critical Citrix NetScaler Console Flaws Could Let Hackers Execute Code and Gain Root Access",
-        "date": "Fri, 11 Dec 2026 12:42:06 +0000",
-        "url": "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/",
-        "source": "CyberSecurityNews",
-        "summary": "Citrix disclosed two critical vulnerabilities in NetScaler Console and NetScaler Console Agent that could let attackers run code remotely, disrupt service, or gain root access. The flaws, tracked as C",
-        "cve": []
-    },
-    {
-        "title": "Critical Border Control Flaws Exposed Millions of Passports and Could Let Hackers Approve Visas",
-        "date": "Fri, 11 Dec 2026 11:25:59 +0000",
-        "url": "https://cybersecuritynews.com/critical-border-control-flaws/",
-        "source": "CyberSecurityNews",
-        "summary": "Critical security flaws in passport, visa, and immigration systems across six countries exposed millions of application records and gave a security researcher access to tools reserved for border offic",
-        "cve": []
-    },
-    {
-        "title": "GitLab Quietly Added Hidden Instructions That Could Influence AI Coding Agents",
-        "date": "Fri, 11 Dec 2026 10:57:50 +0000",
-        "url": "https://cybersecuritynews.com/gitlab-ai-prompt-injection/",
-        "source": "CyberSecurityNews",
-        "summary": "GitLab began embedding hidden instructions for AI coding agents in issue and task pages with its 19.2 release in July 2026. The text does not appear when a developer opens an issue in a browser, but a",
         "cve": []
     },
     {
