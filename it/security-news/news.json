@@ -1,5 +1,69 @@
 [
     {
+        "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+        "date": "Thu, 17 Dec 2026 11:38:25 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+        "source": "BleepingComputer",
+        "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web serv",
+        "cve": []
+    },
+    {
+        "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+        "date": "Thu, 17 Dec 2026 10:29:51 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+        "source": "BleepingComputer",
+        "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+        "cve": []
+    },
+    {
+        "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+        "date": "Thu, 17 Dec 2026 10:01:11 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+        "source": "BleepingComputer",
+        "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can invest",
+        "cve": []
+    },
+    {
+        "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+        "date": "Thu, 17 Dec 2026 09:27:54 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+        "source": "BleepingComputer",
+        "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+        "cve": []
+    },
+    {
+        "title": "TikTok fined $2 bilion in Europe over addictive design",
+        "date": "Thu, 17 Dec 2026 08:24:48 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+        "source": "BleepingComputer",
+        "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects user",
+        "cve": []
+    },
+    {
+        "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+        "date": "Thu, 17 Dec 2026 07:21:42 -0500",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+        "source": "BleepingComputer",
+        "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+        "cve": []
+    },
+    {
+        "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+        "date": "Thu, 17 Dec 2026 06:19:46 -0500",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+        "source": "BleepingComputer",
+        "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+        "cve": []
+    },
+    {
+        "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+        "date": "Thu, 17 Dec 2026 05:00:00 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+        "source": "BleepingComputer",
+        "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+        "cve": []
+    },
+    {
         "title": "US Justice Department confirms cyberattack amid AI hacking wave",
         "date": "Wed, 16 Dec 2026 20:34:34 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
@@ -16,227 +80,83 @@
         "cve": []
     },
     {
-        "title": "Hostelworld data breach exposes guest bookings, contact details",
-        "date": "Wed, 16 Dec 2026 16:37:40 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-        "source": "BleepingComputer",
-        "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-        "cve": []
-    },
-    {
-        "title": "Resy dining reservation service taken offline after security incident",
-        "date": "Wed, 16 Dec 2026 15:46:03 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-        "source": "BleepingComputer",
-        "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-        "cve": []
-    },
-    {
-        "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-        "date": "Wed, 16 Dec 2026 15:42:34 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-        "source": "BleepingComputer",
-        "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications",
-        "cve": []
-    },
-    {
-        "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-        "date": "Wed, 16 Dec 2026 14:04:36 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-        "source": "BleepingComputer",
-        "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control",
-        "cve": []
-    },
-    {
-        "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-        "date": "Wed, 16 Dec 2026 13:15:05 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-        "source": "BleepingComputer",
-        "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges.",
-        "cve": []
-    },
-    {
-        "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-        "date": "Wed, 16 Dec 2026 11:46:07 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-        "source": "BleepingComputer",
-        "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legi",
-        "cve": []
-    },
-    {
-        "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-        "date": "Wed, 16 Dec 2026 10:28:51 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-        "source": "BleepingComputer",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthe",
-        "cve": []
-    },
-    {
-        "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-        "date": "Wed, 16 Dec 2026 10:00:10 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-        "source": "BleepingComputer",
-        "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulne",
-        "cve": []
-    },
-    {
-        "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-        "date": "Thu, 17 Dec 2026 00:56:51 +0530",
-        "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+        "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+        "date": "Thu, 17 Dec 2026 20:25:00 +0530",
+        "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
         "source": "The Hacker News",
-        "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker contain",
+        "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 20",
         "cve": []
     },
     {
-        "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-        "date": "Thu, 17 Dec 2026 00:19:03 +0530",
-        "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+        "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+        "date": "Thu, 17 Dec 2026 20:19:19 +0530",
+        "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
         "source": "The Hacker News",
-        "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.\n\nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attac",
+        "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their arti",
         "cve": []
     },
     {
-        "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-        "date": "Wed, 16 Dec 2026 22:30:55 +0530",
-        "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+        "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+        "date": "Thu, 17 Dec 2026 19:54:20 +0530",
+        "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
         "source": "The Hacker News",
-        "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware a",
+        "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.\n\nIts author says it is mostly the work of an A",
         "cve": []
     },
     {
-        "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-        "date": "Wed, 16 Dec 2026 22:26:17 +0530",
-        "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+        "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+        "date": "Thu, 17 Dec 2026 19:21:19 +0530",
+        "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
         "source": "The Hacker News",
-        "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's ma",
+        "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.\n\nResearchers at the U",
         "cve": []
     },
     {
-        "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-        "date": "Wed, 16 Dec 2026 20:46:11 +0530",
-        "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+        "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+        "date": "Thu, 17 Dec 2026 18:27:41 +0530",
+        "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
         "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.\n\nThe backdoor, according to Bitdefender, has been dete",
+        "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).\n\n\"It serves malicious JavaScript from the genu",
         "cve": []
     },
     {
-        "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-        "date": "Wed, 16 Dec 2026 18:24:08 +0530",
-        "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+        "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+        "date": "Thu, 17 Dec 2026 18:10:00 +0530",
+        "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
         "source": "The Hacker News",
-        "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on De",
+        "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it",
         "cve": []
     },
     {
-        "title": "Rebuild the planet",
-        "date": "Wed, 16 Dec 2026 17:16:04 +0530",
-        "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
+        "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+        "date": "Thu, 17 Dec 2026 17:00:39 +0530",
+        "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
         "source": "The Hacker News",
-        "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.\n\nI hope I’m not making that mistake again right now.\n\nEv",
+        "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.\n\nThe",
         "cve": []
     },
     {
-        "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-        "date": "Wed, 16 Dec 2026 16:54:34 +0530",
-        "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+        "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+        "date": "Thu, 17 Dec 2026 14:17:35 +0530",
+        "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
         "source": "The Hacker News",
-        "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl ",
+        "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for Decembe",
         "cve": []
     },
     {
-        "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-        "date": "Wed, 16 Dec 2026 15:54:02 +0530",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+        "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+        "date": "Thu, 17 Dec 2026 14:06:28 +0530",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
         "source": "The Hacker News",
-        "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.\n\nThe vulnerability in question is CVE-2",
+        "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.",
         "cve": []
     },
     {
-        "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-        "date": "Wed, 16 Dec 2026 12:44:09 +0530",
-        "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+        "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+        "date": "Thu, 17 Dec 2026 14:00:11 +0530",
+        "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
         "source": "The Hacker News",
-        "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper w",
-        "cve": []
-    },
-    {
-        "title": "PHP Urges Users to Prepare for Critical Security Update Affecting All Supported Versions",
-        "date": "Thu, 17 Dec 2026 03:20:15 +0000",
-        "url": "https://cybersecuritynews.com/critical-php-security-vulnerabilities/",
-        "source": "CyberSecurityNews",
-        "summary": "The PHP security team is urging website operators, hosting providers, and developers to prepare for security updates covering every supported PHP branch. The releases are scheduled for Thursday, Decem",
-        "cve": []
-    },
-    {
-        "title": "Hackers Compromise Two Redis GitHub Accounts to Target CI/CD Secrets Across Nine Repositories",
-        "date": "Thu, 17 Dec 2026 03:04:29 +0000",
-        "url": "https://cybersecuritynews.com/redis-github-accounts-compromised/",
-        "source": "CyberSecurityNews",
-        "summary": "A threat actor used two compromised Redis engineer accounts to target the GitHub systems that build and release Redis software. One account pushed workflows designed to collect credentials across nine",
-        "cve": []
-    },
-    {
-        "title": "5.9 Million Sandbox Analyses Reveal 5 Threat Trends SOCs Cannot Ignore in 2027",
-        "date": "Wed, 16 Dec 2026 17:40:24 +0000",
-        "url": "https://cybersecuritynews.com/5-9-million-sandbox-analyses-reveal-5-threat-trends-socs-cannot-ignore-in-2027/",
-        "source": "CyberSecurityNews",
-        "summary": "A phishing kit that ranked eighth in 2026 became one of the two most frequently detected by Q4. Malware loaders overtook infostealers, while ransom-related detections in the technology sector jumped n",
-        "cve": []
-    },
-    {
-        "title": "Coruna and DarkSword iOS Exploit Kits Served From Major Brand Landing Pages via Hijacked Optimizely Script, ADEX Finds",
-        "date": "Wed, 16 Dec 2026 15:16:53 +0000",
-        "url": "https://cybersecuritynews.com/coruna-and-darksword-ios-exploit-kits-served-from-major-brand-landing-pages-via-hijacked-optimizely-script-adex-finds/",
-        "source": "CyberSecurityNews",
-        "summary": "Two major brands&#8217; advertising landing pages were serving iOS exploit code to visitors through a compromised third-party A/B testing script, anti-fraud platform ADEX disclosed on December 16. The",
-        "cve": []
-    },
-    {
-        "title": "Hackers Target Russian Arms Makers and Soldiers With Android Spyware and GPS-Tracking Website",
-        "date": "Wed, 16 Dec 2026 13:45:55 +0000",
-        "url": "https://cybersecuritynews.com/hackers-target-russian-arms-makers/",
-        "source": "CyberSecurityNews",
-        "summary": "An espionage group known as Telemancon has targeted Russian defense suppliers with a Windows backdoor while running Android spyware and a website that posed as a volunteer aid hub for Russian soldiers",
-        "cve": []
-    },
-    {
-        "title": "Researchers Bypass Security Guardrails in 20 Major-Brand AI Chatbots Using Simple Prompts",
-        "date": "Wed, 16 Dec 2026 13:21:51 +0000",
-        "url": "https://cybersecuritynews.com/security-guardrails/",
-        "source": "CyberSecurityNews",
-        "summary": "Researchers bypassed conversational security guardrails in about 20 public-facing AI chatbots operated by major brands, prompting each tested system to stray from its intended role at least once. The ",
-        "cve": []
-    },
-    {
-        "title": "Vendict Closes 2026 With Gartner and IDC MarketScape Recognition and Expanded AI for Third-Party Risk",
-        "date": "Wed, 16 Dec 2026 13:17:47 +0000",
-        "url": "https://cybersecuritynews.com/vendict-closes-2026-with-gartner-and-idc-marketscape-recognition-and-expanded-ai-for-third-party-risk/",
-        "source": "CyberSecurityNews",
-        "summary": "NEW YORK CITY, NY, December 16th, 2026, CyberNewswire Vendict expanded its AI-driven evidence analysis and launched trust center and SaaS configuration monitoring for enterprise TPRM teams Vendict, a ",
-        "cve": []
-    },
-    {
-        "title": "Hackers Target Israeli Defense-Linked Firm With New RandReaper UEFI Wiper to Destroy Data",
-        "date": "Wed, 16 Dec 2026 12:36:14 +0000",
-        "url": "https://cybersecuritynews.com/randreaper-uefi-wiper/",
-        "source": "CyberSecurityNews",
-        "summary": "Hackers deployed a new data-wiping tool called RandReaper across multiple computers at an Israeli construction and device manufacturer in late March 2026. Written in Rust, the malware was designed to ",
-        "cve": []
-    },
-    {
-        "title": "Apache Tomcat Flaws Let Hackers Bypass WebDAV Security and Crash Servers",
-        "date": "Wed, 16 Dec 2026 12:26:43 +0000",
-        "url": "https://cybersecuritynews.com/apache-tomcat-17-vulnerabilities/",
-        "source": "CyberSecurityNews",
-        "summary": "The Apache Software Foundation disclosed a set of Apache Tomcat vulnerabilities on December 15, 2026, that could let attackers bypass WebDAV access rules, expose sensitive files, or disrupt Java web a",
-        "cve": []
-    },
-    {
-        "title": "10 Leading Firewall Solutions for Healthcare in 2027: Power Rankings",
-        "date": "Wed, 16 Dec 2026 10:24:47 +0000",
-        "url": "https://cybersecuritynews.com/firewall-solutions-for-healthcare-2027/",
-        "source": "CyberSecurityNews",
-        "summary": "Healthcare networks are uniquely hard to defend at the perimeter. They mix clinical systems, legacy medical devices that cannot be patched, IoT sensors, and sprawling campus and remote-care networks a",
+        "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emira",
         "cve": []
     },
     {
@@ -320,83 +240,163 @@
         "cve": []
     },
     {
-        "title": "Redis GitHub Accounts Hacked to Deploy Malicious Workflows Targeting CI/CD Secrets",
-        "date": "Wed, 16 Dec 2026 13:35:27 +0000",
-        "url": "https://gbhackers.com/redis-github-accounts-hacked/",
+        "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+        "date": "Thu, 17 Dec 2026 15:32:27 +0000",
+        "url": "https://gbhackers.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
         "source": "GBHackers",
-        "summary": "A threat actor compromised two Redis engineers’ GitHub accounts and used one to push malicious GitHub Actions workflows into nine repositories. The workflows targeted credentials used to build, test, ",
+        "summary": "New York, United States, December 17th, 2026, CyberNewswire Free monthly labs from OffSec give defenders the practice they need to be ready on day one of the next big breach Attackers exploit high-sev",
         "cve": []
     },
     {
-        "title": "Vendict Closes 2026 With Gartner and IDC MarketScape Recognition and Expanded AI for Third-Party Risk",
-        "date": "Wed, 16 Dec 2026 13:17:59 +0000",
-        "url": "https://gbhackers.com/vendict-closes-2026-with-gartner-and-idc-marketscape-recognition-and-expanded-ai-for-third-party-risk/",
+        "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
+        "date": "Thu, 17 Dec 2026 15:32:05 +0000",
+        "url": "https://gbhackers.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/",
         "source": "GBHackers",
-        "summary": "NEW YORK CITY, NY, December 16th, 2026, CyberNewswire Vendict expanded its AI-driven evidence analysis and launched trust center and SaaS configuration monitoring for enterprise TPRM teams Vendict, a ",
+        "summary": "Columbus, Ohio, December 17th, 2026, CyberNewswire Finite State launches The BEACON Project following an analysis of 170,000+ firmware and software images. In just hours, AI identified paths to active",
         "cve": []
     },
     {
-        "title": "Hackers Target Russian Soldiers With Spyware and a Website Built to Reveal Their Locations",
-        "date": "Wed, 16 Dec 2026 13:14:32 +0000",
-        "url": "https://gbhackers.com/russian-soldiers-under-attack/",
+        "title": "Sandboxes Keep AI Agents Contained. Rein and E2B Add a Check on What They Do Inside.",
+        "date": "Thu, 17 Dec 2026 14:31:01 +0000",
+        "url": "https://gbhackers.com/sandboxes-keep-ai-agents-contained-rein-and-e2b-add-a-check-on-what-they-do-inside/",
         "source": "GBHackers",
-        "summary": "A state-aligned espionage group, Telemancon, is running a three-part operation against Russia&#8217;s military supply chain and its soldiers. It combines a new variant of its TMCShell backdoor, an unr",
+        "summary": "A new partnership puts Rein Security&#8217;s agent protection into E2B&#8217;s sandboxes, aimed at the attacks that work through an agent&#8217;s legitimate permissions. Sandbox escapes became a real ",
         "cve": []
     },
     {
-        "title": "GPT-6.3 Astra Guesses Smartphone Passwords by Watching Users Type",
-        "date": "Wed, 16 Dec 2026 12:02:16 +0000",
-        "url": "https://gbhackers.com/gpt-6-3-astra-reportedly-guesses-smartphone-passcodes/",
+        "title": "16 Malicious Open VSX Extensions Use Ethereum Blockchain to Deliver Hidden Trojans",
+        "date": "Thu, 17 Dec 2026 13:56:18 +0000",
+        "url": "https://gbhackers.com/16-malicious-open-vsx-extensions/",
         "source": "GBHackers",
-        "summary": "Intelligence, the team behind DesignArena, says GPT-6.3 Astra correctly guessed smartphone passcodes from four of five videos even though the phone screen was completely obscured. In each successful c",
+        "summary": "A campaign in which 16 malicious Open VSX extensions typosquatted popular Solidity tools. The extensions pulled their payload URL from an Ethereum smart contract instead of a hardcoded domain. They ac",
         "cve": []
     },
     {
-        "title": "Anthropic Reveals 43,000 Claude AI Agents Now Outnumber Its Human Employees by 8 to 1",
-        "date": "Wed, 16 Dec 2026 11:49:32 +0000",
-        "url": "https://gbhackers.com/claude-ai-agents-now-outnumber-its-human-employees/",
+        "title": "Hackers-for-Hire Use Fake Emails to Steal Microsoft 365 Logins and Spy on Signal Chats",
+        "date": "Thu, 17 Dec 2026 12:52:17 +0000",
+        "url": "https://gbhackers.com/fake-emails-attacks/",
         "source": "GBHackers",
-        "summary": "Anthropic says about 43,000 Claude AI agents were running concurrently on its most-used internal platform in October 2026, compared with about 5,300 employees across the company. The Anthropic Institu",
+        "summary": "A low-volume espionage cluster, TA393, that has phished government, energy, and finance targets in the UAE and Saudi Arabia. The group appears to be a hacker-for-hire operation working for unidentifie",
         "cve": []
     },
     {
-        "title": "Researchers Trick 20 Major-Brand AI Chatbots Into Breaking Security Rules and Expose Hidden Instructions",
-        "date": "Wed, 16 Dec 2026 11:47:57 +0000",
-        "url": "https://gbhackers.com/ai-chatbots-under-attack/",
+        "title": "Microsoft IIS2Bleed Vulnerability Enables Unauthenticated Access to Sensitive Server Memory",
+        "date": "Thu, 17 Dec 2026 12:04:32 +0000",
+        "url": "https://gbhackers.com/microsoft-iis2bleed-vulnerability/",
         "source": "GBHackers",
-        "summary": "The conversational guardrails of about 20 public customer-service chatbots from some of the world&#8217;s largest brands in seven days. Every chatbot could be pushed outside its intended role with at ",
+        "summary": "Microsoft disclosed a Windows HTTP.sys vulnerability that allows an unauthenticated attacker to read data outside an intended memory buffer over a network. The flaw, known as IIS2Bleed and tracked as ",
         "cve": []
     },
     {
-        "title": "Apache Tomcat Vulnerabilities Let Hackers Bypass Authentication, Access Sensitive Data and Trigger DoS Attacks",
-        "date": "Wed, 16 Dec 2026 11:15:28 +0000",
-        "url": "https://gbhackers.com/apache-tomcat-vulnerabilities-2/",
+        "title": "Microsoft 365 Outage Triggers Repeated Login Prompts and HTTP 503 Errors",
+        "date": "Thu, 17 Dec 2026 11:54:56 +0000",
+        "url": "https://gbhackers.com/microsoft-365-outage-triggers-repeated-login-prompts-and-http-503-errors/",
         "source": "GBHackers",
-        "summary": "The Apache Software Foundation disclosed multiple Apache Tomcat vulnerabilities on December 15, 2026, that could let attackers bypass access controls, expose sensitive files, or disrupt Java web appli",
+        "summary": "Microsoft investigated a Microsoft 365 outage on December 17, 2026, that may have prevented users from accessing or signing in to multiple applications. Affected users may have encountered repeated lo",
         "cve": []
     },
     {
-        "title": "24-Year-Old Oracle Database Flaw Lets Hackers Execute Malicious Code Without Authentication",
-        "date": "Wed, 16 Dec 2026 11:00:31 +0000",
-        "url": "https://gbhackers.com/24-year-old-oracle-database-flaw-lets-hackers-execute-malicious-code-without-authentication/",
+        "title": "Critical Drupal Core Vulnerability Actively Exploited to Access Restricted Data",
+        "date": "Thu, 17 Dec 2026 11:48:34 +0000",
+        "url": "https://gbhackers.com/critical-drupal-core-vulnerability/",
         "source": "GBHackers",
-        "summary": "Oracle has addressed a 24-year-old vulnerability that lets remote attackers execute operating system commands without a database account or password. This issue, tracked as CVE-2026-127507 and referre",
+        "summary": "Attackers are actively exploiting a critical Drupal core vulnerability that exposes restricted data on sites with the affected web services module installed. The Drupal Security Team disclosed CVE-202",
         "cve": []
     },
     {
-        "title": "Critical GitLab Vulnerability Lets Hackers Execute Malicious Code via Crafted Image Files",
-        "date": "Wed, 16 Dec 2026 10:41:49 +0000",
-        "url": "https://gbhackers.com/critical-gitlab-vulnerability-3/",
+        "title": "New HashWhisker Malware Gives Hackers 22 Commands to Spy on Windows PCs and Steal Files",
+        "date": "Thu, 17 Dec 2026 11:45:58 +0000",
+        "url": "https://gbhackers.com/hashwhisker-malware-attack/",
         "source": "GBHackers",
-        "summary": "GitLab issued emergency security updates to address a critical vulnerability that could permit attackers to execute malicious code when the platform processes a specially crafted image. This flaw, ide",
+        "summary": "HashWhisker, a previously undocumented Windows remote access trojan (RAT). It gives operators 22 commands for file management, process execution, screenshots, keylogging, and file theft. The full rese",
         "cve": []
     },
     {
-        "title": "New RandReaper UEFI Wiper Targets Israeli Firm to Destroy Data and Disable Computers",
-        "date": "Wed, 16 Dec 2026 10:27:48 +0000",
-        "url": "https://gbhackers.com/randreaper-uefi-wiper/",
+        "title": "Critical Fortinet FortiWeb Flaw Exploited to Steal Passwords and TLS Private Keys",
+        "date": "Thu, 17 Dec 2026 11:29:40 +0000",
+        "url": "https://gbhackers.com/critical-fortinet-fortiweb-flaw/",
         "source": "GBHackers",
-        "summary": "RandReaper, a new Rust-based UEFI wiper. It was deployed in late March 2026 against a construction and device manufacturing company in Israel. The malware was built to make systems unbootable. ESET fi",
+        "summary": "Attackers are exploiting a critical Fortinet FortiWeb vulnerability to create rogue administrator accounts and steal appliance configurations containing passwords and TLS private keys. Researchers obs",
+        "cve": []
+    },
+    {
+        "title": "macOS 27 vs. Linux Performance With The Apple M4 On Gravity Linux",
+        "date": "Thu, 17 Dec 2026 11:04:15 -0500",
+        "url": "https://www.phoronix.com/review/macos-gravity-linux-m4",
+        "source": "Phoronix",
+        "summary": "While Asahi Linux isn't yet officially supporting Apple M4 Macs and the upstream Linux kernel currently has only very basic support for the Apple M4 for being aboe to boot the kernel but not much more",
+        "cve": []
+    },
+    {
+        "title": "systemd 263 Released With Initial Rust Code & Other New Additions",
+        "date": "Thu, 17 Dec 2026 10:13:01 -0500",
+        "url": "https://www.phoronix.com/news/systemd-263",
+        "source": "Phoronix",
+        "summary": "Systemd 263 is out as stable as the first version of this Linux init system where programs can now be written in the Rust programming language but not yet any core code in Rust...",
+        "cve": []
+    },
+    {
+        "title": "AMD GFX1260 Appears In LLVM Git For Future AMD APU With Instinct 400 Like Capabilities",
+        "date": "Thu, 17 Dec 2026 09:35:50 -0500",
+        "url": "https://www.phoronix.com/news/AMD-GFX1260-LLVM",
+        "source": "Phoronix",
+        "summary": "A new AMD GFX12 target was merged today to LLVM Git... GFX1260. The Radeon RX 9000 series / RDNA4 is GFX12.0 (GFX1200), there has been a GFX12.1 (GFX1210) variant that isn't clear for any released pro",
+        "cve": []
+    },
+    {
+        "title": "PHP 8.6.1 Released With Latest Critical Security Fixes",
+        "date": "Thu, 17 Dec 2026 09:30:25 -0500",
+        "url": "https://www.phoronix.com/news/PHP-8.6.1-Released",
+        "source": "Phoronix",
+        "summary": "PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1 are all now available with the latest batch of security fixes -- including new critical security vulnerabilities...",
+        "cve": []
+    },
+    {
+        "title": "Ubuntu Core Manager To Help In Managing Snap-Focused Ubuntu Core Setups",
+        "date": "Thu, 17 Dec 2026 08:57:41 -0500",
+        "url": "https://www.phoronix.com/news/Ubuntu-Core-Manager",
+        "source": "Phoronix",
+        "summary": "Canonical engineer and Ubuntu Core developer Oliver Grawert today presented Ubuntu Core Manager as an appliance control app for Ubuntu Core deployments. Ubuntu Core Manager caters toward Ubuntu Core a",
+        "cve": []
+    },
+    {
+        "title": "Former VirtualBox Developers Looking At Creating A Fork So It Won't \"Perish\"",
+        "date": "Thu, 17 Dec 2026 06:21:08 -0500",
+        "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+        "source": "Phoronix",
+        "summary": "As a follow-up to the Phoronix article a few days ago of The Apparent End Of The Road For Oracle VirtualBox... At least some of the former VirtualBox developers are looking at creating a new fork of t",
+        "cve": []
+    },
+    {
+        "title": "GCC 17 Compiler Merges ACEv2 + AVX10.3, Intel Razor Lake & Coral Rapids Support",
+        "date": "Thu, 17 Dec 2026 06:11:37 -0500",
+        "url": "https://www.phoronix.com/news/GCC-17-Adds-Razor-Lake-Coral",
+        "source": "Phoronix",
+        "summary": "The GCC 17 open-source compiler due for its GCC 17.1 stable release in the early months of 2027 has some exciting last minute additions...",
+        "cve": []
+    },
+    {
+        "title": "Nine Months Have Now Passed Without Activity For Intel's IWD",
+        "date": "Thu, 17 Dec 2026 05:54:23 -0500",
+        "url": "https://www.phoronix.com/news/Intel-IWD-Nine-Months-Nothing",
+        "source": "Phoronix",
+        "summary": "Intel's iNet Wireless Daemon \"IWD\" has been popular with Linux desktop/laptop users the past number of years for being faster and more reliable than WPA_Supplicant and better supporting modern functio",
+        "cve": []
+    },
+    {
+        "title": "Snapdragon X2 Powered HP OmniBook 5 16 Seeing EC Linux Driver",
+        "date": "Thu, 17 Dec 2026 05:41:34 -0500",
+        "url": "https://www.phoronix.com/news/HP-OmniBook-5-EC-Driver",
+        "source": "Phoronix",
+        "summary": "For those with an HP OmniBook 5 laptop powered by the Qualcomm Snapdragon X2 series, improved Linux support is on the way thanks to the development of a new embedded controller (EC) driver...",
+        "cve": []
+    },
+    {
+        "title": "Linux 7.5 To See Many Exciting Features: AMD RDNA5, Intel GPU D Series Default, AI Agent Skills",
+        "date": "Wed, 16 Dec 2026 20:58:21 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.5-Feature-Preview",
+        "source": "Phoronix",
+        "summary": "While Linux 7.4 has many exciting features/changes and should be released as stable this coming weekend if no last minute concerns, Linux 7.5 is set to be even more exciting in typical kernel developm",
         "cve": []
     }
 ]
