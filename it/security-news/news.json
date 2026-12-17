@@ -1,5 +1,45 @@
 [
     {
+        "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+        "date": "Wed, 16 Dec 2026 20:34:34 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+        "source": "BleepingComputer",
+        "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerab",
+        "cve": []
+    },
+    {
+        "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+        "date": "Wed, 16 Dec 2026 17:32:21 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+        "source": "BleepingComputer",
+        "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+        "cve": []
+    },
+    {
+        "title": "Hostelworld data breach exposes guest bookings, contact details",
+        "date": "Wed, 16 Dec 2026 16:37:40 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+        "source": "BleepingComputer",
+        "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+        "cve": []
+    },
+    {
+        "title": "Resy dining reservation service taken offline after security incident",
+        "date": "Wed, 16 Dec 2026 15:46:03 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+        "source": "BleepingComputer",
+        "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+        "cve": []
+    },
+    {
+        "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+        "date": "Wed, 16 Dec 2026 15:42:34 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+        "source": "BleepingComputer",
+        "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications",
+        "cve": []
+    },
+    {
         "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
         "date": "Wed, 16 Dec 2026 14:04:36 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
@@ -37,46 +77,6 @@
         "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
         "source": "BleepingComputer",
         "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulne",
-        "cve": []
-    },
-    {
-        "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-        "date": "Wed, 16 Dec 2026 08:01:09 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-        "source": "BleepingComputer",
-        "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, ",
-        "cve": []
-    },
-    {
-        "title": "Microsoft fixes Windows Hello issues caused by December updates",
-        "date": "Wed, 16 Dec 2026 05:54:04 -0500",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-        "source": "BleepingComputer",
-        "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-        "cve": []
-    },
-    {
-        "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-        "date": "Wed, 16 Dec 2026 04:34:00 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-        "source": "BleepingComputer",
-        "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [.",
-        "cve": []
-    },
-    {
-        "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-        "date": "Wed, 16 Dec 2026 03:29:14 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-        "source": "BleepingComputer",
-        "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-        "cve": []
-    },
-    {
-        "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-        "date": "Wed, 16 Dec 2026 02:19:18 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-        "source": "BleepingComputer",
-        "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
         "cve": []
     },
     {
@@ -160,6 +160,22 @@
         "cve": []
     },
     {
+        "title": "PHP Urges Users to Prepare for Critical Security Update Affecting All Supported Versions",
+        "date": "Thu, 17 Dec 2026 03:20:15 +0000",
+        "url": "https://cybersecuritynews.com/critical-php-security-vulnerabilities/",
+        "source": "CyberSecurityNews",
+        "summary": "The PHP security team is urging website operators, hosting providers, and developers to prepare for security updates covering every supported PHP branch. The releases are scheduled for Thursday, Decem",
+        "cve": []
+    },
+    {
+        "title": "Hackers Compromise Two Redis GitHub Accounts to Target CI/CD Secrets Across Nine Repositories",
+        "date": "Thu, 17 Dec 2026 03:04:29 +0000",
+        "url": "https://cybersecuritynews.com/redis-github-accounts-compromised/",
+        "source": "CyberSecurityNews",
+        "summary": "A threat actor used two compromised Redis engineer accounts to target the GitHub systems that build and release Redis software. One account pushed workflows designed to collect credentials across nine",
+        "cve": []
+    },
+    {
         "title": "5.9 Million Sandbox Analyses Reveal 5 Threat Trends SOCs Cannot Ignore in 2027",
         "date": "Wed, 16 Dec 2026 17:40:24 +0000",
         "url": "https://cybersecuritynews.com/5-9-million-sandbox-analyses-reveal-5-threat-trends-socs-cannot-ignore-in-2027/",
@@ -221,22 +237,6 @@
         "url": "https://cybersecuritynews.com/firewall-solutions-for-healthcare-2027/",
         "source": "CyberSecurityNews",
         "summary": "Healthcare networks are uniquely hard to defend at the perimeter. They mix clinical systems, legacy medical devices that cannot be patched, IoT sensors, and sprawling campus and remote-care networks a",
-        "cve": []
-    },
-    {
-        "title": "Firewall Solutions for Startups: 10 Leading Options in 2027",
-        "date": "Wed, 16 Dec 2026 10:22:42 +0000",
-        "url": "https://cybersecuritynews.com/firewall-solutions-for-startups-2027/",
-        "source": "CyberSecurityNews",
-        "summary": "Startups often treat the firewall as an afterthought until a security questionnaire from an enterprise customer, or a SOC 2 audit, forces the issue. The reality is that a startup needs network protect",
-        "cve": []
-    },
-    {
-        "title": "Firewall Solutions for Enterprises: 10 Leading Options in 2027",
-        "date": "Wed, 16 Dec 2026 10:18:33 +0000",
-        "url": "https://cybersecuritynews.com/firewall-solutions-for-enterprises-10-leading-options-in-2027/",
-        "source": "CyberSecurityNews",
-        "summary": "Enterprise firewalls carry a heavier burden than any other network control. They must inspect vast volumes of traffic at line rate, enforce granular policy across data centers, branches, and cloud, de",
         "cve": []
     },
     {
