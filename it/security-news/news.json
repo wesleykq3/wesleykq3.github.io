@@ -1,5 +1,45 @@
 [
     {
+        "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+        "date": "Fri, 18 Dec 2026 10:00:10 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+        "source": "BleepingComputer",
+        "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automa",
+        "cve": []
+    },
+    {
+        "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+        "date": "Fri, 18 Dec 2026 06:24:48 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+        "source": "BleepingComputer",
+        "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+        "cve": []
+    },
+    {
+        "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+        "date": "Fri, 18 Dec 2026 05:20:40 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+        "source": "BleepingComputer",
+        "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+        "cve": []
+    },
+    {
+        "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+        "date": "Fri, 18 Dec 2026 04:16:32 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+        "source": "BleepingComputer",
+        "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+        "cve": []
+    },
+    {
+        "title": "1Password links November security breach to fake job interview",
+        "date": "Fri, 18 Dec 2026 03:13:51 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+        "source": "BleepingComputer",
+        "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+        "cve": []
+    },
+    {
         "title": "Booking.com warns of third-party breach exposing ID verification data",
         "date": "Thu, 17 Dec 2026 15:19:23 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
@@ -40,203 +80,163 @@
         "cve": []
     },
     {
-        "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-        "date": "Thu, 17 Dec 2026 10:01:11 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-        "source": "BleepingComputer",
-        "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can invest",
-        "cve": []
-    },
-    {
-        "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-        "date": "Thu, 17 Dec 2026 09:27:54 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-        "source": "BleepingComputer",
-        "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-        "cve": []
-    },
-    {
-        "title": "TikTok fined $2 bilion in Europe over addictive design",
-        "date": "Thu, 17 Dec 2026 08:24:48 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-        "source": "BleepingComputer",
-        "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects user",
-        "cve": []
-    },
-    {
-        "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-        "date": "Thu, 17 Dec 2026 07:21:42 -0500",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-        "source": "BleepingComputer",
-        "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-        "cve": []
-    },
-    {
-        "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-        "date": "Thu, 17 Dec 2026 06:19:46 -0500",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-        "source": "BleepingComputer",
-        "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-        "cve": []
-    },
-    {
-        "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-        "date": "Fri, 18 Dec 2026 01:18:21 +0530",
-        "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+        "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+        "date": "Fri, 18 Dec 2026 17:32:23 +0530",
+        "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
         "source": "The Hacker News",
-        "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by ",
+        "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the proje",
         "cve": []
     },
     {
-        "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-        "date": "Fri, 18 Dec 2026 00:25:47 +0530",
-        "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+        "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+        "date": "Fri, 18 Dec 2026 17:07:38 +0530",
+        "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
         "source": "The Hacker News",
-        "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI i",
+        "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed that the goa",
         "cve": []
     },
     {
-        "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-        "date": "Thu, 17 Dec 2026 20:25:00 +0530",
-        "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+        "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+        "date": "Fri, 18 Dec 2026 16:55:19 +0530",
+        "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
         "source": "The Hacker News",
-        "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 20",
+        "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls arou",
         "cve": []
     },
     {
-        "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-        "date": "Thu, 17 Dec 2026 20:19:19 +0530",
-        "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+        "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+        "date": "Fri, 18 Dec 2026 16:43:35 +0530",
+        "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
         "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their arti",
+        "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the most serious",
         "cve": []
     },
     {
-        "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-        "date": "Thu, 17 Dec 2026 19:54:20 +0530",
-        "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+        "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+        "date": "Fri, 18 Dec 2026 14:26:08 +0530",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
         "source": "The Hacker News",
-        "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.\n\nIts author says it is mostly the work of an A",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exp",
         "cve": []
     },
     {
-        "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-        "date": "Thu, 17 Dec 2026 19:21:19 +0530",
-        "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+        "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+        "date": "Fri, 18 Dec 2026 11:34:58 +0530",
+        "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
         "source": "The Hacker News",
-        "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.\n\nResearchers at the U",
+        "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the passwor",
         "cve": []
     },
     {
-        "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-        "date": "Thu, 17 Dec 2026 18:27:41 +0530",
-        "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+        "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+        "date": "Fri, 18 Dec 2026 11:30:54 +0530",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
         "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).\n\n\"It serves malicious JavaScript from the genu",
+        "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-sev",
         "cve": []
     },
     {
-        "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-        "date": "Thu, 17 Dec 2026 18:10:00 +0530",
-        "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+        "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+        "date": "Fri, 18 Dec 2026 10:51:43 +0530",
+        "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
         "source": "The Hacker News",
-        "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it",
+        "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked ",
         "cve": []
     },
     {
-        "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-        "date": "Thu, 17 Dec 2026 17:00:39 +0530",
-        "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+        "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+        "date": "Fri, 18 Dec 2026 10:51:26 +0530",
+        "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
         "source": "The Hacker News",
-        "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.\n\nThe",
+        "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.\n\nThe vulnerability, ",
         "cve": []
     },
     {
-        "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-        "date": "Thu, 17 Dec 2026 14:17:35 +0530",
-        "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+        "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+        "date": "Fri, 18 Dec 2026 10:48:19 +0530",
+        "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
         "source": "The Hacker News",
-        "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for Decembe",
+        "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could",
         "cve": []
     },
     {
-        "title": "Hackers Hide Malware in 16 Coding Extensions to Steal Developer Credentials and Source Code",
-        "date": "Thu, 17 Dec 2026 16:35:16 +0000",
-        "url": "https://cybersecuritynews.com/16-coding-extensions/",
+        "title": "Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials",
+        "date": "Fri, 18 Dec 2026 14:57:25 +0000",
+        "url": "https://cybersecuritynews.com/ai-gateways/",
         "source": "CyberSecurityNews",
-        "summary": "Hackers hid malware in 16 Open VSX coding extensions that passed themselves off as tools for Solidity, the language developers use to write Ethereum smart contracts. The extensions checked code for er",
+        "summary": "An attacker sent 267 requests to an internet-facing AI gateway between October 10 and 16, 2026, in an apparent bid to steal OpenAI API keys, AWS cloud credentials, and other secrets. The campaign, dub",
         "cve": []
     },
     {
-        "title": "Hackers-for-Hire Target Microsoft 365 and Signal Accounts to Spy on Government Officials",
-        "date": "Thu, 17 Dec 2026 16:33:24 +0000",
-        "url": "https://cybersecuritynews.com/hackers-for-hire/",
+        "title": "Self-Spreading XRed Malware Targets Industrial Networks, Raising Risks for Critical Infrastructure",
+        "date": "Fri, 18 Dec 2026 14:57:05 +0000",
+        "url": "https://cybersecuritynews.com/self-spreading-xred-malware/",
         "source": "CyberSecurityNews",
-        "summary": "Suspected hackers-for-hire targeted Microsoft 365 and Signal accounts in an espionage campaign focused on the United Arab Emirates and Saudi Arabia. The operation, tracked as TA393, went after governm",
+        "summary": "XRed, a Windows backdoor that can spread through infected files, helped drive a rise in malware detections on industrial computers in East Asia in the third quarter of 2026. Kaspersky blocked the vari",
         "cve": []
     },
     {
-        "title": "Candiru Spyware Uses Zero-Click RCE Exploit to Hack Android WeChat Users",
-        "date": "Thu, 17 Dec 2026 16:13:19 +0000",
-        "url": "https://cybersecuritynews.com/candiru-android-zero-click-exploit/",
+        "title": "Hackers Use Fake Atlantic Council Meetings to Infect Computers With Dangerous Backdoors",
+        "date": "Fri, 18 Dec 2026 14:26:44 +0000",
+        "url": "https://cybersecuritynews.com/fake-atlantic-council-meetings/",
         "source": "CyberSecurityNews",
-        "summary": "A zero-click remote code execution exploit linked to spyware company Candiru that targeted WeChat’s Android app through its friend-request system. Named BADFRIEND, the chain allowed attacker-controlle",
+        "summary": "Hackers built a fake Atlantic Council meeting portal to deliver backdoors to Mac and Windows computers. The operation, tracked as RandApp, also used a lookalike CBS News site that hosted a fake guest ",
         "cve": []
     },
     {
-        "title": "Hackers Exploit Critical SAP Flaw That Could Give Them Admin Access Without Passwords",
-        "date": "Thu, 17 Dec 2026 15:51:06 +0000",
-        "url": "https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw/",
+        "title": "Deloitte Payroll Breach Exposes Social Security Numbers and Bank Details of 389,450 People",
+        "date": "Fri, 18 Dec 2026 14:01:53 +0000",
+        "url": "https://cybersecuritynews.com/deloitte-payroll-data-breach/",
         "source": "CyberSecurityNews",
-        "summary": "A critical SAP NetWeaver flaw, CVE-2026-120017, could allow passwordless administrator access through the SAML 2.0 SSO component under certain configurations. SAP rated it 10.0 (Critical) and released",
+        "summary": "Deloitte LLP’s U.S. payroll data breach affected 389,450 people, including 37,296 Texas residents, according to a December 15 filing with the Texas attorney general indexed by BreachTally. The filing ",
         "cve": []
     },
     {
-        "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
-        "date": "Thu, 17 Dec 2026 15:32:15 +0000",
-        "url": "https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
+        "title": "Top 10 Best Data Security Posture Management (DSPM) Tools in 2027",
+        "date": "Fri, 18 Dec 2026 13:31:36 +0000",
+        "url": "https://cybersecuritynews.com/best-dspm-tools/",
         "source": "CyberSecurityNews",
-        "summary": "New York, United States, December 17th, 2026, CyberNewswire Free monthly labs from OffSec give defenders the practice they need to be ready on day one of the next big breach Attackers exploit high-sev",
+        "summary": "DSPM finds sensitive data you didn’t know you had, classifies it, maps who can reach it, and flags exposure answering “where is our sensitive data, and who can get to it.” Wiz leads on the graph, Cyer",
         "cve": []
     },
     {
-        "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
-        "date": "Thu, 17 Dec 2026 15:31:55 +0000",
-        "url": "https://cybersecuritynews.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/",
+        "title": "AI-Powered Cyberattacks Could Disrupt US Banks and Threaten the Financial System",
+        "date": "Fri, 18 Dec 2026 13:22:13 +0000",
+        "url": "https://cybersecuritynews.com/ai-powered-cyberattacks-on-us-banks/",
         "source": "CyberSecurityNews",
-        "summary": "Columbus, Ohio, December 17th, 2026, CyberNewswire Finite State launches The BEACON Project following an analysis of 170,000+ firmware and software images. In just hours, AI identified paths to active",
+        "summary": "Some of America’s largest banks are facing a wave of AI-powered cyberattacks that has alarmed executives over the speed and sophistication of the attempts. Several major lenders privately assessed wit",
         "cve": []
     },
     {
-        "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
-        "date": "Thu, 17 Dec 2026 15:06:19 +0000",
-        "url": "https://cybersecuritynews.com/php-releases-security-update/",
+        "title": "Pointe Fisher WhatsApp Scam Hijacks Accounts Through Fake Ballet Voting Pages",
+        "date": "Fri, 18 Dec 2026 12:52:08 +0000",
+        "url": "https://cybersecuritynews.com/pointe-fisher/",
         "source": "CyberSecurityNews",
-        "summary": "PHP has released security updates addressing 15 vulnerabilities, including five critical issues that could let attackers execute commands, access website databases, or corrupt server memory under spec",
+        "summary": "A WhatsApp message from a friend asks you to vote for a child in a ballet contest. The page shows two young dancers and a close race. But the vote is fake. The Pointe Fisher phishing campaign uses the",
         "cve": []
     },
     {
-        "title": "New HashWhisker Windows RAT Uses 22 Commands for Keylogging, Screen Capture and File Theft",
-        "date": "Thu, 17 Dec 2026 14:53:41 +0000",
-        "url": "https://cybersecuritynews.com/new-hashwhisker-windows-rat/",
+        "title": "Windows 11 Update Fails at 99%, Microsoft Says Some PCs May Need a Windows Reinstall",
+        "date": "Fri, 18 Dec 2026 10:29:40 +0000",
+        "url": "https://cybersecuritynews.com/windows-11-update-fails/",
         "source": "CyberSecurityNews",
-        "summary": "A previously undocumented Windows remote access trojan called HashWhisker can record keystrokes, capture screenshots and steal files from a compromised computer. The malware supports 22 commands, givi",
+        "summary": "Microsoft says some Windows 11 PCs can download the December 2026 security update but fail to install it, sometimes after progress reaches 99%. The failure shows error 0x800f081f. According to the upd",
         "cve": []
     },
     {
-        "title": "WhiteArmor Hackers Steal 896GB From Five Colombian Clinics and Wipe Databases at Three",
-        "date": "Thu, 17 Dec 2026 14:36:13 +0000",
-        "url": "https://cybersecuritynews.com/whitearmor-hackers/",
+        "title": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
+        "date": "Fri, 18 Dec 2026 09:36:40 +0000",
+        "url": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/",
         "source": "CyberSecurityNews",
-        "summary": "An operator using the WhiteArmor extortion brand stole about 896 GB of data from five Colombian healthcare institutions and wiped databases at three of them, according to a December 16 investigation. ",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added three actively exploited flaws to its Known Exploited Vulnerabilities (KEV) Catalog on December 17, 2026. The CISA alert covers B",
         "cve": []
     },
     {
-        "title": "Booking.com Third-Party Data Breach Exposes Travelers’ Passports and ID Card Details",
-        "date": "Thu, 17 Dec 2026 14:01:04 +0000",
-        "url": "https://cybersecuritynews.com/booking-com-third-party-data-breach/",
+        "title": "Critical ServiceNow AI Platform Flaw Could Let Unauthenticated Hackers Execute Arbitrary Code",
+        "date": "Fri, 18 Dec 2026 09:28:13 +0000",
+        "url": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/",
         "source": "CyberSecurityNews",
-        "summary": "Booking.com has warned travelers that an incident at an outside identity verification provider may have exposed personal information from their ID documents, images they submitted, and the results of ",
+        "summary": "ServiceNow has fixed a critical vulnerability in its AI Platform that could let attackers run code on an affected instance without signing in. The flaw, tracked as CVE-2026-138442, carries a CVSS 4.0 ",
         "cve": []
     },
     {
@@ -320,83 +320,83 @@
         "cve": []
     },
     {
-        "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
-        "date": "Thu, 17 Dec 2026 15:32:27 +0000",
-        "url": "https://gbhackers.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
+        "title": "12 Best DSPM Tools Compared (2027): Features & Pricing",
+        "date": "Fri, 18 Dec 2026 13:31:39 +0000",
+        "url": "https://gbhackers.com/best-dspm-compared/",
         "source": "GBHackers",
-        "summary": "New York, United States, December 17th, 2026, CyberNewswire Free monthly labs from OffSec give defenders the practice they need to be ready on day one of the next big breach Attackers exploit high-sev",
+        "summary": "Quick Answer: DSPM has the scariest pricing curve in security bills track data volume, and data only grows. Microsoft Purview publishes pay-as-you-go rates (the anchor); Cyera leads the independents; ",
         "cve": []
     },
     {
-        "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
-        "date": "Thu, 17 Dec 2026 15:32:05 +0000",
-        "url": "https://gbhackers.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/",
+        "title": "Abbott Data Breach Reportedly Impacts Nearly 14.5 Million Individuals",
+        "date": "Fri, 18 Dec 2026 11:43:37 +0000",
+        "url": "https://gbhackers.com/abbott-data-breach/",
         "source": "GBHackers",
-        "summary": "Columbus, Ohio, December 17th, 2026, CyberNewswire Finite State launches The BEACON Project following an analysis of 170,000+ firmware and software images. In just hours, AI identified paths to active",
+        "summary": "A data breach at Abbott’s Cancer Diagnostics division has reportedly affected nearly 14.5 million individuals after attackers gained unauthorized access to a limited number of internal systems. The he",
         "cve": []
     },
     {
-        "title": "Sandboxes Keep AI Agents Contained. Rein and E2B Add a Check on What They Do Inside.",
-        "date": "Thu, 17 Dec 2026 14:31:01 +0000",
-        "url": "https://gbhackers.com/sandboxes-keep-ai-agents-contained-rein-and-e2b-add-a-check-on-what-they-do-inside/",
+        "title": "Acronis Warns of Two Actively Exploited Vulnerabilities in cPanel and WHM Backup Plugin",
+        "date": "Fri, 18 Dec 2026 11:22:07 +0000",
+        "url": "https://gbhackers.com/acronis-warns-of-two-actively-exploited-vulnerabilities/",
         "source": "GBHackers",
-        "summary": "A new partnership puts Rein Security&#8217;s agent protection into E2B&#8217;s sandboxes, aimed at the attacks that work through an agent&#8217;s legitimate permissions. Sandbox escapes became a real ",
+        "summary": "Acronis has warned that attackers exploited two high-severity vulnerabilities in its Backup plugin for cPanel and WHM on Linux. The company characterized these incidents as limited and targeted. Both ",
         "cve": []
     },
     {
-        "title": "16 Malicious Open VSX Extensions Use Ethereum Blockchain to Deliver Hidden Trojans",
-        "date": "Thu, 17 Dec 2026 13:56:18 +0000",
-        "url": "https://gbhackers.com/16-malicious-open-vsx-extensions/",
+        "title": "Microsoft Confirms Windows 11 December Security Update Fails at 99% Installation",
+        "date": "Fri, 18 Dec 2026 11:11:46 +0000",
+        "url": "https://gbhackers.com/windows-11-security-update-fails-at-99-installation/",
         "source": "GBHackers",
-        "summary": "A campaign in which 16 malicious Open VSX extensions typosquatted popular Solidity tools. The extensions pulled their payload URL from an Ethereum smart contract instead of a hardcoded domain. They ac",
+        "summary": "Microsoft has confirmed that its December 2026 Windows 11 security update, KB5135566, can fail with error 0x800f081f even after downloading successfully. On some devices, installation reaches 99% befo",
         "cve": []
     },
     {
-        "title": "Hackers-for-Hire Use Fake Emails to Steal Microsoft 365 Logins and Spy on Signal Chats",
-        "date": "Thu, 17 Dec 2026 12:52:17 +0000",
-        "url": "https://gbhackers.com/fake-emails-attacks/",
+        "title": "Google Chrome Warns of 16 Security Vulnerabilities Affecting Windows, Mac and Linux Users",
+        "date": "Fri, 18 Dec 2026 10:58:09 +0000",
+        "url": "https://gbhackers.com/google-chrome-warns-of-16-security-vulnerabilities/",
         "source": "GBHackers",
-        "summary": "A low-volume espionage cluster, TA393, that has phished government, energy, and finance targets in the UAE and Saudi Arabia. The group appears to be a hacker-for-hire operation working for unidentifie",
+        "summary": "Google released a Chrome 159 Stable channel update on December 17, 2026, to fix 16 security vulnerabilities affecting the desktop browser on Windows, macOS, and Linux. The official Chrome release advi",
         "cve": []
     },
     {
-        "title": "Microsoft IIS2Bleed Vulnerability Enables Unauthenticated Access to Sensitive Server Memory",
-        "date": "Thu, 17 Dec 2026 12:04:32 +0000",
-        "url": "https://gbhackers.com/microsoft-iis2bleed-vulnerability/",
+        "title": "Critical SonicWall Vulnerability Lets Attackers Gain Unauthorized Access to Appliances",
+        "date": "Fri, 18 Dec 2026 10:50:29 +0000",
+        "url": "https://gbhackers.com/critical-sonicwall-vulnerability/",
         "source": "GBHackers",
-        "summary": "Microsoft disclosed a Windows HTTP.sys vulnerability that allows an unauthenticated attacker to read data outside an intended memory buffer over a network. The flaw, known as IIS2Bleed and tracked as ",
+        "summary": "SonicWall disclosed a critical authentication bypass in the management console of its SMA 1000 Series appliances on December 17, 2026. Tracked as CVE-2026-152654, the flaw carries a CVSS v3 score of 9",
         "cve": []
     },
     {
-        "title": "Microsoft 365 Outage Triggers Repeated Login Prompts and HTTP 503 Errors",
-        "date": "Thu, 17 Dec 2026 11:54:56 +0000",
-        "url": "https://gbhackers.com/microsoft-365-outage-triggers-repeated-login-prompts-and-http-503-errors/",
+        "title": "Mooncrack Campaign Targets LiteLLM and MCP Gateways With SSRF, SQL Injection and Code Injection",
+        "date": "Fri, 18 Dec 2026 10:47:22 +0000",
+        "url": "https://gbhackers.com/mooncrack-campaign/",
         "source": "GBHackers",
-        "summary": "Microsoft investigated a Microsoft 365 outage on December 17, 2026, that may have prevented users from accessing or signing in to multiple applications. Affected users may have encountered repeated lo",
+        "summary": "Mooncrack, a campaign against LiteLLM proxies and Model Context Protocol (MCP) interfaces. None of the attacker&#8217;s payloads worked against Symantec&#8217;s AI honeypot. However, the campaign show",
         "cve": []
     },
     {
-        "title": "Critical Drupal Core Vulnerability Actively Exploited to Access Restricted Data",
-        "date": "Thu, 17 Dec 2026 11:48:34 +0000",
-        "url": "https://gbhackers.com/critical-drupal-core-vulnerability/",
+        "title": "Critical VMware Vulnerabilities Allow Hackers to Escape Virtual Machines and Execute Host Code",
+        "date": "Fri, 18 Dec 2026 09:38:20 +0000",
+        "url": "https://gbhackers.com/critical-vmware-vulnerabilities/",
         "source": "GBHackers",
-        "summary": "Attackers are actively exploiting a critical Drupal core vulnerability that exposes restricted data on sites with the affected web services module installed. The Drupal Security Team disclosed CVE-202",
+        "summary": "Broadcom released security updates on December 17, 2026, to address 13 privately reported vulnerabilities across VMware ESX, vCenter, Workstation, Fusion, and Remote Console. The advisory, VMSA-2026-0",
         "cve": []
     },
     {
-        "title": "New HashWhisker Malware Gives Hackers 22 Commands to Spy on Windows PCs and Steal Files",
-        "date": "Thu, 17 Dec 2026 11:45:58 +0000",
-        "url": "https://gbhackers.com/hashwhisker-malware-attack/",
+        "title": "Critical ServiceNow Flaw Allows Hackers to Escape Sandbox and Execute Malicious Code",
+        "date": "Fri, 18 Dec 2026 09:30:22 +0000",
+        "url": "https://gbhackers.com/critical-servicenow-flaw/",
         "source": "GBHackers",
-        "summary": "HashWhisker, a previously undocumented Windows remote access trojan (RAT). It gives operators 22 commands for file management, process execution, screenshots, keylogging, and file theft. The full rese",
+        "summary": "ServiceNow has patched a critical vulnerability in its AI Platform that allows unauthenticated attackers to bypass script sandbox restrictions and execute arbitrary code on an affected instance. The f",
         "cve": []
     },
     {
-        "title": "Critical Fortinet FortiWeb Flaw Exploited to Steal Passwords and TLS Private Keys",
-        "date": "Thu, 17 Dec 2026 11:29:40 +0000",
-        "url": "https://gbhackers.com/critical-fortinet-fortiweb-flaw/",
+        "title": "Best Firewall Solutions for the Healthcare Sector: Top 10 (2027)",
+        "date": "Fri, 18 Dec 2026 07:46:40 +0000",
+        "url": "https://gbhackers.com/best-firewall-solutions-for-the-healthcare-sector-top-10-2027/",
         "source": "GBHackers",
-        "summary": "Attackers are exploiting a critical Fortinet FortiWeb vulnerability to create rogue administrator accounts and steal appliance configurations containing passwords and TLS private keys. Researchers obs",
+        "summary": "The hospital perimeter is one of the thorniest in security. Behind it sit clinical systems, medical devices nobody can patch, IoMT sensors, and campus and remote-care links, every one of them touching",
         "cve": []
     }
 ]
