@@ -1,5 +1,29 @@
 [
     {
+        "title": "Booking.com warns of third-party breach exposing ID verification data",
+        "date": "Thu, 17 Dec 2026 15:19:23 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+        "source": "BleepingComputer",
+        "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...",
+        "cve": []
+    },
+    {
+        "title": "Redis suffers security breach exposing customer database backups",
+        "date": "Thu, 17 Dec 2026 14:24:00 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+        "source": "BleepingComputer",
+        "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+        "cve": []
+    },
+    {
+        "title": "Germany sends Android device alerts to Keenadu malware victims",
+        "date": "Thu, 17 Dec 2026 12:32:37 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+        "source": "BleepingComputer",
+        "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devi",
+        "cve": []
+    },
+    {
         "title": "PHP fixes two critical RCE flaws in Apache mod_php",
         "date": "Thu, 17 Dec 2026 11:38:25 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
@@ -56,27 +80,19 @@
         "cve": []
     },
     {
-        "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-        "date": "Thu, 17 Dec 2026 05:00:00 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-        "source": "BleepingComputer",
-        "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+        "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+        "date": "Fri, 18 Dec 2026 01:18:21 +0530",
+        "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+        "source": "The Hacker News",
+        "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by ",
         "cve": []
     },
     {
-        "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-        "date": "Wed, 16 Dec 2026 20:34:34 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-        "source": "BleepingComputer",
-        "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerab",
-        "cve": []
-    },
-    {
-        "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-        "date": "Wed, 16 Dec 2026 17:32:21 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-        "source": "BleepingComputer",
-        "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+        "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+        "date": "Fri, 18 Dec 2026 00:25:47 +0530",
+        "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+        "source": "The Hacker News",
+        "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI i",
         "cve": []
     },
     {
@@ -144,19 +160,83 @@
         "cve": []
     },
     {
-        "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-        "date": "Thu, 17 Dec 2026 14:06:28 +0530",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-        "source": "The Hacker News",
-        "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.",
+        "title": "Hackers Hide Malware in 16 Coding Extensions to Steal Developer Credentials and Source Code",
+        "date": "Thu, 17 Dec 2026 16:35:16 +0000",
+        "url": "https://cybersecuritynews.com/16-coding-extensions/",
+        "source": "CyberSecurityNews",
+        "summary": "Hackers hid malware in 16 Open VSX coding extensions that passed themselves off as tools for Solidity, the language developers use to write Ethereum smart contracts. The extensions checked code for er",
         "cve": []
     },
     {
-        "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-        "date": "Thu, 17 Dec 2026 14:00:11 +0530",
-        "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-        "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emira",
+        "title": "Hackers-for-Hire Target Microsoft 365 and Signal Accounts to Spy on Government Officials",
+        "date": "Thu, 17 Dec 2026 16:33:24 +0000",
+        "url": "https://cybersecuritynews.com/hackers-for-hire/",
+        "source": "CyberSecurityNews",
+        "summary": "Suspected hackers-for-hire targeted Microsoft 365 and Signal accounts in an espionage campaign focused on the United Arab Emirates and Saudi Arabia. The operation, tracked as TA393, went after governm",
+        "cve": []
+    },
+    {
+        "title": "Candiru Spyware Uses Zero-Click RCE Exploit to Hack Android WeChat Users",
+        "date": "Thu, 17 Dec 2026 16:13:19 +0000",
+        "url": "https://cybersecuritynews.com/candiru-android-zero-click-exploit/",
+        "source": "CyberSecurityNews",
+        "summary": "A zero-click remote code execution exploit linked to spyware company Candiru that targeted WeChat’s Android app through its friend-request system. Named BADFRIEND, the chain allowed attacker-controlle",
+        "cve": []
+    },
+    {
+        "title": "Hackers Exploit Critical SAP Flaw That Could Give Them Admin Access Without Passwords",
+        "date": "Thu, 17 Dec 2026 15:51:06 +0000",
+        "url": "https://cybersecuritynews.com/hackers-exploit-critical-sap-flaw/",
+        "source": "CyberSecurityNews",
+        "summary": "A critical SAP NetWeaver flaw, CVE-2026-120017, could allow passwordless administrator access through the SAML 2.0 SSO component under certain configurations. SAP rated it 10.0 (Critical) and released",
+        "cve": []
+    },
+    {
+        "title": "OffSec Offers Free Monthly Labs as Exploit Timelines Shrink Heading Into 2027",
+        "date": "Thu, 17 Dec 2026 15:32:15 +0000",
+        "url": "https://cybersecuritynews.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
+        "source": "CyberSecurityNews",
+        "summary": "New York, United States, December 17th, 2026, CyberNewswire Free monthly labs from OffSec give defenders the practice they need to be ready on day one of the next big breach Attackers exploit high-sev",
+        "cve": []
+    },
+    {
+        "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
+        "date": "Thu, 17 Dec 2026 15:31:55 +0000",
+        "url": "https://cybersecuritynews.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/",
+        "source": "CyberSecurityNews",
+        "summary": "Columbus, Ohio, December 17th, 2026, CyberNewswire Finite State launches The BEACON Project following an analysis of 170,000+ firmware and software images. In just hours, AI identified paths to active",
+        "cve": []
+    },
+    {
+        "title": "PHP Releases Security Update for Critical RCE and SQL Injection Vulnerabilities",
+        "date": "Thu, 17 Dec 2026 15:06:19 +0000",
+        "url": "https://cybersecuritynews.com/php-releases-security-update/",
+        "source": "CyberSecurityNews",
+        "summary": "PHP has released security updates addressing 15 vulnerabilities, including five critical issues that could let attackers execute commands, access website databases, or corrupt server memory under spec",
+        "cve": []
+    },
+    {
+        "title": "New HashWhisker Windows RAT Uses 22 Commands for Keylogging, Screen Capture and File Theft",
+        "date": "Thu, 17 Dec 2026 14:53:41 +0000",
+        "url": "https://cybersecuritynews.com/new-hashwhisker-windows-rat/",
+        "source": "CyberSecurityNews",
+        "summary": "A previously undocumented Windows remote access trojan called HashWhisker can record keystrokes, capture screenshots and steal files from a compromised computer. The malware supports 22 commands, givi",
+        "cve": []
+    },
+    {
+        "title": "WhiteArmor Hackers Steal 896GB From Five Colombian Clinics and Wipe Databases at Three",
+        "date": "Thu, 17 Dec 2026 14:36:13 +0000",
+        "url": "https://cybersecuritynews.com/whitearmor-hackers/",
+        "source": "CyberSecurityNews",
+        "summary": "An operator using the WhiteArmor extortion brand stole about 896 GB of data from five Colombian healthcare institutions and wiped databases at three of them, according to a December 16 investigation. ",
+        "cve": []
+    },
+    {
+        "title": "Booking.com Third-Party Data Breach Exposes Travelers’ Passports and ID Card Details",
+        "date": "Thu, 17 Dec 2026 14:01:04 +0000",
+        "url": "https://cybersecuritynews.com/booking-com-third-party-data-breach/",
+        "source": "CyberSecurityNews",
+        "summary": "Booking.com has warned travelers that an incident at an outside identity verification provider may have exposed personal information from their ID documents, images they submitted, and the results of ",
         "cve": []
     },
     {
@@ -317,86 +397,6 @@
         "url": "https://gbhackers.com/critical-fortinet-fortiweb-flaw/",
         "source": "GBHackers",
         "summary": "Attackers are exploiting a critical Fortinet FortiWeb vulnerability to create rogue administrator accounts and steal appliance configurations containing passwords and TLS private keys. Researchers obs",
-        "cve": []
-    },
-    {
-        "title": "macOS 27 vs. Linux Performance With The Apple M4 On Gravity Linux",
-        "date": "Thu, 17 Dec 2026 11:04:15 -0500",
-        "url": "https://www.phoronix.com/review/macos-gravity-linux-m4",
-        "source": "Phoronix",
-        "summary": "While Asahi Linux isn't yet officially supporting Apple M4 Macs and the upstream Linux kernel currently has only very basic support for the Apple M4 for being aboe to boot the kernel but not much more",
-        "cve": []
-    },
-    {
-        "title": "systemd 263 Released With Initial Rust Code & Other New Additions",
-        "date": "Thu, 17 Dec 2026 10:13:01 -0500",
-        "url": "https://www.phoronix.com/news/systemd-263",
-        "source": "Phoronix",
-        "summary": "Systemd 263 is out as stable as the first version of this Linux init system where programs can now be written in the Rust programming language but not yet any core code in Rust...",
-        "cve": []
-    },
-    {
-        "title": "AMD GFX1260 Appears In LLVM Git For Future AMD APU With Instinct 400 Like Capabilities",
-        "date": "Thu, 17 Dec 2026 09:35:50 -0500",
-        "url": "https://www.phoronix.com/news/AMD-GFX1260-LLVM",
-        "source": "Phoronix",
-        "summary": "A new AMD GFX12 target was merged today to LLVM Git... GFX1260. The Radeon RX 9000 series / RDNA4 is GFX12.0 (GFX1200), there has been a GFX12.1 (GFX1210) variant that isn't clear for any released pro",
-        "cve": []
-    },
-    {
-        "title": "PHP 8.6.1 Released With Latest Critical Security Fixes",
-        "date": "Thu, 17 Dec 2026 09:30:25 -0500",
-        "url": "https://www.phoronix.com/news/PHP-8.6.1-Released",
-        "source": "Phoronix",
-        "summary": "PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1 are all now available with the latest batch of security fixes -- including new critical security vulnerabilities...",
-        "cve": []
-    },
-    {
-        "title": "Ubuntu Core Manager To Help In Managing Snap-Focused Ubuntu Core Setups",
-        "date": "Thu, 17 Dec 2026 08:57:41 -0500",
-        "url": "https://www.phoronix.com/news/Ubuntu-Core-Manager",
-        "source": "Phoronix",
-        "summary": "Canonical engineer and Ubuntu Core developer Oliver Grawert today presented Ubuntu Core Manager as an appliance control app for Ubuntu Core deployments. Ubuntu Core Manager caters toward Ubuntu Core a",
-        "cve": []
-    },
-    {
-        "title": "Former VirtualBox Developers Looking At Creating A Fork So It Won't \"Perish\"",
-        "date": "Thu, 17 Dec 2026 06:21:08 -0500",
-        "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
-        "source": "Phoronix",
-        "summary": "As a follow-up to the Phoronix article a few days ago of The Apparent End Of The Road For Oracle VirtualBox... At least some of the former VirtualBox developers are looking at creating a new fork of t",
-        "cve": []
-    },
-    {
-        "title": "GCC 17 Compiler Merges ACEv2 + AVX10.3, Intel Razor Lake & Coral Rapids Support",
-        "date": "Thu, 17 Dec 2026 06:11:37 -0500",
-        "url": "https://www.phoronix.com/news/GCC-17-Adds-Razor-Lake-Coral",
-        "source": "Phoronix",
-        "summary": "The GCC 17 open-source compiler due for its GCC 17.1 stable release in the early months of 2027 has some exciting last minute additions...",
-        "cve": []
-    },
-    {
-        "title": "Nine Months Have Now Passed Without Activity For Intel's IWD",
-        "date": "Thu, 17 Dec 2026 05:54:23 -0500",
-        "url": "https://www.phoronix.com/news/Intel-IWD-Nine-Months-Nothing",
-        "source": "Phoronix",
-        "summary": "Intel's iNet Wireless Daemon \"IWD\" has been popular with Linux desktop/laptop users the past number of years for being faster and more reliable than WPA_Supplicant and better supporting modern functio",
-        "cve": []
-    },
-    {
-        "title": "Snapdragon X2 Powered HP OmniBook 5 16 Seeing EC Linux Driver",
-        "date": "Thu, 17 Dec 2026 05:41:34 -0500",
-        "url": "https://www.phoronix.com/news/HP-OmniBook-5-EC-Driver",
-        "source": "Phoronix",
-        "summary": "For those with an HP OmniBook 5 laptop powered by the Qualcomm Snapdragon X2 series, improved Linux support is on the way thanks to the development of a new embedded controller (EC) driver...",
-        "cve": []
-    },
-    {
-        "title": "Linux 7.5 To See Many Exciting Features: AMD RDNA5, Intel GPU D Series Default, AI Agent Skills",
-        "date": "Wed, 16 Dec 2026 20:58:21 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-Feature-Preview",
-        "source": "Phoronix",
-        "summary": "While Linux 7.4 has many exciting features/changes and should be released as stable this coming weekend if no last minute concerns, Linux 7.5 is set to be even more exciting in typical kernel developm",
         "cve": []
     }
 ]
