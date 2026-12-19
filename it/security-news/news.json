@@ -1,5 +1,37 @@
 [
     {
+        "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+        "date": "Fri, 18 Dec 2026 17:41:27 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+        "source": "BleepingComputer",
+        "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+        "cve": []
+    },
+    {
+        "title": "FreshBooks takes accounting platform offline after security threat",
+        "date": "Fri, 18 Dec 2026 16:11:31 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+        "source": "BleepingComputer",
+        "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hour",
+        "cve": []
+    },
+    {
+        "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+        "date": "Fri, 18 Dec 2026 15:12:09 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+        "source": "BleepingComputer",
+        "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+        "cve": []
+    },
+    {
+        "title": "Side-channel attack could leak 1Password vault data to any site",
+        "date": "Fri, 18 Dec 2026 14:54:51 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+        "source": "BleepingComputer",
+        "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is",
+        "cve": []
+    },
+    {
         "title": "Chatbots Are Your Frontline and Your Biggest Risk",
         "date": "Fri, 18 Dec 2026 10:00:10 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
@@ -48,35 +80,19 @@
         "cve": []
     },
     {
-        "title": "Redis suffers security breach exposing customer database backups",
-        "date": "Thu, 17 Dec 2026 14:24:00 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-        "source": "BleepingComputer",
-        "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+        "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+        "date": "Fri, 18 Dec 2026 23:15:31 +0530",
+        "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+        "source": "The Hacker News",
+        "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMI",
         "cve": []
     },
     {
-        "title": "Germany sends Android device alerts to Keenadu malware victims",
-        "date": "Thu, 17 Dec 2026 12:32:37 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-        "source": "BleepingComputer",
-        "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devi",
-        "cve": []
-    },
-    {
-        "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-        "date": "Thu, 17 Dec 2026 11:38:25 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-        "source": "BleepingComputer",
-        "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web serv",
-        "cve": []
-    },
-    {
-        "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-        "date": "Thu, 17 Dec 2026 10:29:51 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-        "source": "BleepingComputer",
-        "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+        "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+        "date": "Fri, 18 Dec 2026 23:14:35 +0530",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+        "source": "The Hacker News",
+        "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening s",
         "cve": []
     },
     {
@@ -144,19 +160,11 @@
         "cve": []
     },
     {
-        "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-        "date": "Fri, 18 Dec 2026 10:51:26 +0530",
-        "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-        "source": "The Hacker News",
-        "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.\n\nThe vulnerability, ",
-        "cve": []
-    },
-    {
-        "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-        "date": "Fri, 18 Dec 2026 10:48:19 +0530",
-        "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-        "source": "The Hacker News",
-        "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could",
+        "title": "New Zealand Issues First-Ever Cyberattack Warning, Urging Households to Stockpile Three Days of Essentials",
+        "date": "Sat, 19 Dec 2026 02:40:45 +0000",
+        "url": "https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning/",
+        "source": "CyberSecurityNews",
+        "summary": "New Zealand’s National Emergency Management Agency (NEMA) has issued its first dedicated household advisory on cyber disruption, asking residents to keep enough food, drinking water and other essentia",
         "cve": []
     },
     {
@@ -229,14 +237,6 @@
         "url": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/",
         "source": "CyberSecurityNews",
         "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added three actively exploited flaws to its Known Exploited Vulnerabilities (KEV) Catalog on December 17, 2026. The CISA alert covers B",
-        "cve": []
-    },
-    {
-        "title": "Critical ServiceNow AI Platform Flaw Could Let Unauthenticated Hackers Execute Arbitrary Code",
-        "date": "Fri, 18 Dec 2026 09:28:13 +0000",
-        "url": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/",
-        "source": "CyberSecurityNews",
-        "summary": "ServiceNow has fixed a critical vulnerability in its AI Platform that could let attackers run code on an affected instance without signing in. The flaw, tracked as CVE-2026-138442, carries a CVSS 4.0 ",
         "cve": []
     },
     {
