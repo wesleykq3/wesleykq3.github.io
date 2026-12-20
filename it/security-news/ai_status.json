@@ -1,9 +1,9 @@
 {
-    "timestamp": "2026-12-20T02:30:03.348674",
+    "timestamp": "2026-12-20T16:22:56.397429",
     "services": [
         {
             "service": "OpenAI",
-            "status": "degraded",
+            "status": "operational",
             "description": "OpenAI Status Page",
             "url": "https://status.openai.com/"
         },
