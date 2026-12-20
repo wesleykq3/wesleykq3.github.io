@@ -1,8 +1,8 @@
 [
     {
-        "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+        "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
         "date": "Sat, 19 Dec 2026 10:26:32 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+        "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
         "source": "BleepingComputer",
         "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Cod",
         "cve": []
@@ -12,7 +12,7 @@
         "date": "Sat, 19 Dec 2026 10:17:34 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
         "source": "BleepingComputer",
-        "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+        "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
         "cve": []
     },
     {
@@ -320,6 +320,30 @@
         "cve": []
     },
     {
+        "title": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
+        "date": "Sat, 19 Dec 2026 20:37:47 -0500",
+        "url": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
+        "source": "Phoronix",
+        "summary": "The upcoming Linux 7.5 kernel is set to remove its built-in BIOS memory corruption checker. This feature has been broken since mid-2021 without anyone noticing until now and its usefulness in the mode",
+        "cve": []
+    },
+    {
+        "title": "SDL 3.6 Beta Released With New APIs, Wayland Improvements",
+        "date": "Sat, 19 Dec 2026 15:53:11 -0500",
+        "url": "https://www.phoronix.com/news/SDL-3.6-Beta",
+        "source": "Phoronix",
+        "summary": "SDL 3.5.2 is out today as what is considered the beta preview release of the upcoming SDL 3.6 release. SDL 3.6 is preparing many new features for this cross-platform hardware/software abstraction libr",
+        "cve": []
+    },
+    {
+        "title": "Torvalds Adjusts His Speculative Helpers: \"Pointing Fingers At Incompetent Compilers\"",
+        "date": "Sat, 19 Dec 2026 15:35:02 -0500",
+        "url": "https://www.phoronix.com/news/Torvalds-Fixes-Speculative-Help",
+        "source": "Phoronix",
+        "summary": "Last week Linus Torvalds added new helpers to the Linux kernel for helping to avoid control CPU speculation issues. It turns out his kernel helpers weren't quite as hardened as envisioned in part due ",
+        "cve": []
+    },
+    {
         "title": "SVT-AV2 Available For Testing As First Open-Source AV2 Encoder",
         "date": "Sat, 19 Dec 2026 09:39:05 -0500",
         "url": "https://www.phoronix.com/news/SVT-AV2-Available",
@@ -373,30 +397,6 @@
         "url": "https://www.phoronix.com/news/Wine-12.0-rc3-Released",
         "source": "Phoronix",
         "summary": "Wine 12.0 is one step closer to releasing with today's Wine 12.0-rc3 test candidate...",
-        "cve": []
-    },
-    {
-        "title": "GCC 16 To Serve As The Default Compiler In Ubuntu 27.04",
-        "date": "Fri, 18 Dec 2026 14:00:37 -0500",
-        "url": "https://www.phoronix.com/news/Ubuntu-27.04-Default-GCC-16",
-        "source": "Phoronix",
-        "summary": "While for many years it was customary that the Ubuntu xx.10 release would incorporate that year's annual GNU Compiler Collection (GCC) release from earlier in the year, that didn't happen this year. U",
-        "cve": []
-    },
-    {
-        "title": "Snapdragon X2 Linux Seeing Significant Performance Gains With Upcoming Kernel Patches",
-        "date": "Fri, 18 Dec 2026 10:58:03 -0500",
-        "url": "https://www.phoronix.com/review/snapdragon-x2-linux-next",
-        "source": "Phoronix",
-        "summary": "With now having Qualcomm Snapdragon X2 hardware in the lab, recently I provided a fresh look at the Snapdragon X2 Elite Extreme Linux performance with the ASUS Zenbook A16. That performance on Ubuntu ",
-        "cve": []
-    },
-    {
-        "title": "Rust SR-IOV & VFIO Infrastructure Coming For Linux 7.5",
-        "date": "Fri, 18 Dec 2026 09:35:08 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-Rust-SR-IOV-VFIO",
-        "source": "Phoronix",
-        "summary": "For Linux 7.4 there were more than 17k lines of new Rust kernel code  while for Linux 7.5 it looks like it will be another big cycle for bringing up more Linux kernel infrastructure in the Rust progra",
         "cve": []
     }
 ]
