@@ -1,5 +1,61 @@
 [
     {
+        "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+        "date": "Mon, 21 Dec 2026 14:02:59 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+        "source": "BleepingComputer",
+        "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+        "cve": []
+    },
+    {
+        "title": "LastPass warns of new phishing attacks targeting master passwords",
+        "date": "Mon, 21 Dec 2026 11:01:21 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+        "source": "BleepingComputer",
+        "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+        "cve": []
+    },
+    {
+        "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+        "date": "Mon, 21 Dec 2026 10:26:55 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+        "source": "BleepingComputer",
+        "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verif",
+        "cve": []
+    },
+    {
+        "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+        "date": "Mon, 21 Dec 2026 10:01:11 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+        "source": "BleepingComputer",
+        "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and ",
+        "cve": []
+    },
+    {
+        "title": "Nestlé data breach exposed information of 1 million accounts",
+        "date": "Mon, 21 Dec 2026 07:56:24 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+        "source": "BleepingComputer",
+        "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more th",
+        "cve": []
+    },
+    {
+        "title": "European railway operator Eurostar discloses data breach",
+        "date": "Mon, 21 Dec 2026 06:38:02 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+        "source": "BleepingComputer",
+        "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+        "cve": []
+    },
+    {
+        "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+        "date": "Sun, 20 Dec 2026 22:53:54 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+        "source": "BleepingComputer",
+        "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing",
+        "cve": []
+    },
+    {
         "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
         "date": "Sun, 20 Dec 2026 10:26:44 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
@@ -24,139 +80,165 @@
         "cve": []
     },
     {
-        "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-        "date": "Fri, 18 Dec 2026 17:41:27 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-        "source": "BleepingComputer",
-        "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-        "cve": []
-    },
-    {
-        "title": "FreshBooks takes accounting platform offline after security threat",
-        "date": "Fri, 18 Dec 2026 16:11:31 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-        "source": "BleepingComputer",
-        "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hour",
-        "cve": []
-    },
-    {
-        "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-        "date": "Fri, 18 Dec 2026 15:12:09 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-        "source": "BleepingComputer",
-        "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-        "cve": []
-    },
-    {
-        "title": "Side-channel attack could leak 1Password vault data to any site",
-        "date": "Fri, 18 Dec 2026 14:54:51 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-        "source": "BleepingComputer",
-        "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is",
-        "cve": []
-    },
-    {
-        "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-        "date": "Fri, 18 Dec 2026 10:00:10 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-        "source": "BleepingComputer",
-        "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automa",
-        "cve": []
-    },
-    {
-        "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-        "date": "Fri, 18 Dec 2026 06:24:48 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-        "source": "BleepingComputer",
-        "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-        "cve": []
-    },
-    {
-        "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-        "date": "Fri, 18 Dec 2026 05:20:40 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-        "source": "BleepingComputer",
-        "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-        "cve": []
-    },
-    {
-        "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-        "date": "Sat, 19 Dec 2026 12:53:54 +0530",
-        "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+        "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+        "date": "Tue, 22 Dec 2026 00:23:31 +0530",
+        "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
         "source": "The Hacker News",
-        "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result sh",
+        "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer ad",
         "cve": []
     },
     {
-        "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-        "date": "Sat, 19 Dec 2026 12:27:04 +0530",
-        "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+        "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+        "date": "Tue, 22 Dec 2026 00:03:29 +0530",
+        "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
         "source": "The Hacker News",
-        "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\n\"T",
+        "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former ",
         "cve": []
     },
     {
-        "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-        "date": "Sat, 19 Dec 2026 12:19:06 +0530",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+        "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+        "date": "Mon, 21 Dec 2026 23:39:44 +0530",
+        "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
         "source": "The Hacker News",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (",
+        "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Di",
         "cve": []
     },
     {
-        "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-        "date": "Fri, 18 Dec 2026 23:15:31 +0530",
-        "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+        "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+        "date": "Mon, 21 Dec 2026 23:26:57 +0530",
+        "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
         "source": "The Hacker News",
-        "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMI",
+        "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint.\n\nThe activity, observ",
         "cve": []
     },
     {
-        "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-        "date": "Fri, 18 Dec 2026 23:14:35 +0530",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+        "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+        "date": "Mon, 21 Dec 2026 20:40:41 +0530",
+        "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
         "source": "The Hacker News",
-        "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening s",
+        "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.\n\nThe newer stuff i",
         "cve": []
     },
     {
-        "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-        "date": "Fri, 18 Dec 2026 17:32:23 +0530",
-        "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+        "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+        "date": "Mon, 21 Dec 2026 17:59:54 +0530",
+        "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
         "source": "The Hacker News",
-        "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the proje",
+        "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.\n\nThe campaign is built to install a",
         "cve": []
     },
     {
-        "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-        "date": "Fri, 18 Dec 2026 17:07:38 +0530",
-        "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+        "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+        "date": "Mon, 21 Dec 2026 17:51:36 +0530",
+        "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
         "source": "The Hacker News",
-        "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed that the goa",
+        "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yest",
         "cve": []
     },
     {
-        "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-        "date": "Fri, 18 Dec 2026 16:55:19 +0530",
-        "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+        "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+        "date": "Mon, 21 Dec 2026 17:00:25 +0530",
+        "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
         "source": "The Hacker News",
-        "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls arou",
+        "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx.\n\nThe threat leads to the ",
         "cve": []
     },
     {
-        "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-        "date": "Fri, 18 Dec 2026 16:43:35 +0530",
-        "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+        "title": "Your Post-Quantum Migration Needs Five Deadlines",
+        "date": "Mon, 21 Dec 2026 17:00:00 +0530",
+        "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
         "source": "The Hacker News",
-        "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the most serious",
+        "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.\n\nBoth moves followed a week of AI-driven cryptography news. On Nov. 30",
         "cve": []
     },
     {
-        "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-        "date": "Fri, 18 Dec 2026 14:26:08 +0530",
-        "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+        "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+        "date": "Mon, 21 Dec 2026 12:57:23 +0530",
+        "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
         "source": "The Hacker News",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exp",
+        "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) act",
+        "cve": []
+    },
+    {
+        "title": "Ivanti Suspends Cloud IT Service Management After Security Incident",
+        "date": "Mon, 21 Dec 2026 17:06:00 +0000",
+        "url": "https://cybersecuritynews.com/ivanti-suspends-cloud-it-service/",
+        "source": "CyberSecurityNews",
+        "summary": "Ivanti suspended its cloud IT Service Management (ITSM) service on December 21, 2026, to contain a security incident. The company disclosed the shutdown at 03:22 UTC on its cloud status page and repea",
+        "cve": []
+    },
+    {
+        "title": "IKEA Data Breach Exposes Customers’ Names and Emails in Hack of Review Partner",
+        "date": "Mon, 21 Dec 2026 16:41:48 +0000",
+        "url": "https://cybersecuritynews.com/ikea-customer-data-breach/",
+        "source": "CyberSecurityNews",
+        "summary": "IKEA customers in several countries had their names, nicknames, and email addresses exposed after a cyberattack on Yotpo, the company that manages product reviews and ratings for the retailer. Some cu",
+        "cve": []
+    },
+    {
+        "title": "macOS syslogd Vulnerability CVE-2026-113929 Allows Local Apps to Gain Root Privileges",
+        "date": "Mon, 21 Dec 2026 16:28:45 +0000",
+        "url": "https://cybersecuritynews.com/macos-syslogd-vulnerability/",
+        "source": "CyberSecurityNews",
+        "summary": "Apple has fixed a macOS vulnerability that could let an app running under a standard user account gain root privileges without a password prompt. The flaw, tracked as CVE-2026-113929, affects syslogd,",
+        "cve": [
+            "CVE-2026-113929"
+        ]
+    },
+    {
+        "title": "Hackers Flood skills.sh With 4,000+ Malicious AI Skills to Spread Windows Infostealer",
+        "date": "Mon, 21 Dec 2026 14:54:20 +0000",
+        "url": "https://cybersecuritynews.com/skills-sh-malicious-ai-skills/",
+        "source": "CyberSecurityNews",
+        "summary": "Hackers pushed roughly 4,000+ suspected malicious AI coding skills into the skills.sh directory, using its “Hot” leaderboard to promote add-ons designed to deliver a Windows infostealer. In their Dece",
+        "cve": []
+    },
+    {
+        "title": "Hackers Target iPhone and Windows Users Through Compromised Website Hosting Malicious Code",
+        "date": "Mon, 21 Dec 2026 13:38:07 +0000",
+        "url": "https://cybersecuritynews.com/compromised-website/",
+        "source": "CyberSecurityNews",
+        "summary": "A compromised website hosted traces of the Coruna iPhone exploit kit alongside a fake Cloudflare verification page that delivered malware to Windows users. The Windows page used ClickFix, a social eng",
+        "cve": []
+    },
+    {
+        "title": "Cyber Threats Reach Nearly 1 in 5 Industrial Computers as Power Systems Face Rising Risks",
+        "date": "Mon, 21 Dec 2026 13:20:39 +0000",
+        "url": "https://cybersecuritynews.com/industrial-computers/",
+        "source": "CyberSecurityNews",
+        "summary": "Kaspersky security software blocked malicious objects on 19.17% of the industrial control system (ICS) computers it monitored in the third quarter of 2026. The share rose slightly from the previous qu",
+        "cve": []
+    },
+    {
+        "title": "FrontMCP Flaw Could Let Hackers Reuse Login Tokens to Access Protected AI Servers",
+        "date": "Mon, 21 Dec 2026 12:48:59 +0000",
+        "url": "https://cybersecuritynews.com/frontmcp-flaw/",
+        "source": "CyberSecurityNews",
+        "summary": "A high-severity flaw in FrontMCP could let someone use a valid access token issued for another application to reach protected AI tools and data. The vulnerability, tracked as CVE-2026-67532, affects F",
+        "cve": []
+    },
+    {
+        "title": "Mac Malware Lets Hackers Secretly Watch Webcams, Steal Crypto and Control Browsers",
+        "date": "Mon, 21 Dec 2026 12:48:42 +0000",
+        "url": "https://cybersecuritynews.com/mac-malware/",
+        "source": "CyberSecurityNews",
+        "summary": "A macOS malware family called LawfulRAT can give attackers live control of an infected Mac without showing their activity on the user’s screen. The malware can open a hidden desktop, operate a browser",
+        "cve": []
+    },
+    {
+        "title": "Hackers Can Hide WordPress Admin Accounts to Regain Control Even After Malware Removal",
+        "date": "Mon, 21 Dec 2026 12:09:44 +0000",
+        "url": "https://cybersecuritynews.com/wordpress-admin-accounts/",
+        "source": "CyberSecurityNews",
+        "summary": "A WordPress site can pass a malware scan and still give an attacker a way back in. An unauthorized administrator account lives in the database, so removing infected files does not remove the account. ",
+        "cve": []
+    },
+    {
+        "title": "Microsoft CEO Warns Anyone Could Launch Nation-State-Level Cyberattacks Using AI Agents",
+        "date": "Mon, 21 Dec 2026 11:34:19 +0000",
+        "url": "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/",
+        "source": "CyberSecurityNews",
+        "summary": "Microsoft CEO Satya Nadella warned that AI agents could put some cyberattack capabilities once associated with nation-states within reach of people who lack comparable resources. In a December 20 post",
         "cve": []
     },
     {
@@ -240,163 +322,83 @@
         "cve": []
     },
     {
-        "title": "Apache Traffic Server Hit by 39 Vulnerabilities Enabling Request Smuggling and Access Control Bypass",
-        "date": "Sat, 19 Dec 2026 06:46:25 +0000",
-        "url": "https://gbhackers.com/apache-traffic-server-hit/",
+        "title": "macOS syslogd Flaw Allows Malicious Apps to Gain Root Privileges",
+        "date": "Mon, 21 Dec 2026 13:20:49 +0000",
+        "url": "https://gbhackers.com/macos-syslogd-flaw/",
         "source": "GBHackers",
-        "summary": "Apache has shipped Traffic Server 9.2.17 and 10.2.2 to fix 39 CVEs. They cover HTTP request smuggling, memory corruption and ACL bypass in releases up to 9.2.16, 10.1.5 and 10.2.1. Two score a CVSS v3",
+        "summary": "Apple has patched a vulnerability in the macOS system logging daemon that could allow a malicious app running under a standard user account to gain root privileges. Tracked as CVE-2026-113929, the fla",
         "cve": []
     },
     {
-        "title": "Iran-Linked Hackers Use Fake CBS News Websites to Spread Windows and macOS Backdoors",
-        "date": "Sat, 19 Dec 2026 06:30:01 +0000",
-        "url": "https://gbhackers.com/iran-linked-fake-cbs-news-websites/",
+        "title": "Microsoft CEO Warns AI Enables Hackers to Launch Nation-State-Level Cyberattacks",
+        "date": "Mon, 21 Dec 2026 13:04:54 +0000",
+        "url": "https://gbhackers.com/microsoft-ceo-warns-ai/",
         "source": "GBHackers",
-        "summary": "A suspected Iranian espionage cluster tracked as the RandApp campaign has used lookalike CBS News and Atlantic Council portals to deliver backdoors to macOS and Windows hosts. Cristian Molina says the",
+        "summary": "Microsoft Chairman and CEO Satya Nadella warned that artificial intelligence agents are lowering the barrier to persistent cyberattacks, putting some capabilities once associated with nation-state ope",
         "cve": []
     },
     {
-        "title": "Critical LiteLLM Proxy Vulnerability Lets Hackers Steal AI API Keys and Cloud Credentials",
-        "date": "Sat, 19 Dec 2026 06:15:25 +0000",
-        "url": "https://gbhackers.com/critical-litellm-proxy-vulnerability/",
+        "title": "Hacked Website Targets iPhones With Exploit Code and Windows Users With Fake Cloudflare Checks.",
+        "date": "Mon, 21 Dec 2026 12:30:01 +0000",
+        "url": "https://gbhackers.com/iphone-exploit-code/",
         "source": "GBHackers",
-        "summary": "A critical interpretation-conflict defect in the LiteLLM proxy, tracked as GHSA-6g5v-v6mm-qqfv, lets any holder of a valid virtual key bypass request body checks and extract provider API keys and clou",
+        "summary": "A compromised website has been seen serving the Coruna iOS exploit kit to iPhone users. The same site also pushes a ClickFix lure to Windows visitors, which starts a multi-stage PowerShell infection c",
         "cve": []
     },
     {
-        "title": "New SUOMIRAT Rust-Based Backdoor Uses ClickFix Attacks to Infiltrate Windows Networks",
-        "date": "Sat, 19 Dec 2026 06:08:08 +0000",
-        "url": "https://gbhackers.com/new-suomirat-rust-based-backdoor/",
+        "title": "LawfulRAT Malware Lets Hackers Secretly Control Macs and Hijack Logged-In Accounts",
+        "date": "Mon, 21 Dec 2026 11:50:49 +0000",
+        "url": "https://gbhackers.com/lawfulrat-malware-attack-2/",
         "source": "GBHackers",
-        "summary": "A newly detailed SUOMIRAT, a Rust-based backdoor delivered through ClickFix lures served by the KongTuke traffic distribution system, in a cluster it tracks as REF1732. The malware pairs a custom load",
+        "summary": "A newly documented macOS remote access trojan, LawfulRAT, combines a full infostealer with live, hidden control of an infected Mac. The name comes from an encrypted label in which the developers call ",
         "cve": []
     },
     {
-        "title": "macOS Security Flaw Lets Attackers Steal Wi-Fi Passwords, VPN Credentials, and Private Keys",
-        "date": "Sat, 19 Dec 2026 05:54:01 +0000",
-        "url": "https://gbhackers.com/macos-security-flaw/",
+        "title": "GitHub Reveals Massive Surge in Open-Source Vulnerability Reporting",
+        "date": "Mon, 21 Dec 2026 11:37:31 +0000",
+        "url": "https://gbhackers.com/github-open-source-vulnerability-reporting/",
         "source": "GBHackers",
-        "summary": "A local privilege boundary failure in Apple&#8217;s securityd daemon lets any process extract the System keychain master key without authentication. Tracked as CVE-2026-114016, researcher Nicolas Seri",
+        "summary": "Security researchers submitted 85,520 private vulnerability reports on GitHub between January and August 2026, 8.4 times the 10,147 reports filed in all of 2025. Maintainers made more triage decisions",
         "cve": []
     },
     {
-        "title": "Microsoft Azure Outage Traced to Internal Security Scan That Triggered Server Failures",
-        "date": "Sat, 19 Dec 2026 05:40:23 +0000",
-        "url": "https://gbhackers.com/microsoft-azure-outage/",
+        "title": "Google Gemini Vulnerability Leaked Users’ Private Chat Titles Without Authentication",
+        "date": "Mon, 21 Dec 2026 11:07:30 +0000",
+        "url": "https://gbhackers.com/google-gemini-vulnerability/",
         "source": "GBHackers",
-        "summary": "Microsoft has attributed a multi-region Azure Storage disruption to one of its own authorized security scans. The scan exposed a latent software defect in the host management service, known as Host Ag",
+        "summary": "Google fixed a vulnerability in Gemini’s web app that exposed private chat titles through a live notification feed accessible without signing in. Security researcher Paul Koeck found that the feed del",
         "cve": []
     },
     {
-        "title": "12 Best DSPM Tools Compared (2027): Features & Pricing",
-        "date": "Fri, 18 Dec 2026 13:31:39 +0000",
-        "url": "https://gbhackers.com/best-dspm-compared/",
+        "title": "Hidden WordPress Admin Accounts Could Let Hackers Return After Website Cleanup",
+        "date": "Mon, 21 Dec 2026 10:41:42 +0000",
+        "url": "https://gbhackers.com/wordpress-admin-accounts/",
         "source": "GBHackers",
-        "summary": "Quick Answer: DSPM has the scariest pricing curve in security bills track data volume, and data only grows. Microsoft Purview publishes pay-as-you-go rates (the anchor); Cyera leads the independents; ",
+        "summary": "Rogue administrator accounts are one of the most reliable ways attackers regain access to a WordPress site after a cleanup. In its December 18, 2026 guidance, the company says an unexplained admin acc",
         "cve": []
     },
     {
-        "title": "Abbott Data Breach Reportedly Impacts Nearly 14.5 Million Individuals",
-        "date": "Fri, 18 Dec 2026 11:43:37 +0000",
-        "url": "https://gbhackers.com/abbott-data-breach/",
+        "title": "7-Zip ZS Vulnerabilities Could Leak Sensitive Data Through Malicious File Extraction",
+        "date": "Mon, 21 Dec 2026 09:57:55 +0000",
+        "url": "https://gbhackers.com/7-zip-zs-vulnerabilities/",
         "source": "GBHackers",
-        "summary": "A data breach at Abbott’s Cancer Diagnostics division has reportedly affected nearly 14.5 million individuals after attackers gained unauthorized access to a limited number of internal systems. The he",
+        "summary": "Five vulnerabilities in 7-Zip ZS could expose process memory, corrupt in-memory data, or crash the archive utility when it processes malicious files. The clearest disclosure risk comes from the Squash",
         "cve": []
     },
     {
-        "title": "Acronis Warns of Two Actively Exploited Vulnerabilities in cPanel and WHM Backup Plugin",
-        "date": "Fri, 18 Dec 2026 11:22:07 +0000",
-        "url": "https://gbhackers.com/acronis-warns-of-two-actively-exploited-vulnerabilities/",
+        "title": "Samba Releases Security Updates for 15 Vulnerabilities Allowing Domain Takeover and RCE",
+        "date": "Mon, 21 Dec 2026 09:20:08 +0000",
+        "url": "https://gbhackers.com/samba-releases-security-updates-for-15-vulnerabilities/",
         "source": "GBHackers",
-        "summary": "Acronis has warned that attackers exploited two high-severity vulnerabilities in its Backup plugin for cPanel and WHM on Linux. The company characterized these incidents as limited and targeted. Both ",
+        "summary": "The Samba Team published security updates on December 17, 2026, addressing 15 vulnerabilities. The release includes a high-severity memory allocation flaw linked to a separate heap overflow in the LDA",
         "cve": []
     },
     {
-        "title": "Microsoft Confirms Windows 11 December Security Update Fails at 99% Installation",
-        "date": "Fri, 18 Dec 2026 11:11:46 +0000",
-        "url": "https://gbhackers.com/windows-11-security-update-fails-at-99-installation/",
+        "title": "Fake Claude Code and Codex Install Pages on Bing Could Steal Passwords and Hijack Accounts",
+        "date": "Mon, 21 Dec 2026 09:19:38 +0000",
+        "url": "https://gbhackers.com/fake-ai-installation-pages/",
         "source": "GBHackers",
-        "summary": "Microsoft has confirmed that its December 2026 Windows 11 security update, KB5135566, can fail with error 0x800f081f even after downloading successfully. On some devices, installation reaches 99% befo",
-        "cve": []
-    },
-    {
-        "title": "GNU Linux-Libre 7.4 Released, \"Free The Firmware\" Call To Reverse Engineer More Firmware",
-        "date": "Sun, 20 Dec 2026 20:17:27 -0500",
-        "url": "https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu",
-        "source": "Phoronix",
-        "summary": "Following today's Linux 7.4 stable kernel release, the GNU Linux-libre 7.4-gnu downstream kernel is now out for that kernel flavor that strips out non-free-software microcode/firmware elements, other ",
-        "cve": []
-    },
-    {
-        "title": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware",
-        "date": "Sun, 20 Dec 2026 15:53:35 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.4-Released",
-        "source": "Phoronix",
-        "summary": "As anticipated, the Linux 7.4 stable kernel is out today as the final kernel release of 2026. The 2026 LTS kernel version has yet to be officially declared as what is typically the last major kernel r",
-        "cve": []
-    },
-    {
-        "title": "CXL 3.0's Back-Invalidate \"BI\" & HDM-DB Features Ready For Linux 7.5",
-        "date": "Sun, 20 Dec 2026 15:02:14 -0500",
-        "url": "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux",
-        "source": "Phoronix",
-        "summary": "The Compute Express Link (CXL) subsystem updates have been submitted ahead of the Linux 7.5 merge window with the most notable addition being CXL 3.0 Back-Invalidate support...",
-        "cve": []
-    },
-    {
-        "title": "KSMBD Brings Some Very Nice Performance Improvements For Linux 7.5",
-        "date": "Sun, 20 Dec 2026 13:55:57 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-KSMBD",
-        "source": "Phoronix",
-        "summary": "For those making use of Linux's KSMBD as the in-kernel SMB/CIFS server implementation, in the new year with Linux 7.5 are some rather nice performance optimizations...",
-        "cve": []
-    },
-    {
-        "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
-        "date": "Sun, 20 Dec 2026 06:35:22 -0500",
-        "url": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
-        "source": "Phoronix",
-        "summary": "Oxygen Labs is a new umbrella project hosted by KDE for experimental Oxygen-related desktop work. Some of their latest design mockups for Oxygen Labs have been shown, which introduce a lot of transpar",
-        "cve": []
-    },
-    {
-        "title": "FUSE Bringing Atomic Open To Linux 7.5",
-        "date": "Sun, 20 Dec 2026 06:11:42 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-FUSE",
-        "source": "Phoronix",
-        "summary": "The FUSE changes have been submitted for Linux 7.5 in further improving user-space file-system implementations. The main feature highlight for this next kernel is atomic open support...",
-        "cve": []
-    },
-    {
-        "title": "Darling Gets More Of The Older macOS Games Running On Linux Plus MacPaint 1.0",
-        "date": "Sun, 20 Dec 2026 06:01:11 -0500",
-        "url": "https://www.phoronix.com/news/Darling-Old-macOS-Games-Linux",
-        "source": "Phoronix",
-        "summary": "Darling is the decade old open-source project for enabling unmodified macOS software to run on Linux. Over the years they have made some fair progress on macOS games/apps on Linux while recently they ",
-        "cve": []
-    },
-    {
-        "title": "Nouveau Sees Last Minute Improvements/Fixes For Linux 7.5",
-        "date": "Sun, 20 Dec 2026 05:50:25 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next",
-        "source": "Phoronix",
-        "summary": "This week saw a final batch of drm-misc-next changes submitted to DRM-Next ahead of the Linux 7.5 merge window expected to kickoff tomorrow...",
-        "cve": []
-    },
-    {
-        "title": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
-        "date": "Sat, 19 Dec 2026 20:37:47 -0500",
-        "url": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
-        "source": "Phoronix",
-        "summary": "The upcoming Linux 7.5 kernel is set to remove its built-in BIOS memory corruption checker. This feature has been broken since mid-2021 without anyone noticing until now and its usefulness in the mode",
-        "cve": []
-    },
-    {
-        "title": "SDL 3.6 Beta Released With New APIs, Wayland Improvements",
-        "date": "Sat, 19 Dec 2026 15:53:11 -0500",
-        "url": "https://www.phoronix.com/news/SDL-3.6-Beta",
-        "source": "Phoronix",
-        "summary": "SDL 3.5.2 is out today as what is considered the beta preview release of the upcoming SDL 3.6 release. SDL 3.6 is preparing many new features for this cross-platform hardware/software abstraction libr",
+        "summary": "A single operator is running a search-poisoning campaign that puts fake install pages for at least 12 developer and AI tools at the top of Bing&#8217;s organic results. The tools include Claude Code, ",
         "cve": []
     }
 ]
