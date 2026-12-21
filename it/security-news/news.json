@@ -160,86 +160,6 @@
         "cve": []
     },
     {
-        "title": "Anthropic Restricts Claude AI Research Over Fears of Powerful Models Enabling Cyberattacks",
-        "date": "Sun, 20 Dec 2026 07:30:11 +0000",
-        "url": "https://cybersecuritynews.com/anthropic-restricts-claude-ai-research/",
-        "source": "CyberSecurityNews",
-        "summary": "Anthropic will block certain types of AI research on its next Claude Opus model, saying its most capable systems could help others build powerful models without safeguards against cyberattacks. The De",
-        "cve": []
-    },
-    {
-        "title": "Critical Vite Flaw Exploited to Steal Claude Code, Codex and Cloud Credentials",
-        "date": "Sun, 20 Dec 2026 06:07:55 +0000",
-        "url": "https://cybersecuritynews.com/critical-vite-flaw-exploited/",
-        "source": "CyberSecurityNews",
-        "summary": "A critical Vite flaw is being exploited to deploy a backdoor targeting Claude Code, OpenAI Codex, and cloud credentials. Lupovis detected the first attack request on December 12, 2026, and observed th",
-        "cve": []
-    },
-    {
-        "title": "Microsoft’s Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
-        "date": "Sat, 19 Dec 2026 02:49:03 +0000",
-        "url": "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/",
-        "source": "CyberSecurityNews",
-        "summary": "An authorized Microsoft security scan triggered an Azure Storage outage that disrupted virtual machines, databases, and other cloud services across multiple public Azure regions on December 13 and 14,",
-        "cve": []
-    },
-    {
-        "title": "New Zealand Issues First-Ever Cyberattack Warning, Urging Households to Stockpile Three Days of Essentials",
-        "date": "Sat, 19 Dec 2026 02:40:45 +0000",
-        "url": "https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning/",
-        "source": "CyberSecurityNews",
-        "summary": "New Zealand’s National Emergency Management Agency (NEMA) has issued its first dedicated household advisory on cyber disruption, asking residents to keep enough food, drinking water and other essentia",
-        "cve": []
-    },
-    {
-        "title": "Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials",
-        "date": "Fri, 18 Dec 2026 14:57:25 +0000",
-        "url": "https://cybersecuritynews.com/ai-gateways/",
-        "source": "CyberSecurityNews",
-        "summary": "An attacker sent 267 requests to an internet-facing AI gateway between October 10 and 16, 2026, in an apparent bid to steal OpenAI API keys, AWS cloud credentials, and other secrets. The campaign, dub",
-        "cve": []
-    },
-    {
-        "title": "Self-Spreading XRed Malware Targets Industrial Networks, Raising Risks for Critical Infrastructure",
-        "date": "Fri, 18 Dec 2026 14:57:05 +0000",
-        "url": "https://cybersecuritynews.com/self-spreading-xred-malware/",
-        "source": "CyberSecurityNews",
-        "summary": "XRed, a Windows backdoor that can spread through infected files, helped drive a rise in malware detections on industrial computers in East Asia in the third quarter of 2026. Kaspersky blocked the vari",
-        "cve": []
-    },
-    {
-        "title": "Hackers Use Fake Atlantic Council Meetings to Infect Computers With Dangerous Backdoors",
-        "date": "Fri, 18 Dec 2026 14:26:44 +0000",
-        "url": "https://cybersecuritynews.com/fake-atlantic-council-meetings/",
-        "source": "CyberSecurityNews",
-        "summary": "Hackers built a fake Atlantic Council meeting portal to deliver backdoors to Mac and Windows computers. The operation, tracked as RandApp, also used a lookalike CBS News site that hosted a fake guest ",
-        "cve": []
-    },
-    {
-        "title": "Deloitte Payroll Breach Exposes Social Security Numbers and Bank Details of 389,450 People",
-        "date": "Fri, 18 Dec 2026 14:01:53 +0000",
-        "url": "https://cybersecuritynews.com/deloitte-payroll-data-breach/",
-        "source": "CyberSecurityNews",
-        "summary": "Deloitte LLP’s U.S. payroll data breach affected 389,450 people, including 37,296 Texas residents, according to a December 15 filing with the Texas attorney general indexed by BreachTally. The filing ",
-        "cve": []
-    },
-    {
-        "title": "Top 10 Best Data Security Posture Management (DSPM) Tools in 2027",
-        "date": "Fri, 18 Dec 2026 13:31:36 +0000",
-        "url": "https://cybersecuritynews.com/best-dspm-tools/",
-        "source": "CyberSecurityNews",
-        "summary": "DSPM finds sensitive data you didn’t know you had, classifies it, maps who can reach it, and flags exposure answering “where is our sensitive data, and who can get to it.” Wiz leads on the graph, Cyer",
-        "cve": []
-    },
-    {
-        "title": "AI-Powered Cyberattacks Could Disrupt US Banks and Threaten the Financial System",
-        "date": "Fri, 18 Dec 2026 13:22:13 +0000",
-        "url": "https://cybersecuritynews.com/ai-powered-cyberattacks-on-us-banks/",
-        "source": "CyberSecurityNews",
-        "summary": "Some of America’s largest banks are facing a wave of AI-powered cyberattacks that has alarmed executives over the speed and sophistication of the attempts. Several major lenders privately assessed wit",
-        "cve": []
-    },
-    {
         "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
         "date": "Wed, 16 Dec 2026 03:00:29 +0000",
         "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
@@ -397,6 +317,86 @@
         "url": "https://gbhackers.com/windows-11-security-update-fails-at-99-installation/",
         "source": "GBHackers",
         "summary": "Microsoft has confirmed that its December 2026 Windows 11 security update, KB5135566, can fail with error 0x800f081f even after downloading successfully. On some devices, installation reaches 99% befo",
+        "cve": []
+    },
+    {
+        "title": "GNU Linux-Libre 7.4 Released, \"Free The Firmware\" Call To Reverse Engineer More Firmware",
+        "date": "Sun, 20 Dec 2026 20:17:27 -0500",
+        "url": "https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu",
+        "source": "Phoronix",
+        "summary": "Following today's Linux 7.4 stable kernel release, the GNU Linux-libre 7.4-gnu downstream kernel is now out for that kernel flavor that strips out non-free-software microcode/firmware elements, other ",
+        "cve": []
+    },
+    {
+        "title": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware",
+        "date": "Sun, 20 Dec 2026 15:53:35 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.4-Released",
+        "source": "Phoronix",
+        "summary": "As anticipated, the Linux 7.4 stable kernel is out today as the final kernel release of 2026. The 2026 LTS kernel version has yet to be officially declared as what is typically the last major kernel r",
+        "cve": []
+    },
+    {
+        "title": "CXL 3.0's Back-Invalidate \"BI\" & HDM-DB Features Ready For Linux 7.5",
+        "date": "Sun, 20 Dec 2026 15:02:14 -0500",
+        "url": "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux",
+        "source": "Phoronix",
+        "summary": "The Compute Express Link (CXL) subsystem updates have been submitted ahead of the Linux 7.5 merge window with the most notable addition being CXL 3.0 Back-Invalidate support...",
+        "cve": []
+    },
+    {
+        "title": "KSMBD Brings Some Very Nice Performance Improvements For Linux 7.5",
+        "date": "Sun, 20 Dec 2026 13:55:57 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.5-KSMBD",
+        "source": "Phoronix",
+        "summary": "For those making use of Linux's KSMBD as the in-kernel SMB/CIFS server implementation, in the new year with Linux 7.5 are some rather nice performance optimizations...",
+        "cve": []
+    },
+    {
+        "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
+        "date": "Sun, 20 Dec 2026 06:35:22 -0500",
+        "url": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
+        "source": "Phoronix",
+        "summary": "Oxygen Labs is a new umbrella project hosted by KDE for experimental Oxygen-related desktop work. Some of their latest design mockups for Oxygen Labs have been shown, which introduce a lot of transpar",
+        "cve": []
+    },
+    {
+        "title": "FUSE Bringing Atomic Open To Linux 7.5",
+        "date": "Sun, 20 Dec 2026 06:11:42 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.5-FUSE",
+        "source": "Phoronix",
+        "summary": "The FUSE changes have been submitted for Linux 7.5 in further improving user-space file-system implementations. The main feature highlight for this next kernel is atomic open support...",
+        "cve": []
+    },
+    {
+        "title": "Darling Gets More Of The Older macOS Games Running On Linux Plus MacPaint 1.0",
+        "date": "Sun, 20 Dec 2026 06:01:11 -0500",
+        "url": "https://www.phoronix.com/news/Darling-Old-macOS-Games-Linux",
+        "source": "Phoronix",
+        "summary": "Darling is the decade old open-source project for enabling unmodified macOS software to run on Linux. Over the years they have made some fair progress on macOS games/apps on Linux while recently they ",
+        "cve": []
+    },
+    {
+        "title": "Nouveau Sees Last Minute Improvements/Fixes For Linux 7.5",
+        "date": "Sun, 20 Dec 2026 05:50:25 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next",
+        "source": "Phoronix",
+        "summary": "This week saw a final batch of drm-misc-next changes submitted to DRM-Next ahead of the Linux 7.5 merge window expected to kickoff tomorrow...",
+        "cve": []
+    },
+    {
+        "title": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
+        "date": "Sat, 19 Dec 2026 20:37:47 -0500",
+        "url": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
+        "source": "Phoronix",
+        "summary": "The upcoming Linux 7.5 kernel is set to remove its built-in BIOS memory corruption checker. This feature has been broken since mid-2021 without anyone noticing until now and its usefulness in the mode",
+        "cve": []
+    },
+    {
+        "title": "SDL 3.6 Beta Released With New APIs, Wayland Improvements",
+        "date": "Sat, 19 Dec 2026 15:53:11 -0500",
+        "url": "https://www.phoronix.com/news/SDL-3.6-Beta",
+        "source": "Phoronix",
+        "summary": "SDL 3.5.2 is out today as what is considered the beta preview release of the upcoming SDL 3.6 release. SDL 3.6 is preparing many new features for this cross-platform hardware/software abstraction libr",
         "cve": []
     }
 ]
