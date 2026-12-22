@@ -1,5 +1,21 @@
 [
     {
+        "title": "Yazio data breach exposes personal data of 26.5 million users",
+        "date": "Mon, 21 Dec 2026 18:00:16 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+        "source": "BleepingComputer",
+        "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+        "cve": []
+    },
+    {
+        "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+        "date": "Mon, 21 Dec 2026 16:02:55 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+        "source": "BleepingComputer",
+        "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a g",
+        "cve": []
+    },
+    {
         "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
         "date": "Mon, 21 Dec 2026 14:02:59 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
@@ -64,19 +80,27 @@
         "cve": []
     },
     {
-        "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-        "date": "Sat, 19 Dec 2026 10:26:32 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-        "source": "BleepingComputer",
-        "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Cod",
+        "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+        "date": "Tue, 22 Dec 2026 08:09:40 +0530",
+        "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "source": "The Hacker News",
+        "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.\n\nThe vulnerability, tracked as CVE-2026-145459 (CVSS ",
         "cve": []
     },
     {
-        "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-        "date": "Sat, 19 Dec 2026 10:17:34 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-        "source": "BleepingComputer",
-        "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+        "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+        "date": "Tue, 22 Dec 2026 07:58:11 +0530",
+        "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+        "source": "The Hacker News",
+        "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants sin",
+        "cve": []
+    },
+    {
+        "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+        "date": "Tue, 22 Dec 2026 07:56:28 +0530",
+        "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+        "source": "The Hacker News",
+        "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets.\n\n\"As a precautionary measure, we have",
         "cve": []
     },
     {
@@ -136,27 +160,43 @@
         "cve": []
     },
     {
-        "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-        "date": "Mon, 21 Dec 2026 17:00:25 +0530",
-        "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-        "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx.\n\nThe threat leads to the ",
+        "title": "Apple Confirms iPhone Zero-Day Has Been Exploited in Targeted Spyware Attacks",
+        "date": "Tue, 22 Dec 2026 04:06:51 +0000",
+        "url": "https://cybersecuritynews.com/iphone-zero-day/",
+        "source": "CyberSecurityNews",
+        "summary": "Apple released iOS 27.3.1 and iPadOS 27.3.1 on December 21, 2026, to fix three security vulnerabilities. One of them, an iPhone zero-day in Apple’s MobileBackup component, may have been used against s",
         "cve": []
     },
     {
-        "title": "Your Post-Quantum Migration Needs Five Deadlines",
-        "date": "Mon, 21 Dec 2026 17:00:00 +0530",
-        "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-        "source": "The Hacker News",
-        "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.\n\nBoth moves followed a week of AI-driven cryptography news. On Nov. 30",
+        "title": "OpenAI’s GPT-6.2 Cyber Discovers Flaws That Could Give Hackers Root Access to Routers and Firewalls",
+        "date": "Tue, 22 Dec 2026 03:30:47 +0000",
+        "url": "https://cybersecuritynews.com/gpt-6-2-cyber-uncover-vulnerabilities/",
+        "source": "CyberSecurityNews",
+        "summary": "OpenAI says its GPT-6.2 Cyber model found vulnerabilities that could let attackers take full control of a popular Wi-Fi router and run commands with the highest level of access on enterprise firewalls",
         "cve": []
     },
     {
-        "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-        "date": "Mon, 21 Dec 2026 12:57:23 +0530",
-        "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-        "source": "The Hacker News",
-        "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) act",
+        "title": "GitHub Warns Thousands of Security Flaws Could Go Unnoticed as Vulnerability Reports Surge",
+        "date": "Tue, 22 Dec 2026 03:11:34 +0000",
+        "url": "https://cybersecuritynews.com/github-warns-thousands-of-flaws-unnoticed/",
+        "source": "CyberSecurityNews",
+        "summary": "GitHub has warned that important open-source security flaws could go unnoticed as private vulnerability reports arrive faster than project maintainers can review them. Researchers submitted 85,520 rep",
+        "cve": []
+    },
+    {
+        "title": "Ivanti Suspends Cloud ITSM After ARTEX-Powered Hackers Use Stolen Credentials to Access Microsoft 365",
+        "date": "Tue, 22 Dec 2026 02:34:56 +0000",
+        "url": "https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/",
+        "source": "CyberSecurityNews",
+        "summary": "Ivanti suspended all of its cloud-hosted IT Service Management (ITSM) environments on December 21, 2026, after suspicious activity appeared in multiple environments and stolen credentials were used ag",
+        "cve": []
+    },
+    {
+        "title": "Reflectiz Finds Payment Card Skimmer Hidden in ArrowPOS Code, Exposing 290 Restaurant Ordering Pages",
+        "date": "Tue, 22 Dec 2026 01:31:25 +0000",
+        "url": "https://cybersecuritynews.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages/",
+        "source": "CyberSecurityNews",
+        "summary": "Ramat Gan, Israel, December 21st, 2026, CyberNewswire Likely the same operator behind the UserWay widget incident, Reflectiz assesses Reflectiz, the Agentic Offensive Security Platform for Websites, t",
         "cve": []
     },
     {
@@ -202,43 +242,11 @@
         "cve": []
     },
     {
-        "title": "Cyber Threats Reach Nearly 1 in 5 Industrial Computers as Power Systems Face Rising Risks",
-        "date": "Mon, 21 Dec 2026 13:20:39 +0000",
-        "url": "https://cybersecuritynews.com/industrial-computers/",
-        "source": "CyberSecurityNews",
-        "summary": "Kaspersky security software blocked malicious objects on 19.17% of the industrial control system (ICS) computers it monitored in the third quarter of 2026. The share rose slightly from the previous qu",
-        "cve": []
-    },
-    {
-        "title": "FrontMCP Flaw Could Let Hackers Reuse Login Tokens to Access Protected AI Servers",
-        "date": "Mon, 21 Dec 2026 12:48:59 +0000",
-        "url": "https://cybersecuritynews.com/frontmcp-flaw/",
-        "source": "CyberSecurityNews",
-        "summary": "A high-severity flaw in FrontMCP could let someone use a valid access token issued for another application to reach protected AI tools and data. The vulnerability, tracked as CVE-2026-67532, affects F",
-        "cve": []
-    },
-    {
-        "title": "Mac Malware Lets Hackers Secretly Watch Webcams, Steal Crypto and Control Browsers",
-        "date": "Mon, 21 Dec 2026 12:48:42 +0000",
-        "url": "https://cybersecuritynews.com/mac-malware/",
-        "source": "CyberSecurityNews",
-        "summary": "A macOS malware family called LawfulRAT can give attackers live control of an infected Mac without showing their activity on the user’s screen. The malware can open a hidden desktop, operate a browser",
-        "cve": []
-    },
-    {
-        "title": "Hackers Can Hide WordPress Admin Accounts to Regain Control Even After Malware Removal",
-        "date": "Mon, 21 Dec 2026 12:09:44 +0000",
-        "url": "https://cybersecuritynews.com/wordpress-admin-accounts/",
-        "source": "CyberSecurityNews",
-        "summary": "A WordPress site can pass a malware scan and still give an attacker a way back in. An unauthorized administrator account lives in the database, so removing infected files does not remove the account. ",
-        "cve": []
-    },
-    {
-        "title": "Microsoft CEO Warns Anyone Could Launch Nation-State-Level Cyberattacks Using AI Agents",
-        "date": "Mon, 21 Dec 2026 11:34:19 +0000",
-        "url": "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks/",
-        "source": "CyberSecurityNews",
-        "summary": "Microsoft CEO Satya Nadella warned that AI agents could put some cyberattack capabilities once associated with nation-states within reach of people who lack comparable resources. In a December 20 post",
+        "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+        "date": "Mon, 21 Dec 2026 23:05:56 +0000",
+        "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+        "source": "krebsonsecurity",
+        "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, ",
         "cve": []
     },
     {
@@ -314,11 +322,11 @@
         "cve": []
     },
     {
-        "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
-        "date": "Tue, 03 Nov 2026 02:24:31 +0000",
-        "url": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
-        "source": "krebsonsecurity",
-        "summary": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Int",
+        "title": "Reflectiz Finds Payment Card Skimmer Hidden in ArrowPOS Code, Exposing 290 Restaurant Ordering Pages",
+        "date": "Tue, 22 Dec 2026 01:33:05 +0000",
+        "url": "https://gbhackers.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages/",
+        "source": "GBHackers",
+        "summary": "Ramat Gan, Israel, December 21st, 2026, CyberNewswire Likely the same operator behind the UserWay widget incident, Reflectiz assesses Reflectiz, the Agentic Offensive Security Platform for Websites, t",
         "cve": []
     },
     {
@@ -391,14 +399,6 @@
         "url": "https://gbhackers.com/samba-releases-security-updates-for-15-vulnerabilities/",
         "source": "GBHackers",
         "summary": "The Samba Team published security updates on December 17, 2026, addressing 15 vulnerabilities. The release includes a high-severity memory allocation flaw linked to a separate heap overflow in the LDA",
-        "cve": []
-    },
-    {
-        "title": "Fake Claude Code and Codex Install Pages on Bing Could Steal Passwords and Hijack Accounts",
-        "date": "Mon, 21 Dec 2026 09:19:38 +0000",
-        "url": "https://gbhackers.com/fake-ai-installation-pages/",
-        "source": "GBHackers",
-        "summary": "A single operator is running a search-poisoning campaign that puts fake install pages for at least 12 developer and AI tools at the top of Bing&#8217;s organic results. The tools include Claude Code, ",
         "cve": []
     }
 ]
