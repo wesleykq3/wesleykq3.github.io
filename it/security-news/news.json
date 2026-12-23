@@ -1,5 +1,29 @@
 [
     {
+        "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+        "date": "Tue, 22 Dec 2026 17:32:06 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+        "source": "BleepingComputer",
+        "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+        "cve": []
+    },
+    {
+        "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+        "date": "Tue, 22 Dec 2026 16:25:12 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+        "source": "BleepingComputer",
+        "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies",
+        "cve": []
+    },
+    {
+        "title": "German police investigate teen behind AI-built Prime Market drug platform",
+        "date": "Tue, 22 Dec 2026 13:50:58 -0500",
+        "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+        "source": "BleepingComputer",
+        "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+        "cve": []
+    },
+    {
         "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
         "date": "Tue, 22 Dec 2026 11:32:08 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
@@ -53,30 +77,6 @@
         "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
         "source": "BleepingComputer",
         "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-        "cve": []
-    },
-    {
-        "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-        "date": "Mon, 21 Dec 2026 16:02:55 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-        "source": "BleepingComputer",
-        "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a g",
-        "cve": []
-    },
-    {
-        "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-        "date": "Mon, 21 Dec 2026 14:02:59 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-        "source": "BleepingComputer",
-        "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
-        "cve": []
-    },
-    {
-        "title": "LastPass warns of new phishing attacks targeting master passwords",
-        "date": "Mon, 21 Dec 2026 11:01:21 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-        "source": "BleepingComputer",
-        "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
         "cve": []
     },
     {
@@ -160,6 +160,22 @@
         "cve": []
     },
     {
+        "title": "Hackers Breach W3C Through Critical HTML Validator Flaw, Steal Password Data",
+        "date": "Wed, 23 Dec 2026 02:25:23 +0000",
+        "url": "https://cybersecuritynews.com/w3c-html-validator-breach/",
+        "source": "CyberSecurityNews",
+        "summary": "An attacker breached the World Wide Web Consortium’s internal infrastructure through a critical vulnerability in its public HTML validator, stealing account password hashes and accessing sensitive rec",
+        "cve": []
+    },
+    {
+        "title": "Annual Threat Reports: Finding the Insights That Matter to Your SOC",
+        "date": "Tue, 22 Dec 2026 18:26:55 +0000",
+        "url": "https://cybersecuritynews.com/annual-threat-reports-insights-soc/",
+        "source": "CyberSecurityNews",
+        "summary": "Some of the most valuable insights from annual threat reports lie beneath the surface. While knowing the leading threats and most widespread malware families is useful, the relationships between indiv",
+        "cve": []
+    },
+    {
         "title": "Vercel Warns of 10,000 Malicious AI Coding Skills Targeting Windows Passwords and Crypto Wallets",
         "date": "Tue, 22 Dec 2026 17:31:22 +0000",
         "url": "https://cybersecuritynews.com/malicious-ai-coding-skills/",
@@ -221,22 +237,6 @@
         "url": "https://cybersecuritynews.com/defense-suppliers/",
         "source": "CyberSecurityNews",
         "summary": "AI-powered hackers targeted 130 defense and aerospace organizations in the United States and Europe, while a separate sweep linked to the same activity reached a European aerospace manufacturer’s JFro",
-        "cve": []
-    },
-    {
-        "title": "PyMilvus Supply Chain Attack Targets AWS, GitHub and AI Developer Credentials",
-        "date": "Tue, 22 Dec 2026 11:11:33 +0000",
-        "url": "https://cybersecuritynews.com/pymilvus-3-0-6-supply-chain-attack/",
-        "source": "CyberSecurityNews",
-        "summary": "A malicious release of PyMilvus, the official Python SDK for the Milvus vector database, targeted AWS credentials, source control tokens and authentication data used by AI developer tools. The affecte",
-        "cve": []
-    },
-    {
-        "title": "WAF Solutions for Startups: 10 Leading Options in 2027: Power Rankings",
-        "date": "Tue, 22 Dec 2026 11:09:11 +0000",
-        "url": "https://cybersecuritynews.com/waf-solutions-for-startups/",
-        "source": "CyberSecurityNews",
-        "summary": "Startups are built on web apps and APIs, and those are exactly what attackers go after so a web application firewall (WAF) belongs on the roadmap sooner than most founders plan for. The startup-grade ",
         "cve": []
     },
     {
