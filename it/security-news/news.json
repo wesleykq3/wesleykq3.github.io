@@ -1,5 +1,53 @@
 [
     {
+        "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+        "date": "Wed, 23 Dec 2026 12:40:49 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+        "source": "BleepingComputer",
+        "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+        "cve": []
+    },
+    {
+        "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+        "date": "Wed, 23 Dec 2026 10:00:10 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+        "source": "BleepingComputer",
+        "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabil",
+        "cve": []
+    },
+    {
+        "title": "Game marketplace itch.io discloses data breach affecting early users",
+        "date": "Wed, 23 Dec 2026 08:54:39 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+        "source": "BleepingComputer",
+        "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+        "cve": []
+    },
+    {
+        "title": "Financial services giant Voya discloses data breach affecting advisors",
+        "date": "Wed, 23 Dec 2026 05:40:05 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+        "source": "BleepingComputer",
+        "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+        "cve": []
+    },
+    {
+        "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+        "date": "Wed, 23 Dec 2026 04:34:17 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+        "source": "BleepingComputer",
+        "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+        "cve": []
+    },
+    {
+        "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+        "date": "Wed, 23 Dec 2026 03:30:49 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+        "source": "BleepingComputer",
+        "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized fina",
+        "cve": []
+    },
+    {
         "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
         "date": "Tue, 22 Dec 2026 17:32:06 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
@@ -32,211 +80,83 @@
         "cve": []
     },
     {
-        "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-        "date": "Tue, 22 Dec 2026 10:36:47 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-        "source": "BleepingComputer",
-        "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from ",
-        "cve": []
-    },
-    {
-        "title": "Archetyp dark web marketplace admin gets nine years in prison",
-        "date": "Tue, 22 Dec 2026 07:17:34 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-        "source": "BleepingComputer",
-        "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-        "cve": []
-    },
-    {
-        "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-        "date": "Tue, 22 Dec 2026 06:11:31 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-        "source": "BleepingComputer",
-        "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-        "cve": []
-    },
-    {
-        "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-        "date": "Tue, 22 Dec 2026 05:05:05 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-        "source": "BleepingComputer",
-        "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-        "cve": []
-    },
-    {
-        "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-        "date": "Tue, 22 Dec 2026 04:01:11 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-        "source": "BleepingComputer",
-        "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-        "cve": []
-    },
-    {
-        "title": "Yazio data breach exposes personal data of 26.5 million users",
-        "date": "Mon, 21 Dec 2026 18:00:16 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-        "source": "BleepingComputer",
-        "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-        "cve": []
-    },
-    {
-        "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-        "date": "Tue, 22 Dec 2026 23:12:41 +0530",
-        "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+        "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+        "date": "Wed, 23 Dec 2026 22:20:51 +0530",
+        "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
         "source": "The Hacker News",
-        "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of",
+        "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.\n\n\"Via a s",
         "cve": []
     },
     {
-        "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-        "date": "Tue, 22 Dec 2026 23:01:20 +0530",
-        "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+        "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+        "date": "Wed, 23 Dec 2026 21:39:00 +0530",
+        "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
         "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even ",
+        "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.\n\nM",
         "cve": []
     },
     {
-        "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-        "date": "Tue, 22 Dec 2026 20:23:38 +0530",
-        "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+        "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+        "date": "Wed, 23 Dec 2026 21:13:25 +0530",
+        "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
         "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;\n\nAccording to reports from Ai",
+        "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the",
         "cve": []
     },
     {
-        "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-        "date": "Tue, 22 Dec 2026 17:31:04 +0530",
-        "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+        "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+        "date": "Wed, 23 Dec 2026 20:59:06 +0530",
+        "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
         "source": "The Hacker News",
-        "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.\n\nAnthrop",
+        "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and ",
         "cve": []
     },
     {
-        "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-        "date": "Tue, 22 Dec 2026 17:30:00 +0530",
-        "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+        "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+        "date": "Wed, 23 Dec 2026 18:26:04 +0530",
+        "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
         "source": "The Hacker News",
-        "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language mode",
+        "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.",
         "cve": []
     },
     {
-        "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-        "date": "Tue, 22 Dec 2026 14:21:20 +0530",
-        "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+        "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+        "date": "Wed, 23 Dec 2026 17:46:48 +0530",
+        "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
         "source": "The Hacker News",
-        "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said.\n\nThe flaw is in uht",
+        "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.\n\nAmong them is a 14-year-old flaw in the TUN network driver that allows an unpr",
         "cve": []
     },
     {
-        "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-        "date": "Tue, 22 Dec 2026 13:03:08 +0530",
-        "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+        "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+        "date": "Wed, 23 Dec 2026 17:39:21 +0530",
+        "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
         "source": "The Hacker News",
-        "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.\n\nThe indictment, originally ret",
+        "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.\n\nIt has restricted the access it found, is still seeing",
         "cve": []
     },
     {
-        "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-        "date": "Tue, 22 Dec 2026 08:09:40 +0530",
-        "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "title": "Why Helpdesk Verification Has to Work Both Ways",
+        "date": "Wed, 23 Dec 2026 17:13:04 +0530",
+        "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
         "source": "The Hacker News",
-        "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.\n\nThe vulnerability, tracked as CVE-2026-145459 (CVSS ",
+        "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session t",
         "cve": []
     },
     {
-        "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-        "date": "Tue, 22 Dec 2026 07:58:11 +0530",
-        "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+        "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+        "date": "Wed, 23 Dec 2026 17:11:17 +0530",
+        "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
         "source": "The Hacker News",
-        "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants sin",
+        "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.\n\nThis includes the website of Khaleej ",
         "cve": []
     },
     {
-        "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-        "date": "Tue, 22 Dec 2026 07:56:28 +0530",
-        "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+        "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+        "date": "Wed, 23 Dec 2026 15:30:46 +0530",
+        "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
         "source": "The Hacker News",
-        "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets.\n\n\"As a precautionary measure, we have",
-        "cve": []
-    },
-    {
-        "title": "Hackers Breach W3C Through Critical HTML Validator Flaw, Steal Password Data",
-        "date": "Wed, 23 Dec 2026 02:25:23 +0000",
-        "url": "https://cybersecuritynews.com/w3c-html-validator-breach/",
-        "source": "CyberSecurityNews",
-        "summary": "An attacker breached the World Wide Web Consortium’s internal infrastructure through a critical vulnerability in its public HTML validator, stealing account password hashes and accessing sensitive rec",
-        "cve": []
-    },
-    {
-        "title": "Annual Threat Reports: Finding the Insights That Matter to Your SOC",
-        "date": "Tue, 22 Dec 2026 18:26:55 +0000",
-        "url": "https://cybersecuritynews.com/annual-threat-reports-insights-soc/",
-        "source": "CyberSecurityNews",
-        "summary": "Some of the most valuable insights from annual threat reports lie beneath the surface. While knowing the leading threats and most widespread malware families is useful, the relationships between indiv",
-        "cve": []
-    },
-    {
-        "title": "Vercel Warns of 10,000 Malicious AI Coding Skills Targeting Windows Passwords and Crypto Wallets",
-        "date": "Tue, 22 Dec 2026 17:31:22 +0000",
-        "url": "https://cybersecuritynews.com/malicious-ai-coding-skills/",
-        "source": "CyberSecurityNews",
-        "summary": "Vercel has issued an urgent warning after roughly 10,000 malicious AI coding skills appeared on the skills.sh directory, tricking developers into running malware that steals Windows passwords and cryp",
-        "cve": []
-    },
-    {
-        "title": "AT&T to Pay $59 Million After Two Data Breaches Exposed Millions of Customers’ Information",
-        "date": "Tue, 22 Dec 2026 16:44:27 +0000",
-        "url": "https://cybersecuritynews.com/att-59-million-settlement/",
-        "source": "CyberSecurityNews",
-        "summary": "AT&#38;T has agreed to pay $59 million to settle claims from 43 state attorneys general that it failed to protect customer data in two separate breaches. The deal, announced on December 17, 2026, also",
-        "cve": []
-    },
-    {
-        "title": "Calorie-Counting App Yazio Hacked, 26.5 Million Users Data Exposed",
-        "date": "Tue, 22 Dec 2026 16:00:29 +0000",
-        "url": "https://cybersecuritynews.com/yazio-hacked-users-data-exposed/",
-        "source": "CyberSecurityNews",
-        "summary": "A data breach at calorie-counting app Yazio exposed personal information linked to about 26.5 million users. The exposed data may include names, email addresses, body measurements and subscription rec",
-        "cve": []
-    },
-    {
-        "title": "Indian Govt Warns iPhone Users to Update Your Devices Now Following Multiple Flaws Disclosure",
-        "date": "Tue, 22 Dec 2026 14:13:05 +0000",
-        "url": "https://cybersecuritynews.com/indian-govt-warns-iphone-users-to-update/",
-        "source": "CyberSecurityNews",
-        "summary": "India’s Computer Emergency Response Team (CERT-In) has issued a high-severity warning over multiple security flaws in Apple products, including iPhones and iPads. The December 21, 2026 advisory warns ",
-        "cve": []
-    },
-    {
-        "title": "Fake Muse Apps Hijack Facebook Accounts Even After Users Complete Two-Factor Authentication",
-        "date": "Tue, 22 Dec 2026 12:40:48 +0000",
-        "url": "https://cybersecuritynews.com/fake-muse-apps/",
-        "source": "CyberSecurityNews",
-        "summary": "Apple removed five fake Muse apps from its App Store after a security researcher found they could hijack Facebook accounts even when users completed two-factor authentication (2FA). The apps borrowed ",
-        "cve": []
-    },
-    {
-        "title": "Hackers Hide iPhone Exploit Kits on Hundreds of Webpages, Many Missed by Security Scanners",
-        "date": "Tue, 22 Dec 2026 12:36:35 +0000",
-        "url": "https://cybersecuritynews.com/iphone-exploit-kits/",
-        "source": "CyberSecurityNews",
-        "summary": "Hackers are hiding the Coruna and DarkSword iPhone exploit kits on compromised websites, gambling mirrors, and pages that look like routine verification screens. A December investigation found 871 URL",
-        "cve": []
-    },
-    {
-        "title": "Critical Node.js Flaw Could Let Hackers Crash Google Cloud Apps or Execute Code Remotely",
-        "date": "Tue, 22 Dec 2026 11:59:07 +0000",
-        "url": "https://cybersecuritynews.com/critical-node-js-flaw-crash-google-cloud-apps/",
-        "source": "CyberSecurityNews",
-        "summary": "Google Cloud warned on December 21 that a critical Node.js vulnerability could let a remote attacker crash an affected application or run code on its server without signing in. The flaw, tracked as CV",
-        "cve": []
-    },
-    {
-        "title": "AI-Powered Hackers Target 130 Defense Suppliers, Gain Admin Access to Aerospace Server",
-        "date": "Tue, 22 Dec 2026 11:35:42 +0000",
-        "url": "https://cybersecuritynews.com/defense-suppliers/",
-        "source": "CyberSecurityNews",
-        "summary": "AI-powered hackers targeted 130 defense and aerospace organizations in the United States and Europe, while a separate sweep linked to the same activity reached a European aerospace manufacturer’s JFro",
+        "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident",
         "cve": []
     },
     {
@@ -320,83 +240,163 @@
         "cve": []
     },
     {
-        "title": "Hackers Inject Credential-Stealing Code Into Official PyMilvus Package to Target Cloud and AI Secrets",
-        "date": "Tue, 22 Dec 2026 14:19:52 +0000",
-        "url": "https://gbhackers.com/malicious-pymilvus-package/",
+        "title": "iPhone Users Targeted by Malware Hidden on News Websites Across 6 Countries",
+        "date": "Wed, 23 Dec 2026 13:49:37 +0000",
+        "url": "https://gbhackers.com/iphone-users-targeted/",
         "source": "GBHackers",
-        "summary": "A supply chain attack on PyMilvus, the official Python SDK for the Milvus vector database developed by Zilliz. The malicious release, pymilvus@3.0.6, contains a stealer that targets cloud credentials,",
+        "summary": "A campaign that uses the Coruna and DarkSword exploit kits to steal cryptocurrency wallets and personal data from iPhones. It also hijacks victims&#8217; Instagram and Telegram accounts. On a vulnerab",
         "cve": []
     },
     {
-        "title": "NemesIIS Exploit Deploys Memory-Resident Sorry Ransomware to Encrypt Windows Server Data",
-        "date": "Tue, 22 Dec 2026 13:44:25 +0000",
-        "url": "https://gbhackers.com/sorry-ransomware-deployment/",
+        "title": "Microsoft IIS NemesIIS Vulnerability Faces Over 406,000 Exploitation Attempts in 12 Days",
+        "date": "Wed, 23 Dec 2026 13:48:06 +0000",
+        "url": "https://gbhackers.com/iis-nemesiis-vulnerability-faces-over-406000-exploitation-attempts/",
         "source": "GBHackers",
-        "summary": "Incident analysis of an internet-exposed Windows Server running Microsoft IIS (178.63.190.165) links NemesIIS (CVE-2026-142748) web exploitation to a multi-wave deployment of the Sorry ransomware fami",
+        "summary": "The Shadowserver Foundation recorded 406,697 attempts to exploit NemesIIS from December 9 through December 20, 2026, as attackers targeted a critical flaw affecting Microsoft Internet Information Serv",
         "cve": []
     },
     {
-        "title": "Five Fake Meta Muse Apps on Apple’s App Store Steal Facebook Sessions Despite 2FA",
-        "date": "Tue, 22 Dec 2026 13:16:22 +0000",
-        "url": "https://gbhackers.com/five-fake-meta-muse-apps/",
+        "title": "Hackers Exploit Critical ServiceNow AI Platform Zero-Day to Execute Arbitrary Code",
+        "date": "Wed, 23 Dec 2026 13:05:37 +0000",
+        "url": "https://gbhackers.com/servicenow-ai-platform-zero-day/",
         "source": "GBHackers",
-        "summary": "Five counterfeit Meta Muse apps slipped past Apple&#8217;s App Store review and hijacked Facebook sessions. They bypassed two-factor authentication by stealing the session itself, not the password. Ap",
+        "summary": "ServiceNow confirmed that attackers exploited a critical zero-day vulnerability in its AI Platform before the company fixed it. The flaw, tracked as CVE-2026-138442, allows an unauthenticated attacker",
         "cve": []
     },
     {
-        "title": "Indian Government Issues High-Severity Security Warning for Apple Device Users",
-        "date": "Tue, 22 Dec 2026 13:12:43 +0000",
-        "url": "https://gbhackers.com/indian-government-warning-for-apple-device-users/",
+        "title": "Meta’s WhatsApp Muse AI Agent Exposes Users to Privacy and Prompt Injection Risks",
+        "date": "Wed, 23 Dec 2026 12:55:38 +0000",
+        "url": "https://gbhackers.com/metas-whatsapp-muse-ai-agent-exposes-users/",
         "source": "GBHackers",
-        "summary": "India’s Computer Emergency Response Team has issued a high-severity warning about multiple vulnerabilities affecting Apple devices and software. The December 21, 2026, advisory covers iPhones, iPads, ",
+        "summary": "Dutch consumer advocacy group Consumentenbond has advised against using Meta’s Muse AI agent after several days of testing, citing privacy risks for users and their contacts, unclear approval prompts,",
         "cve": []
     },
     {
-        "title": "Coruna and DarkSword Malware Threatens iPhones Through Hidden Website Scripts",
-        "date": "Tue, 22 Dec 2026 12:16:06 +0000",
-        "url": "https://gbhackers.com/coruna-and-darksword-malware/",
+        "title": "Fujifilm Shuts Down Cloud Services Following Unauthorized Access Attempt",
+        "date": "Wed, 23 Dec 2026 11:46:41 +0000",
+        "url": "https://gbhackers.com/fujifilm-shuts-down-cloud-services/",
         "source": "GBHackers",
-        "summary": "Coruna and DarkSword, two iOS exploit kits first described by Google Threat Intelligence Group in March 2026, are now being served from compromised and purpose-built web pages. The code leaked soon af",
+        "summary": "Fujifilm Business Innovation temporarily suspended or restricted several cloud services after detecting unauthorized activity in the authentication infrastructure. The company took the affected servic",
         "cve": []
     },
     {
-        "title": "Yubico Pushes Post-Quantum Cryptography Adoption With Next-Generation YubiKeys",
-        "date": "Tue, 22 Dec 2026 10:58:39 +0000",
-        "url": "https://gbhackers.com/yubico-pushes-post-quantum-cryptography-adoption/",
+        "title": "Meta Rolls Out Post-Quantum End-to-End Encryption for WhatsApp Messages",
+        "date": "Wed, 23 Dec 2026 11:30:10 +0000",
+        "url": "https://gbhackers.com/post-quantum-end-to-end-encryption-for-whatsapp-messages/",
         "source": "GBHackers",
-        "summary": "Yubico has begun distributing beta versions of its next-generation YubiKey to customers and partners, giving enterprise security teams an early opportunity to test post-quantum cryptography in hardwar",
+        "summary": "Meta has begun rolling out hybrid post-quantum end-to-end encryption for WhatsApp, starting with one-to-one messages on mobile and web. The company disclosed the phased rollout on December 21 and expe",
         "cve": []
     },
     {
-        "title": "Microsoft Integrates OpenAI’s GPT-6.3 Astra Into Microsoft 365 Copilot",
-        "date": "Tue, 22 Dec 2026 10:47:06 +0000",
-        "url": "https://gbhackers.com/openais-gpt-6-3-astra-into-microsoft-365-copilot/",
+        "title": "French Bank Crédit Mutuel Arkéa Cyberattack Losses Could Reach €220 Million",
+        "date": "Wed, 23 Dec 2026 11:15:56 +0000",
+        "url": "https://gbhackers.com/french-bank-credit-mutuel-arkea-cyberattack/",
         "source": "GBHackers",
-        "summary": "Microsoft added OpenAI’s GPT-6.3 Astra to Microsoft 365 Copilot on December 17, 2026, expanding the selection of AI models available to enterprise users. Eligible users can select Astra in Copilot for",
+        "summary": "French prosecutors have put the preliminary cost of a cyberattack on Crédit Mutuel Arkéa at €220 million, more than double the roughly €100 million the lender reported missing in November. The Paris p",
         "cve": []
     },
     {
-        "title": "Google Messages Zero-Click Vulnerability Allows Remote Code Execution on Android Phones",
-        "date": "Tue, 22 Dec 2026 10:33:42 +0000",
-        "url": "https://gbhackers.com/google-messages-zero-click-vulnerability/",
+        "title": "Hackers Abuse ARTEX AI Framework to Automate Credential Theft and Enterprise Network Intrusions",
+        "date": "Wed, 23 Dec 2026 10:53:28 +0000",
+        "url": "https://gbhackers.com/hackers-abuse-artex-ai-framework/",
         "source": "GBHackers",
-        "summary": "Google has fixed a vulnerability in Google Messages that allowed a remote sender to run native code inside the app on an Android phone without any action from the recipient. Security researcher Gabrie",
+        "summary": "An offline review of an ARTEX operator’s files shows how attackers can use an AI-enabled penetration testing framework to pursue multiple intrusion attempts and collect credentials in parallel. Rapid7",
         "cve": []
     },
     {
-        "title": "U.S. Indicts Two ShinyHunters Hackers and BreachForums Founders Over Massive Data Theft",
-        "date": "Tue, 22 Dec 2026 09:45:46 +0000",
-        "url": "https://gbhackers.com/u-s-indicts-two-shinyhunters-hackers-and-breachforums-founders/",
+        "title": "Hackers Abuse ManageEngine Software to Harvest Chrome and Edge Browser Data",
+        "date": "Wed, 23 Dec 2026 09:53:14 +0000",
+        "url": "https://gbhackers.com/manageengine-software-abuse/",
         "source": "GBHackers",
-        "summary": "U.S. prosecutors unsealed an indictment on December 21 charging two alleged members of the ShinyHunters hacking group with data theft from more than 60 companies and operating BreachForums, an online ",
+        "summary": "A ValleyRAT campaign now installs the legitimate ManageEngine Endpoint Central agent on infected Windows machines. It then drops a Go-based stealer that collects Chrome and Edge data. LevelBlue&#8217;",
         "cve": []
     },
     {
-        "title": "Thousands of Malicious AI Skills Reach Top Skills.sh Rankings With Suspected Fake Install Counts",
-        "date": "Tue, 22 Dec 2026 09:31:14 +0000",
-        "url": "https://gbhackers.com/thousands-of-malicious-ai-skills-reach-top-skills-sh-rankings/",
+        "title": "Hackers Can Trick DNS Servers Into Trusting Fake Internet Addresses",
+        "date": "Wed, 23 Dec 2026 09:28:06 +0000",
+        "url": "https://gbhackers.com/dns-trust-exploitation/",
         "source": "GBHackers",
-        "summary": "Thousands of AI coding skills linked to a Windows infostealer campaign climbed the skillssh Hot and Trending rankings, placing lookalike packages ahead of legitimate tools. The campaign, dubbed Leader",
+        "summary": "Researchers have shown that DNSSEC protections can hold within each standard yet fail where the standards meet in a resolver&#8217;s cache. The result is a cache-poisoning attack in which a signed chi",
+        "cve": []
+    },
+    {
+        "title": "Linux 7.5 Networking Merges Initial Infrastructure For QUIC, More WiFi 8",
+        "date": "Wed, 23 Dec 2026 12:24:15 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.5-Networking",
+        "source": "Phoronix",
+        "summary": "There are many exciting wired and wireless networking improvements that have been merged for the in-development Linux 7.5 kernel...",
+        "cve": []
+    },
+    {
+        "title": "MGLRU-FG Makes It Into Linux 7.5 For Some Very Nice Performance Gains",
+        "date": "Wed, 23 Dec 2026 10:55:15 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.5-MGLRU-FG",
+        "source": "Phoronix",
+        "summary": "Adding to the assortment of exciting performance optimizations to be found in the Linux 7.5 kernel is the latest work around MGLRU... Multi-Gen LRU Frequency Guided Promotion: MGLRU-FG. The MGLRU-FG c",
+        "cve": []
+    },
+    {
+        "title": "Windows 11 Arm64 vs. Linux Performance On The Qualcomm Snapdragon X2 Elite Extreme",
+        "date": "Wed, 23 Dec 2026 09:25:10 -0500",
+        "url": "https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2",
+        "source": "Phoronix",
+        "summary": "Since receiving a review sample recently of the ASUS Zenbook A16 with Snapdragon X2 Elite Extreme it has been quite interesting for Linux testing in being a much better experience than the original Sn",
+        "cve": []
+    },
+    {
+        "title": "AI Assistant Helps Uncover New GCC Compiler Optimizations For Old AMD Bulldozer CPUs",
+        "date": "Wed, 23 Dec 2026 08:40:29 -0500",
+        "url": "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
+        "source": "Phoronix",
+        "summary": "For those using aging AMD Bulldozer CPUs, namely the Piledriver and Excavator processors, there are patches pending for improving the bdver2 and bdver4 compiler targets within the GNU Compiler Collect",
+        "cve": []
+    },
+    {
+        "title": "HDMI 2.1 FRL Open-Source Patches Posted For Rockchip RK3576 and RK3588 SoCs",
+        "date": "Wed, 23 Dec 2026 08:30:28 -0500",
+        "url": "https://www.phoronix.com/news/HDMI-2.1-FRL-Rockchip",
+        "source": "Phoronix",
+        "summary": "After years of the HDMI Forum rejecting HDMI 2.1 open-source driver implementations, earlier this year was the big surprise of HDMI 2.1 FRL patches for the AMDGPU driver. Now with the recently release",
+        "cve": []
+    },
+    {
+        "title": "Linux 7.5 IOMMU Fixes A Big NVMe Throughput Regression Since Linux 7.3",
+        "date": "Wed, 23 Dec 2026 07:42:22 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.5-IOMMU",
+        "source": "Phoronix",
+        "summary": "Standing out among the assortment of different IOMMU driver changes for Linux 7.5 is a core IOMMU patch to address an NVMe throughput drop observed in non-strict mode that is present since Linux 7.3. ",
+        "cve": []
+    },
+    {
+        "title": "Linux Live Update Orchestrator Now Supports Preserving PCI Devices Across Kernel Updates",
+        "date": "Wed, 23 Dec 2026 06:08:38 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.5-LUO",
+        "source": "Phoronix",
+        "summary": "The Kernel HandOver \"KHO\" and Live Update Orchestrator \"LUO\" improvements have been merged for the Linux 7.5 kernel for that Google-led approach to live kernel updating with Kexec and avoiding the nee",
+        "cve": []
+    },
+    {
+        "title": "Linux 7.5 Introduces RXArray Module As Part Of New Rust Code",
+        "date": "Wed, 23 Dec 2026 05:55:00 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.5-Rust",
+        "source": "Phoronix",
+        "summary": "The core Rust changes have been merged for the Linux 7.5 kernel that include the introduction of a new \"RXArray\" module...",
+        "cve": []
+    },
+    {
+        "title": "MSI Mystic Light Driver, Razer Fan Driver & Other New Sensor Support In Linux 7.5",
+        "date": "Wed, 23 Dec 2026 05:41:42 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.5-HWMON",
+        "source": "Phoronix",
+        "summary": "The hardware monitoring \"HWMON\" subsystem changes were merged this week for the in-development Linux 7.5 kernel. There are new drivers and expanded hardware sensor support coming with this 2027 kernel",
+        "cve": []
+    },
+    {
+        "title": "AMD EPYC Squeezing More Performance With Linux 7.5 Scheduler Update",
+        "date": "Tue, 22 Dec 2026 20:32:58 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.5-Scheduler-Win",
+        "source": "Phoronix",
+        "summary": "The Linux scheduler updates were merged already for the Linux 7.5 holiday merge window. For those deploying at least AMD EPYC servers and making use of Cache Aware Scheduling, this next kernel version",
         "cve": []
     }
 ]
