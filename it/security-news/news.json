@@ -1,5 +1,37 @@
 [
     {
+        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "date": "Thu, 24 Dec 2026 09:00:43 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "source": "BleepingComputer",
+        "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+        "cve": []
+    },
+    {
+        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+        "date": "Thu, 24 Dec 2026 08:02:50 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "source": "BleepingComputer",
+        "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+        "cve": []
+    },
+    {
+        "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+        "date": "Thu, 24 Dec 2026 05:50:25 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "source": "BleepingComputer",
+        "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [",
+        "cve": []
+    },
+    {
+        "title": "MongoDB warns of critical flaw enabling admin password resets",
+        "date": "Thu, 24 Dec 2026 04:49:51 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+        "source": "BleepingComputer",
+        "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+        "cve": []
+    },
+    {
         "title": "Casio says Yotpo breach exposed 1.35 million customer records",
         "date": "Wed, 23 Dec 2026 15:56:29 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
@@ -48,35 +80,59 @@
         "cve": []
     },
     {
-        "title": "Financial services giant Voya discloses data breach affecting advisors",
-        "date": "Wed, 23 Dec 2026 05:40:05 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-        "source": "BleepingComputer",
-        "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+        "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+        "date": "Thu, 24 Dec 2026 21:32:30 +0530",
+        "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+        "source": "The Hacker News",
+        "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers.\n\nThe software co",
         "cve": []
     },
     {
-        "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-        "date": "Wed, 23 Dec 2026 04:34:17 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-        "source": "BleepingComputer",
-        "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+        "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+        "date": "Thu, 24 Dec 2026 19:39:37 +0530",
+        "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+        "source": "The Hacker News",
+        "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 p",
         "cve": []
     },
     {
-        "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-        "date": "Wed, 23 Dec 2026 03:30:49 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-        "source": "BleepingComputer",
-        "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized fina",
+        "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+        "date": "Thu, 24 Dec 2026 19:36:20 +0530",
+        "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+        "source": "The Hacker News",
+        "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.\n\nThe people suspected of hijacking a newsroom's confidential tip line seem to have ",
         "cve": []
     },
     {
-        "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-        "date": "Tue, 22 Dec 2026 17:32:06 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-        "source": "BleepingComputer",
-        "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+        "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+        "date": "Thu, 24 Dec 2026 14:54:19 +0530",
+        "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+        "source": "The Hacker News",
+        "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.\n",
+        "cve": []
+    },
+    {
+        "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+        "date": "Thu, 24 Dec 2026 14:54:16 +0530",
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+        "source": "The Hacker News",
+        "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\n\nThe three critical-severity security flaws are list",
+        "cve": []
+    },
+    {
+        "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+        "date": "Thu, 24 Dec 2026 12:02:03 +0530",
+        "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+        "source": "The Hacker News",
+        "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.\n\nAn attacker wh",
+        "cve": []
+    },
+    {
+        "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+        "date": "Thu, 24 Dec 2026 11:18:28 +0530",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+        "source": "The Hacker News",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilitie",
         "cve": []
     },
     {
@@ -104,139 +160,83 @@
         "cve": []
     },
     {
-        "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-        "date": "Wed, 23 Dec 2026 21:13:25 +0530",
-        "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-        "source": "The Hacker News",
-        "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the",
-        "cve": []
-    },
-    {
-        "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-        "date": "Wed, 23 Dec 2026 20:59:06 +0530",
-        "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-        "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and ",
-        "cve": []
-    },
-    {
-        "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-        "date": "Wed, 23 Dec 2026 18:26:04 +0530",
-        "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-        "source": "The Hacker News",
-        "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.",
-        "cve": []
-    },
-    {
-        "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-        "date": "Wed, 23 Dec 2026 17:46:48 +0530",
-        "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-        "source": "The Hacker News",
-        "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.\n\nAmong them is a 14-year-old flaw in the TUN network driver that allows an unpr",
-        "cve": []
-    },
-    {
-        "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-        "date": "Wed, 23 Dec 2026 17:39:21 +0530",
-        "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-        "source": "The Hacker News",
-        "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.\n\nIt has restricted the access it found, is still seeing",
-        "cve": []
-    },
-    {
-        "title": "Why Helpdesk Verification Has to Work Both Ways",
-        "date": "Wed, 23 Dec 2026 17:13:04 +0530",
-        "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-        "source": "The Hacker News",
-        "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session t",
-        "cve": []
-    },
-    {
-        "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-        "date": "Wed, 23 Dec 2026 17:11:17 +0530",
-        "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-        "source": "The Hacker News",
-        "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.\n\nThis includes the website of Khaleej ",
-        "cve": []
-    },
-    {
-        "title": "Xerox Shares Jump 136% as AI Cyberattack Fears Bring Paper Back",
-        "date": "Thu, 24 Dec 2026 03:45:33 +0000",
-        "url": "https://cybersecuritynews.com/xerox-shares-and-ai-cyberattack-fears/",
+        "title": "CSB Bank Reports Unauthorized Transactions After Suspected Cyber Incident",
+        "date": "Thu, 24 Dec 2026 17:33:56 +0000",
+        "url": "https://cybersecuritynews.com/csb-bank-cyber-incident/",
         "source": "CyberSecurityNews",
-        "summary": "Xerox Holdings shares briefly traded at about $1.30 on December 22, roughly 136% above their December 16 close, as investors bet that fears of AI-assisted cyberattacks could revive demand for printed ",
+        "summary": "CSB Bank disclosed on December 24, 2026, that it had detected unauthorized transactions in some customer accounts and suspected a cyber incident was behind them. The Kerala-based private lender tempor",
         "cve": []
     },
     {
-        "title": "1.35 Million Casio Customers Exposed in Third-Party Yotpo Data Breach",
-        "date": "Thu, 24 Dec 2026 02:53:01 +0000",
-        "url": "https://cybersecuritynews.com/casio-yotpo-data-breach/",
+        "title": "Hackers Target Trucking Firms With Android Spyware That Hijacks Calls and Security Codes",
+        "date": "Thu, 24 Dec 2026 16:03:50 +0000",
+        "url": "https://cybersecuritynews.com/hackers-target-trucking-firms/",
         "source": "CyberSecurityNews",
-        "summary": "Casio Computer Co. says 1,350,867 customer records may have been exposed after an unauthorized party accessed servers operated by Yotpo, a vendor that supports product reviews and marketing data colle",
+        "summary": "Hackers are targeting European trucking and logistics firms with Android spyware that can redirect incoming calls, including automated calls that read out one-time security codes. The malware, a new v",
         "cve": []
     },
     {
-        "title": "Where Cyber Risks Are Rising Across 6 Industries and How SOCs Can Reduce Them",
-        "date": "Wed, 23 Dec 2026 18:10:44 +0000",
-        "url": "https://cybersecuritynews.com/cyber-risks-across-6-industries/",
+        "title": "Microsoft Finds ARTEX Hackers Exfiltrated 19.25 Million Financial Records Using AI Agents",
+        "date": "Thu, 24 Dec 2026 15:30:57 +0000",
+        "url": "https://cybersecuritynews.com/microsoft-finds-artex-hackers/",
         "source": "CyberSecurityNews",
-        "summary": "Financial fraud detections more than tripled in banking and finance in 2026. Surveillance became the leading attack objective in government in the fourth quarter. In technology, ransom-related detecti",
+        "summary": "Microsoft uncovered evidence that attackers using the ARTEX AI framework stole financial and identity data and left some of it on a publicly accessible server. An attacker-generated task summary descr",
         "cve": []
     },
     {
-        "title": "552 Linux Kernel Security Advisories in Two Days Cover Networking, Drivers, and More",
-        "date": "Wed, 23 Dec 2026 17:22:49 +0000",
-        "url": "https://cybersecuritynews.com/552-linux-kernel-vulnerabilities/",
+        "title": "New SOURCEKIT Browser-in-the-Middle Phishing Kit Targets Gmail and Outlook Accounts",
+        "date": "Thu, 24 Dec 2026 14:54:38 +0000",
+        "url": "https://cybersecuritynews.com/new-sourcekit/",
         "source": "CyberSecurityNews",
-        "summary": "The Linux kernel CVE announcement list carried 552 notices on December 22 and 23, 2026, according to the supplied archive tally. Of those, 548 were listed on December 22 and four on December 23. The f",
+        "summary": "A newly disclosed phishing kit called SOURCEKIT lists Gmail and Outlook among its built-in targets and advertises the ability to steal both passwords and signed-in browser sessions. The service also l",
         "cve": []
     },
     {
-        "title": "Hackers Turn Popular News Websites Into Traps That Can Steal Data From iPhones",
-        "date": "Wed, 23 Dec 2026 14:27:23 +0000",
-        "url": "https://cybersecuritynews.com/steal-data-from-iphones/",
+        "title": "Hackers Turn GitHub Repositories Into Malware Traps to Steal Developer Secrets and Spread Windows Malware",
+        "date": "Thu, 24 Dec 2026 14:32:16 +0000",
+        "url": "https://cybersecuritynews.com/hackers-turn-github-repositories-into-malware-traps/",
         "source": "CyberSecurityNews",
-        "summary": "Hackers are turning legitimate websites into traps that can steal data from vulnerable iPhones before readers tap anything on the page. A December investigation identified a Turkish-language cryptocur",
+        "summary": "Hackers turned GitHub repositories into malware traps, planting Windows executables in release downloads and targeting developer secrets stored in GitHub Actions. The activity also reached the Python ",
         "cve": []
     },
     {
-        "title": "Sony Issues PlayStation Account Security Alert After Reported PS5 Account Takeovers",
-        "date": "Wed, 23 Dec 2026 14:12:55 +0000",
-        "url": "https://cybersecuritynews.com/playstation-account-security-alert/",
+        "title": "Six Malicious Chrome Extensions Target Rust Players to Steal Steam Sessions and Game Items",
+        "date": "Thu, 24 Dec 2026 13:51:28 +0000",
+        "url": "https://cybersecuritynews.com/six-malicious-chrome-extensions/",
         "source": "CyberSecurityNews",
-        "summary": "Sony is urging PS5 players to review their PlayStation account security after reports that attackers persuaded support agents to make unauthorized account changes. The notice, dated December 22, appea",
+        "summary": "Six malicious Chrome extensions posed as unofficial Rust companion tools to steal Steam session cookies and trick players into approving trades that could drain their inventories. Published under the ",
         "cve": []
     },
     {
-        "title": "Critical Node.js Flaw Lets Hackers Crash Servers With a Single Malicious JSON Request",
-        "date": "Wed, 23 Dec 2026 12:54:45 +0000",
-        "url": "https://cybersecuritynews.com/node-js-json-parse-vulnerability/",
+        "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
+        "date": "Thu, 24 Dec 2026 09:52:07 +0000",
+        "url": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
         "source": "CyberSecurityNews",
-        "summary": "A critical Node.js vulnerability allows remote attackers to crash affected server processes by sending malicious JSON to an application. Tracked as CVE-2026-143945, the flaw affects every Node.js 26 r",
+        "summary": "WordPress plugin flaws allowed backdoors to be planted on six websites without requiring a WordPress login, according to campaign records captured on December 23, 2026. A seventh site ran an attacker’",
         "cve": []
     },
     {
-        "title": "Fidelity International Data Breach Exposes Personal Information Through Email Platform",
-        "date": "Wed, 23 Dec 2026 12:16:21 +0000",
-        "url": "https://cybersecuritynews.com/fidelity-international-data-breach/",
+        "title": "Palo Alto Networks to Acquire Terra Security to Counter AI-Powered Cyberattacks",
+        "date": "Thu, 24 Dec 2026 09:49:36 +0000",
+        "url": "https://cybersecuritynews.com/palo-alto-networks-to-acquire-terra-security/",
         "source": "CyberSecurityNews",
-        "summary": "Fidelity International has confirmed a data breach affecting some customers of its UK Personal Investing business. An unauthorized third party obtained names, email addresses, dates of birth and postc",
+        "summary": "On December 23, 2026, Palo Alto Networks announced plans to acquire Terra Security. This company uses AI agents to test enterprise defenses. The deal would bring Terra’s continuous penetration testing",
         "cve": []
     },
     {
-        "title": "Meta to Roll Out WhatsApp Post-Quantum Encryption to Protect Chats From Future Quantum Attacks",
-        "date": "Wed, 23 Dec 2026 12:08:42 +0000",
-        "url": "https://cybersecuritynews.com/whatsapp-post-quantum-encryption/",
+        "title": "Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files",
+        "date": "Thu, 24 Dec 2026 09:26:42 +0000",
+        "url": "https://cybersecuritynews.com/windows-11-smb-security-vulnerability/",
         "source": "CyberSecurityNews",
-        "summary": "Meta has begun rolling out post-quantum encryption for one-to-one WhatsApp chats on mobile and the web. The upgrade aims to keep private messages safe from future quantum computers, even if someone re",
+        "summary": "Microsoft warned on December 23 that a weakness in the SMB 3.1.1 file-sharing protocol could let an attacker forge traffic that Windows accepts as legitimate. The company said in security advisory ADV",
         "cve": []
     },
     {
-        "title": "ValleyRAT Hackers Abuse ManageEngine Endpoint Central to Deploy Browser Data Stealers",
-        "date": "Wed, 23 Dec 2026 12:05:43 +0000",
-        "url": "https://cybersecuritynews.com/valleyrat-hackers/",
+        "title": "Enterprise Business VPN in 2027: 10 Ranked",
+        "date": "Thu, 24 Dec 2026 07:49:40 +0000",
+        "url": "https://cybersecuritynews.com/best-enterprise-business-vpn/",
         "source": "CyberSecurityNews",
-        "summary": "Hackers are installing ManageEngine Endpoint Central on Windows computers already infected with ValleyRAT, then using the legitimate software to carry out further activity. In some cases, researchers ",
+        "summary": "At enterprise scale secure remote access is a discipline, not a product. Tens of thousands of users across regions and devices need reliable, performant access; policy has to be enforced and audited c",
         "cve": []
     },
     {
@@ -320,83 +320,83 @@
         "cve": []
     },
     {
-        "title": "iPhone Users Targeted by Malware Hidden on News Websites Across 6 Countries",
-        "date": "Wed, 23 Dec 2026 13:49:37 +0000",
-        "url": "https://gbhackers.com/iphone-users-targeted/",
+        "title": "Hackers Can Hijack Truckers’ Phone Calls to Help Steal Cargo Without Touching a Truck",
+        "date": "Thu, 24 Dec 2026 12:21:12 +0000",
+        "url": "https://gbhackers.com/truckers-phone-calls-hijacking/",
         "source": "GBHackers",
-        "summary": "A campaign that uses the Coruna and DarkSword exploit kits to steal cryptocurrency wallets and personal data from iPhones. It also hijacks victims&#8217; Instagram and Telegram accounts. On a vulnerab",
+        "summary": "An active campaign against European freight firms. It combines call-diverting Android spyware, a Windows loader, and a live phishing console, all running from one operator-controlled AWS server. The p",
         "cve": []
     },
     {
-        "title": "Microsoft IIS NemesIIS Vulnerability Faces Over 406,000 Exploitation Attempts in 12 Days",
-        "date": "Wed, 23 Dec 2026 13:48:06 +0000",
-        "url": "https://gbhackers.com/iis-nemesiis-vulnerability-faces-over-406000-exploitation-attempts/",
+        "title": "WA Sync Malware Steals WhatsApp Sessions, Browser Cookies and Saved Passwords",
+        "date": "Thu, 24 Dec 2026 12:20:16 +0000",
+        "url": "https://gbhackers.com/wa-sync-malware-steals-whatsapp-sessions/",
         "source": "GBHackers",
-        "summary": "The Shadowserver Foundation recorded 406,697 attempts to exploit NemesIIS from December 9 through December 20, 2026, as attackers targeted a critical flaw affecting Microsoft Internet Information Serv",
+        "summary": "An active WhatsApp account theft campaign targeting small and midsize businesses across Asia-Pacific, primarily in Southeast Asia. Attackers send fake invoices and other business documents through Wha",
         "cve": []
     },
     {
-        "title": "Hackers Exploit Critical ServiceNow AI Platform Zero-Day to Execute Arbitrary Code",
-        "date": "Wed, 23 Dec 2026 13:05:37 +0000",
-        "url": "https://gbhackers.com/servicenow-ai-platform-zero-day/",
+        "title": "Hackers Exploit WordPress File Upload Plugins to Deploy Web Shells Using a University Firewall",
+        "date": "Thu, 24 Dec 2026 09:58:12 +0000",
+        "url": "https://gbhackers.com/hackers-exploit-wordpress-file-upload-plugins/",
         "source": "GBHackers",
-        "summary": "ServiceNow confirmed that attackers exploited a critical zero-day vulnerability in its AI Platform before the company fixed it. The flaw, tracked as CVE-2026-138442, allows an unauthenticated attacker",
+        "summary": "An attacker used an OPNsense firewall on an Indonesian university network to run a mass exploitation campaign against WordPress sites, deploying working web shells on six sites across five organizatio",
         "cve": []
     },
     {
-        "title": "Meta’s WhatsApp Muse AI Agent Exposes Users to Privacy and Prompt Injection Risks",
-        "date": "Wed, 23 Dec 2026 12:55:38 +0000",
-        "url": "https://gbhackers.com/metas-whatsapp-muse-ai-agent-exposes-users/",
+        "title": "Palo Alto Networks to Acquire Terra Security to Strengthen Agentic Offensive Security",
+        "date": "Thu, 24 Dec 2026 09:39:02 +0000",
+        "url": "https://gbhackers.com/palo-alto-networks-to-acquire-terra-security/",
         "source": "GBHackers",
-        "summary": "Dutch consumer advocacy group Consumentenbond has advised against using Meta’s Muse AI agent after several days of testing, citing privacy risks for users and their contacts, unclear approval prompts,",
+        "summary": "Palo Alto Networks announced that it intends to acquire Terra Security. This company uses AI agents to test enterprise defenses. The proposed deal would bring Terra’s continuous penetration testing an",
         "cve": []
     },
     {
-        "title": "Fujifilm Shuts Down Cloud Services Following Unauthorized Access Attempt",
-        "date": "Wed, 23 Dec 2026 11:46:41 +0000",
-        "url": "https://gbhackers.com/fujifilm-shuts-down-cloud-services/",
+        "title": "Firewalls by Price in 2027: 10 Compared on Value",
+        "date": "Thu, 24 Dec 2026 07:52:55 +0000",
+        "url": "https://gbhackers.com/firewall-pricing-comparison/",
         "source": "GBHackers",
-        "summary": "Fujifilm Business Innovation temporarily suspended or restricted several cloud services after detecting unauthorized activity in the authentication infrastructure. The company took the affected servic",
+        "summary": "Firewall pricing is a trap for the unwary, because the number on the quote is rarely the number you pay. The appliance is the entry fee; the recurring security subscription threat prevention, filterin",
         "cve": []
     },
     {
-        "title": "Meta Rolls Out Post-Quantum End-to-End Encryption for WhatsApp Messages",
-        "date": "Wed, 23 Dec 2026 11:30:10 +0000",
-        "url": "https://gbhackers.com/post-quantum-end-to-end-encryption-for-whatsapp-messages/",
+        "title": "Beyond Fortinet: 10 Firewall Alternatives Compared for 2027",
+        "date": "Thu, 24 Dec 2026 07:50:46 +0000",
+        "url": "https://gbhackers.com/fortinet-alternatives/",
         "source": "GBHackers",
-        "summary": "Meta has begun rolling out hybrid post-quantum end-to-end encryption for WhatsApp, starting with one-to-one messages on mobile and web. The company disclosed the phased rollout on December 21 and expe",
+        "summary": "Fortinet earned its place in thousands of networks honestly strong performance, broad features, and pricing that undercut the premium names. But plenty of teams reach a point where they want to look e",
         "cve": []
     },
     {
-        "title": "French Bank Crédit Mutuel Arkéa Cyberattack Losses Could Reach €220 Million",
-        "date": "Wed, 23 Dec 2026 11:15:56 +0000",
-        "url": "https://gbhackers.com/french-bank-credit-mutuel-arkea-cyberattack/",
+        "title": "Open-Source Firewalls for 2027: Our 10 Top Picks",
+        "date": "Thu, 24 Dec 2026 07:45:55 +0000",
+        "url": "https://gbhackers.com/open-source-firewall/",
         "source": "GBHackers",
-        "summary": "French prosecutors have put the preliminary cost of a cyberattack on Crédit Mutuel Arkéa at €220 million, more than double the roughly €100 million the lender reported missing in November. The Paris p",
+        "summary": "Open-source firewalls are chosen for reasons that run deeper than price. The licence fee being zero is pleasant, but the real draw for a serious team is the source itself the ability to audit exactly ",
         "cve": []
     },
     {
-        "title": "Hackers Abuse ARTEX AI Framework to Automate Credential Theft and Enterprise Network Intrusions",
-        "date": "Wed, 23 Dec 2026 10:53:28 +0000",
-        "url": "https://gbhackers.com/hackers-abuse-artex-ai-framework/",
+        "title": "WA Sync and WA Extractor Malware Steal WhatsApp Sessions, Browser Cookies and Saved Passwords",
+        "date": "Thu, 24 Dec 2026 07:00:03 +0000",
+        "url": "https://gbhackers.com/wa-sync-and-wa-extractor-malware/",
         "source": "GBHackers",
-        "summary": "An offline review of an ARTEX operator’s files shows how attackers can use an AI-enabled penetration testing framework to pursue multiple intrusion attempts and collect credentials in parallel. Rapid7",
+        "summary": "Acronis Threat Research Unit (TRU) has uncovered an active WhatsApp account-theft operation aimed at small and medium businesses in Asia-Pacific, mainly Southeast Asia. A single operator or small team",
         "cve": []
     },
     {
-        "title": "Hackers Abuse ManageEngine Software to Harvest Chrome and Edge Browser Data",
-        "date": "Wed, 23 Dec 2026 09:53:14 +0000",
-        "url": "https://gbhackers.com/manageengine-software-abuse/",
+        "title": "Microsoft Finds Agentic AI Attackers Exfiltrated 19.25 Million Financial Records in Minutes",
+        "date": "Thu, 24 Dec 2026 06:13:46 +0000",
+        "url": "https://gbhackers.com/agentic-ai-attack/",
         "source": "GBHackers",
-        "summary": "A ValleyRAT campaign now installs the legitimate ManageEngine Endpoint Central agent on infected Windows machines. It then drops a Go-based stealer that collects Chrome and Edge data. LevelBlue&#8217;",
+        "summary": "Research has exposed how threat actors running Agentic Offensive Frameworks (AOFs) left their servers open to the internet. The exposed work files, configurations, and agent conversations show how ope",
         "cve": []
     },
     {
-        "title": "Hackers Can Trick DNS Servers Into Trusting Fake Internet Addresses",
-        "date": "Wed, 23 Dec 2026 09:28:06 +0000",
-        "url": "https://gbhackers.com/dns-trust-exploitation/",
+        "title": "Critical Node.js JSON.parse Vulnerability Allows Hackers to Execute Code Remotely",
+        "date": "Thu, 24 Dec 2026 05:43:28 +0000",
+        "url": "https://gbhackers.com/critical-node-js-json-parse-vulnerability/",
         "source": "GBHackers",
-        "summary": "Researchers have shown that DNSSEC protections can hold within each standard yet fail where the standards meet in a resolver&#8217;s cache. The result is a cache-poisoning attack in which a signed chi",
+        "summary": "The Node.js Project has fixed a critical memory corruption vulnerability in JSON.parse() that can allow unauthenticated attackers to crash applications or execute arbitrary code on a server. Tracked a",
         "cve": []
     }
 ]
