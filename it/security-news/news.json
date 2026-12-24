@@ -1,5 +1,29 @@
 [
     {
+        "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+        "date": "Wed, 23 Dec 2026 15:56:29 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+        "source": "BleepingComputer",
+        "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+        "cve": []
+    },
+    {
+        "title": "Australian agencies pause online services over holidays to thwart hackers",
+        "date": "Wed, 23 Dec 2026 15:19:22 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+        "source": "BleepingComputer",
+        "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+        "cve": []
+    },
+    {
+        "title": "W3C resets all account passwords after hackers breach its systems",
+        "date": "Wed, 23 Dec 2026 13:33:14 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+        "source": "BleepingComputer",
+        "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+        "cve": []
+    },
+    {
         "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
         "date": "Wed, 23 Dec 2026 12:40:49 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
@@ -56,27 +80,11 @@
         "cve": []
     },
     {
-        "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-        "date": "Tue, 22 Dec 2026 16:25:12 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-        "source": "BleepingComputer",
-        "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies",
-        "cve": []
-    },
-    {
-        "title": "German police investigate teen behind AI-built Prime Market drug platform",
-        "date": "Tue, 22 Dec 2026 13:50:58 -0500",
-        "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-        "source": "BleepingComputer",
-        "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-        "cve": []
-    },
-    {
-        "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-        "date": "Tue, 22 Dec 2026 11:32:08 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-        "source": "BleepingComputer",
-        "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam",
+        "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+        "date": "Thu, 24 Dec 2026 01:06:16 +0530",
+        "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+        "source": "The Hacker News",
+        "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was laun",
         "cve": []
     },
     {
@@ -152,11 +160,83 @@
         "cve": []
     },
     {
-        "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-        "date": "Wed, 23 Dec 2026 15:30:46 +0530",
-        "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-        "source": "The Hacker News",
-        "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident",
+        "title": "Xerox Shares Jump 136% as AI Cyberattack Fears Bring Paper Back",
+        "date": "Thu, 24 Dec 2026 03:45:33 +0000",
+        "url": "https://cybersecuritynews.com/xerox-shares-and-ai-cyberattack-fears/",
+        "source": "CyberSecurityNews",
+        "summary": "Xerox Holdings shares briefly traded at about $1.30 on December 22, roughly 136% above their December 16 close, as investors bet that fears of AI-assisted cyberattacks could revive demand for printed ",
+        "cve": []
+    },
+    {
+        "title": "1.35 Million Casio Customers Exposed in Third-Party Yotpo Data Breach",
+        "date": "Thu, 24 Dec 2026 02:53:01 +0000",
+        "url": "https://cybersecuritynews.com/casio-yotpo-data-breach/",
+        "source": "CyberSecurityNews",
+        "summary": "Casio Computer Co. says 1,350,867 customer records may have been exposed after an unauthorized party accessed servers operated by Yotpo, a vendor that supports product reviews and marketing data colle",
+        "cve": []
+    },
+    {
+        "title": "Where Cyber Risks Are Rising Across 6 Industries and How SOCs Can Reduce Them",
+        "date": "Wed, 23 Dec 2026 18:10:44 +0000",
+        "url": "https://cybersecuritynews.com/cyber-risks-across-6-industries/",
+        "source": "CyberSecurityNews",
+        "summary": "Financial fraud detections more than tripled in banking and finance in 2026. Surveillance became the leading attack objective in government in the fourth quarter. In technology, ransom-related detecti",
+        "cve": []
+    },
+    {
+        "title": "552 Linux Kernel Security Advisories in Two Days Cover Networking, Drivers, and More",
+        "date": "Wed, 23 Dec 2026 17:22:49 +0000",
+        "url": "https://cybersecuritynews.com/552-linux-kernel-vulnerabilities/",
+        "source": "CyberSecurityNews",
+        "summary": "The Linux kernel CVE announcement list carried 552 notices on December 22 and 23, 2026, according to the supplied archive tally. Of those, 548 were listed on December 22 and four on December 23. The f",
+        "cve": []
+    },
+    {
+        "title": "Hackers Turn Popular News Websites Into Traps That Can Steal Data From iPhones",
+        "date": "Wed, 23 Dec 2026 14:27:23 +0000",
+        "url": "https://cybersecuritynews.com/steal-data-from-iphones/",
+        "source": "CyberSecurityNews",
+        "summary": "Hackers are turning legitimate websites into traps that can steal data from vulnerable iPhones before readers tap anything on the page. A December investigation identified a Turkish-language cryptocur",
+        "cve": []
+    },
+    {
+        "title": "Sony Issues PlayStation Account Security Alert After Reported PS5 Account Takeovers",
+        "date": "Wed, 23 Dec 2026 14:12:55 +0000",
+        "url": "https://cybersecuritynews.com/playstation-account-security-alert/",
+        "source": "CyberSecurityNews",
+        "summary": "Sony is urging PS5 players to review their PlayStation account security after reports that attackers persuaded support agents to make unauthorized account changes. The notice, dated December 22, appea",
+        "cve": []
+    },
+    {
+        "title": "Critical Node.js Flaw Lets Hackers Crash Servers With a Single Malicious JSON Request",
+        "date": "Wed, 23 Dec 2026 12:54:45 +0000",
+        "url": "https://cybersecuritynews.com/node-js-json-parse-vulnerability/",
+        "source": "CyberSecurityNews",
+        "summary": "A critical Node.js vulnerability allows remote attackers to crash affected server processes by sending malicious JSON to an application. Tracked as CVE-2026-143945, the flaw affects every Node.js 26 r",
+        "cve": []
+    },
+    {
+        "title": "Fidelity International Data Breach Exposes Personal Information Through Email Platform",
+        "date": "Wed, 23 Dec 2026 12:16:21 +0000",
+        "url": "https://cybersecuritynews.com/fidelity-international-data-breach/",
+        "source": "CyberSecurityNews",
+        "summary": "Fidelity International has confirmed a data breach affecting some customers of its UK Personal Investing business. An unauthorized third party obtained names, email addresses, dates of birth and postc",
+        "cve": []
+    },
+    {
+        "title": "Meta to Roll Out WhatsApp Post-Quantum Encryption to Protect Chats From Future Quantum Attacks",
+        "date": "Wed, 23 Dec 2026 12:08:42 +0000",
+        "url": "https://cybersecuritynews.com/whatsapp-post-quantum-encryption/",
+        "source": "CyberSecurityNews",
+        "summary": "Meta has begun rolling out post-quantum encryption for one-to-one WhatsApp chats on mobile and the web. The upgrade aims to keep private messages safe from future quantum computers, even if someone re",
+        "cve": []
+    },
+    {
+        "title": "ValleyRAT Hackers Abuse ManageEngine Endpoint Central to Deploy Browser Data Stealers",
+        "date": "Wed, 23 Dec 2026 12:05:43 +0000",
+        "url": "https://cybersecuritynews.com/valleyrat-hackers/",
+        "source": "CyberSecurityNews",
+        "summary": "Hackers are installing ManageEngine Endpoint Central on Windows computers already infected with ValleyRAT, then using the legitimate software to carry out further activity. In some cases, researchers ",
         "cve": []
     },
     {
@@ -317,86 +397,6 @@
         "url": "https://gbhackers.com/dns-trust-exploitation/",
         "source": "GBHackers",
         "summary": "Researchers have shown that DNSSEC protections can hold within each standard yet fail where the standards meet in a resolver&#8217;s cache. The result is a cache-poisoning attack in which a signed chi",
-        "cve": []
-    },
-    {
-        "title": "Linux 7.5 Networking Merges Initial Infrastructure For QUIC, More WiFi 8",
-        "date": "Wed, 23 Dec 2026 12:24:15 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-Networking",
-        "source": "Phoronix",
-        "summary": "There are many exciting wired and wireless networking improvements that have been merged for the in-development Linux 7.5 kernel...",
-        "cve": []
-    },
-    {
-        "title": "MGLRU-FG Makes It Into Linux 7.5 For Some Very Nice Performance Gains",
-        "date": "Wed, 23 Dec 2026 10:55:15 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-MGLRU-FG",
-        "source": "Phoronix",
-        "summary": "Adding to the assortment of exciting performance optimizations to be found in the Linux 7.5 kernel is the latest work around MGLRU... Multi-Gen LRU Frequency Guided Promotion: MGLRU-FG. The MGLRU-FG c",
-        "cve": []
-    },
-    {
-        "title": "Windows 11 Arm64 vs. Linux Performance On The Qualcomm Snapdragon X2 Elite Extreme",
-        "date": "Wed, 23 Dec 2026 09:25:10 -0500",
-        "url": "https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2",
-        "source": "Phoronix",
-        "summary": "Since receiving a review sample recently of the ASUS Zenbook A16 with Snapdragon X2 Elite Extreme it has been quite interesting for Linux testing in being a much better experience than the original Sn",
-        "cve": []
-    },
-    {
-        "title": "AI Assistant Helps Uncover New GCC Compiler Optimizations For Old AMD Bulldozer CPUs",
-        "date": "Wed, 23 Dec 2026 08:40:29 -0500",
-        "url": "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
-        "source": "Phoronix",
-        "summary": "For those using aging AMD Bulldozer CPUs, namely the Piledriver and Excavator processors, there are patches pending for improving the bdver2 and bdver4 compiler targets within the GNU Compiler Collect",
-        "cve": []
-    },
-    {
-        "title": "HDMI 2.1 FRL Open-Source Patches Posted For Rockchip RK3576 and RK3588 SoCs",
-        "date": "Wed, 23 Dec 2026 08:30:28 -0500",
-        "url": "https://www.phoronix.com/news/HDMI-2.1-FRL-Rockchip",
-        "source": "Phoronix",
-        "summary": "After years of the HDMI Forum rejecting HDMI 2.1 open-source driver implementations, earlier this year was the big surprise of HDMI 2.1 FRL patches for the AMDGPU driver. Now with the recently release",
-        "cve": []
-    },
-    {
-        "title": "Linux 7.5 IOMMU Fixes A Big NVMe Throughput Regression Since Linux 7.3",
-        "date": "Wed, 23 Dec 2026 07:42:22 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-IOMMU",
-        "source": "Phoronix",
-        "summary": "Standing out among the assortment of different IOMMU driver changes for Linux 7.5 is a core IOMMU patch to address an NVMe throughput drop observed in non-strict mode that is present since Linux 7.3. ",
-        "cve": []
-    },
-    {
-        "title": "Linux Live Update Orchestrator Now Supports Preserving PCI Devices Across Kernel Updates",
-        "date": "Wed, 23 Dec 2026 06:08:38 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-LUO",
-        "source": "Phoronix",
-        "summary": "The Kernel HandOver \"KHO\" and Live Update Orchestrator \"LUO\" improvements have been merged for the Linux 7.5 kernel for that Google-led approach to live kernel updating with Kexec and avoiding the nee",
-        "cve": []
-    },
-    {
-        "title": "Linux 7.5 Introduces RXArray Module As Part Of New Rust Code",
-        "date": "Wed, 23 Dec 2026 05:55:00 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-Rust",
-        "source": "Phoronix",
-        "summary": "The core Rust changes have been merged for the Linux 7.5 kernel that include the introduction of a new \"RXArray\" module...",
-        "cve": []
-    },
-    {
-        "title": "MSI Mystic Light Driver, Razer Fan Driver & Other New Sensor Support In Linux 7.5",
-        "date": "Wed, 23 Dec 2026 05:41:42 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-HWMON",
-        "source": "Phoronix",
-        "summary": "The hardware monitoring \"HWMON\" subsystem changes were merged this week for the in-development Linux 7.5 kernel. There are new drivers and expanded hardware sensor support coming with this 2027 kernel",
-        "cve": []
-    },
-    {
-        "title": "AMD EPYC Squeezing More Performance With Linux 7.5 Scheduler Update",
-        "date": "Tue, 22 Dec 2026 20:32:58 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-Scheduler-Win",
-        "source": "Phoronix",
-        "summary": "The Linux scheduler updates were merged already for the Linux 7.5 holiday merge window. For those deploying at least AMD EPYC servers and making use of Cache Aware Scheduling, this next kernel version",
         "cve": []
     }
 ]
