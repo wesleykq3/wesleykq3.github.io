@@ -1,5 +1,13 @@
 [
     {
+        "title": "Singapore healthcare data breach impacts 1.1 million people",
+        "date": "Thu, 24 Dec 2026 15:35:45 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "source": "BleepingComputer",
+        "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [.",
+        "cve": []
+    },
+    {
         "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
         "date": "Thu, 24 Dec 2026 09:00:43 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
@@ -72,19 +80,11 @@
         "cve": []
     },
     {
-        "title": "Game marketplace itch.io discloses data breach affecting early users",
-        "date": "Wed, 23 Dec 2026 08:54:39 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-        "source": "BleepingComputer",
-        "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-        "cve": []
-    },
-    {
-        "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+        "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
         "date": "Thu, 24 Dec 2026 21:32:30 +0530",
         "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
         "source": "The Hacker News",
-        "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers.\n\nThe software co",
+        "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artifi",
         "cve": []
     },
     {
@@ -160,6 +160,14 @@
         "cve": []
     },
     {
+        "title": "Google Uncovers Year-Old Backdoor in Debian’s Anacron That Executes Hidden Payloads as Root",
+        "date": "Fri, 25 Dec 2026 02:41:25 +0000",
+        "url": "https://cybersecuritynews.com/debian-anacron-backdoor/",
+        "source": "CyberSecurityNews",
+        "summary": "Google Security has uncovered a backdoor in Anacron, a Linux utility that runs scheduled tasks missed while a computer was switched off. The code was introduced in December 2025 and shipped in version",
+        "cve": []
+    },
+    {
         "title": "CSB Bank Reports Unauthorized Transactions After Suspected Cyber Incident",
         "date": "Thu, 24 Dec 2026 17:33:56 +0000",
         "url": "https://cybersecuritynews.com/csb-bank-cyber-incident/",
@@ -229,14 +237,6 @@
         "url": "https://cybersecuritynews.com/windows-11-smb-security-vulnerability/",
         "source": "CyberSecurityNews",
         "summary": "Microsoft warned on December 23 that a weakness in the SMB 3.1.1 file-sharing protocol could let an attacker forge traffic that Windows accepts as legitimate. The company said in security advisory ADV",
-        "cve": []
-    },
-    {
-        "title": "Enterprise Business VPN in 2027: 10 Ranked",
-        "date": "Thu, 24 Dec 2026 07:49:40 +0000",
-        "url": "https://cybersecuritynews.com/best-enterprise-business-vpn/",
-        "source": "CyberSecurityNews",
-        "summary": "At enterprise scale secure remote access is a discipline, not a product. Tens of thousands of users across regions and devices need reliable, performant access; policy has to be enforced and audited c",
         "cve": []
     },
     {
