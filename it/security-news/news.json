@@ -1,5 +1,29 @@
 [
     {
+        "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+        "date": "Sat, 26 Dec 2026 11:49:38 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "source": "BleepingComputer",
+        "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+        "cve": []
+    },
+    {
+        "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+        "date": "Sat, 26 Dec 2026 10:32:34 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "source": "BleepingComputer",
+        "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicio",
+        "cve": []
+    },
+    {
+        "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+        "date": "Sat, 26 Dec 2026 09:31:40 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+        "source": "BleepingComputer",
+        "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support f",
+        "cve": []
+    },
+    {
         "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
         "date": "Fri, 25 Dec 2026 10:21:32 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
@@ -56,27 +80,19 @@
         "cve": []
     },
     {
-        "title": "Australian agencies pause online services over holidays to thwart hackers",
-        "date": "Wed, 23 Dec 2026 15:19:22 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-        "source": "BleepingComputer",
-        "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+        "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+        "date": "Sat, 26 Dec 2026 14:17:44 +0530",
+        "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+        "source": "The Hacker News",
+        "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers",
         "cve": []
     },
     {
-        "title": "W3C resets all account passwords after hackers breach its systems",
-        "date": "Wed, 23 Dec 2026 13:33:14 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-        "source": "BleepingComputer",
-        "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-        "cve": []
-    },
-    {
-        "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-        "date": "Wed, 23 Dec 2026 12:40:49 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-        "source": "BleepingComputer",
-        "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+        "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+        "date": "Sat, 26 Dec 2026 12:16:11 +0530",
+        "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+        "source": "The Hacker News",
+        "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to li",
         "cve": []
     },
     {
@@ -144,19 +160,19 @@
         "cve": []
     },
     {
-        "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-        "date": "Fri, 25 Dec 2026 11:16:28 +0530",
-        "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-        "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.\n\nThe modification, which orig",
+        "title": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions",
+        "date": "Sat, 26 Dec 2026 13:22:23 +0000",
+        "url": "https://cybersecuritynews.com/nexi-data-breach/",
+        "source": "CyberSecurityNews",
+        "summary": "Italian payments group Nexi says hackers stole payment card data linked to approximately 42,000 transactions after gaining unauthorized access to one of its systems. The stolen data included card secu",
         "cve": []
     },
     {
-        "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-        "date": "Thu, 24 Dec 2026 21:32:30 +0530",
-        "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-        "source": "The Hacker News",
-        "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artifi",
+        "title": "Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi",
+        "date": "Sat, 26 Dec 2026 03:31:32 +0000",
+        "url": "https://cybersecuritynews.com/apple-tls-vulnerability/",
+        "source": "CyberSecurityNews",
+        "summary": "Apple has fixed a security vulnerability that could let an attacker intercept traffic from an iPhone or Mac on an untrusted network. Tracked as CVE-2026-114015, the issue affects the software that che",
         "cve": []
     },
     {
@@ -221,22 +237,6 @@
         "url": "https://cybersecuritynews.com/microsoft-finds-artex-hackers/",
         "source": "CyberSecurityNews",
         "summary": "Microsoft uncovered evidence that attackers using the ARTEX AI framework stole financial and identity data and left some of it on a publicly accessible server. An attacker-generated task summary descr",
-        "cve": []
-    },
-    {
-        "title": "New SOURCEKIT Browser-in-the-Middle Phishing Kit Targets Gmail and Outlook Accounts",
-        "date": "Thu, 24 Dec 2026 14:54:38 +0000",
-        "url": "https://cybersecuritynews.com/new-sourcekit/",
-        "source": "CyberSecurityNews",
-        "summary": "A newly disclosed phishing kit called SOURCEKIT lists Gmail and Outlook among its built-in targets and advertises the ability to steal both passwords and signed-in browser sessions. The service also l",
-        "cve": []
-    },
-    {
-        "title": "Hackers Turn GitHub Repositories Into Malware Traps to Steal Developer Secrets and Spread Windows Malware",
-        "date": "Thu, 24 Dec 2026 14:32:16 +0000",
-        "url": "https://cybersecuritynews.com/hackers-turn-github-repositories-into-malware-traps/",
-        "source": "CyberSecurityNews",
-        "summary": "Hackers turned GitHub repositories into malware traps, planting Windows executables in release downloads and targeting developer secrets stored in GitHub Actions. The activity also reached the Python ",
         "cve": []
     },
     {
@@ -320,6 +320,46 @@
         "cve": []
     },
     {
+        "title": "Hackers Combine Agentic AI Frameworks With Traditional Hacking Tools to Automate Cyberattacks",
+        "date": "Sat, 26 Dec 2026 06:26:11 +0000",
+        "url": "https://gbhackers.com/agentic-ai-frameworks/",
+        "source": "GBHackers",
+        "summary": "Threat actors are using agentic AI to accelerate cyberattacks without replacing the scanners, tunneling utilities, and remote-access tooling that defenders already track. ExtraHop Threat Labs found re",
+        "cve": []
+    },
+    {
+        "title": "Coinbase Confirms Christmas Day Exploit, Estimated $85.6 Million Stolen",
+        "date": "Sat, 26 Dec 2026 06:07:43 +0000",
+        "url": "https://gbhackers.com/coinbase-confirms-christmas-day-exploit/",
+        "source": "GBHackers",
+        "summary": "Coinbase confirmed on December 25 that an attacker exploited a defect in its deposit-processing software to steal corporate funds. Chief Security Officer Jeff Lunglhofer said the exchange detected the",
+        "cve": []
+    },
+    {
+        "title": "New Rekoobe Backdoor Targets Linux Systems to Execute Remote Commands",
+        "date": "Sat, 26 Dec 2026 05:49:59 +0000",
+        "url": "https://gbhackers.com/rekoobe-backdoor-linux-systems-2/",
+        "source": "GBHackers",
+        "summary": "An incident response investigation uncovered a new variant of the Rekoobe Linux backdoor. In its December 18, 2026, report, the team described a 64-bit Executable and Linkable Format (ELF) implant der",
+        "cve": []
+    },
+    {
+        "title": "Hackers Exploit Microsoft IIS Vulnerability to Compromise 110+ Servers in 34 Hours.",
+        "date": "Sat, 26 Dec 2026 05:30:53 +0000",
+        "url": "https://gbhackers.com/microsoft-iis-vulnerability/",
+        "source": "GBHackers",
+        "summary": "Multiple threat actors compromised 115 Microsoft Internet Information Services (IIS) servers across more than 80 organizations in 34 hours, according to Check Point Research’s December 16 analysis. Ch",
+        "cve": []
+    },
+    {
+        "title": "Adminer SQL Injection Vulnerability Lets Hackers Execute SQL Commands With Admin Privileges",
+        "date": "Sat, 26 Dec 2026 05:18:19 +0000",
+        "url": "https://gbhackers.com/adminer-sql-injection-vulnerability/",
+        "source": "GBHackers",
+        "summary": "Adminer 6.3.4 patches a critical pre-authentication remote code execution flaw in the PHP database management tool. The issue, tracked as GHSA-ppcf-545x-q33p, affects the vrana/adminer Composer packag",
+        "cve": []
+    },
+    {
         "title": "The Cabal Hackers Abuse ARTEX and Stolen AI Tokens to Breach Enterprises",
         "date": "Fri, 25 Dec 2026 14:05:39 +0000",
         "url": "https://gbhackers.com/the-cabal-hackers-abuse-artex/",
@@ -357,46 +397,6 @@
         "url": "https://gbhackers.com/hackers-compromise-300-payment-pages/",
         "source": "GBHackers",
         "summary": "Hackers planted a credit card skimmer on more than 300 payment pages across eight countries, targeting portals people use to pay parking fines, utility bills and property taxes. Guardio Labs named the",
-        "cve": []
-    },
-    {
-        "title": "Apple AirDrop Flaw Lets Hackers Take Control of iPhones Without User Interaction",
-        "date": "Fri, 25 Dec 2026 05:22:21 +0000",
-        "url": "https://gbhackers.com/apple-airdrop-flaw/",
-        "source": "GBHackers",
-        "summary": "Security researchers demonstrated that an AirDrop authentication flaw could let an attacker take control of a nearby iPhone without the owner touching it, even with AirDrop set to Contacts Only. Calif",
-        "cve": []
-    },
-    {
-        "title": "Rsyslog OpenSSL Flaw Allows Attackers to Inject Forged Log Records",
-        "date": "Fri, 25 Dec 2026 05:01:59 +0000",
-        "url": "https://gbhackers.com/rsyslog-openssl-flaw/",
-        "source": "GBHackers",
-        "summary": "Rsyslog has patched a vulnerability in its OpenSSL network stream driver that can allow unauthorized peers to submit forged log records to affected collectors. The flaw, tracked as GHSA-cgw2-vc9c-p4g9",
-        "cve": []
-    },
-    {
-        "title": "Hackers Can Hijack Truckers’ Phone Calls to Help Steal Cargo Without Touching a Truck",
-        "date": "Thu, 24 Dec 2026 12:21:12 +0000",
-        "url": "https://gbhackers.com/truckers-phone-calls-hijacking/",
-        "source": "GBHackers",
-        "summary": "An active campaign against European freight firms. It combines call-diverting Android spyware, a Windows loader, and a live phishing console, all running from one operator-controlled AWS server. The p",
-        "cve": []
-    },
-    {
-        "title": "WA Sync Malware Steals WhatsApp Sessions, Browser Cookies and Saved Passwords",
-        "date": "Thu, 24 Dec 2026 12:20:16 +0000",
-        "url": "https://gbhackers.com/wa-sync-malware-steals-whatsapp-sessions/",
-        "source": "GBHackers",
-        "summary": "An active WhatsApp account theft campaign targeting small and midsize businesses across Asia-Pacific, primarily in Southeast Asia. Attackers send fake invoices and other business documents through Wha",
-        "cve": []
-    },
-    {
-        "title": "Hackers Exploit WordPress File Upload Plugins to Deploy Web Shells Using a University Firewall",
-        "date": "Thu, 24 Dec 2026 09:58:12 +0000",
-        "url": "https://gbhackers.com/hackers-exploit-wordpress-file-upload-plugins/",
-        "source": "GBHackers",
-        "summary": "An attacker used an OPNsense firewall on an Indonesian university network to run a mass exploitation campaign against WordPress sites, deploying working web shells on six sites across five organizatio",
         "cve": []
     }
 ]
