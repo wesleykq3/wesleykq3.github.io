@@ -1,5 +1,21 @@
 [
     {
+        "title": "Vodafone data breach exposes banking details of some UK customers",
+        "date": "Sun, 27 Dec 2026 11:40:59 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+        "source": "BleepingComputer",
+        "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+        "cve": []
+    },
+    {
+        "title": "Rogers warns of data breach impacting internet and TV customers",
+        "date": "Sun, 27 Dec 2026 10:37:46 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+        "source": "BleepingComputer",
+        "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+        "cve": []
+    },
+    {
         "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
         "date": "Sat, 26 Dec 2026 11:49:38 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
@@ -61,22 +77,6 @@
         "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
         "source": "BleepingComputer",
         "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [",
-        "cve": []
-    },
-    {
-        "title": "MongoDB warns of critical flaw enabling admin password resets",
-        "date": "Thu, 24 Dec 2026 04:49:51 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-        "source": "BleepingComputer",
-        "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-        "cve": []
-    },
-    {
-        "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-        "date": "Wed, 23 Dec 2026 15:56:29 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-        "source": "BleepingComputer",
-        "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
         "cve": []
     },
     {
@@ -160,6 +160,30 @@
         "cve": []
     },
     {
+        "title": "CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV",
+        "date": "Sun, 27 Dec 2026 17:06:17 +0000",
+        "url": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/",
+        "source": "CyberSecurityNews",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added four vulnerabilities affecting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) Catal",
+        "cve": []
+    },
+    {
+        "title": "Hackers Steal Data From New Zealand Police System in Christmas Eve Cyberattack",
+        "date": "Sun, 27 Dec 2026 07:24:54 +0000",
+        "url": "https://cybersecuritynews.com/new-zealand-police-cyberattack/",
+        "source": "CyberSecurityNews",
+        "summary": "New Zealand Police believe hackers took information from a vendor-supplied system during a Christmas Eve cyberattack. The vendor and the police Cyber Security Center shut down the affected platform af",
+        "cve": []
+    },
+    {
+        "title": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials",
+        "date": "Sun, 27 Dec 2026 05:50:22 +0000",
+        "url": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
+        "source": "CyberSecurityNews",
+        "summary": "Security researchers found more than 40 Hugging Face repositories set up to test whether cloud servers that import AI models could run malicious code, reach private services, or expose credentials. In",
+        "cve": []
+    },
+    {
         "title": "Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates",
         "date": "Sun, 27 Dec 2026 02:25:06 +0000",
         "url": "https://cybersecuritynews.com/kali-linux-2026-4-release/",
@@ -213,30 +237,6 @@
         "url": "https://cybersecuritynews.com/zero-click-airdrop-attack/",
         "source": "CyberSecurityNews",
         "summary": "A zero-click AirDrop attack that took control of an iPhone even though the device was set to Contacts Only. An iPhone 18 Pro running iOS 27.3 received and opened a PDF without anyone touching the scre",
-        "cve": []
-    },
-    {
-        "title": "Google Uncovers Year-Old Backdoor in Debian’s Anacron That Executes Hidden Payloads as Root",
-        "date": "Fri, 25 Dec 2026 02:41:25 +0000",
-        "url": "https://cybersecuritynews.com/debian-anacron-backdoor/",
-        "source": "CyberSecurityNews",
-        "summary": "Google Security has uncovered a backdoor in Anacron, a Linux utility that runs scheduled tasks missed while a computer was switched off. The code was introduced in December 2025 and shipped in version",
-        "cve": []
-    },
-    {
-        "title": "CSB Bank Reports Unauthorized Transactions After Suspected Cyber Incident",
-        "date": "Thu, 24 Dec 2026 17:33:56 +0000",
-        "url": "https://cybersecuritynews.com/csb-bank-cyber-incident/",
-        "source": "CyberSecurityNews",
-        "summary": "CSB Bank disclosed on December 24, 2026, that it had detected unauthorized transactions in some customer accounts and suspected a cyber incident was behind them. The Kerala-based private lender tempor",
-        "cve": []
-    },
-    {
-        "title": "Hackers Target Trucking Firms With Android Spyware That Hijacks Calls and Security Codes",
-        "date": "Thu, 24 Dec 2026 16:03:50 +0000",
-        "url": "https://cybersecuritynews.com/hackers-target-trucking-firms/",
-        "source": "CyberSecurityNews",
-        "summary": "Hackers are targeting European trucking and logistics firms with Android spyware that can redirect incoming calls, including automated calls that read out one-time security codes. The malware, a new v",
         "cve": []
     },
     {
