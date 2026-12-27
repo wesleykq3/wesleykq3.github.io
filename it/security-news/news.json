@@ -1,6 +1,6 @@
 [
     {
-        "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+        "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
         "date": "Sat, 26 Dec 2026 11:49:38 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
         "source": "BleepingComputer",
@@ -160,6 +160,14 @@
         "cve": []
     },
     {
+        "title": "Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates",
+        "date": "Sun, 27 Dec 2026 02:25:06 +0000",
+        "url": "https://cybersecuritynews.com/kali-linux-2026-4-release/",
+        "source": "CyberSecurityNews",
+        "summary": "The Kali Linux team released Kali Linux 2026.4 on December 24, 2026, with five additions to its software repositories, 148 package updates, and a move to GNOME 51. The official release announcement al",
+        "cve": []
+    },
+    {
         "title": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions",
         "date": "Sat, 26 Dec 2026 13:22:23 +0000",
         "url": "https://cybersecuritynews.com/nexi-data-breach/",
@@ -229,14 +237,6 @@
         "url": "https://cybersecuritynews.com/hackers-target-trucking-firms/",
         "source": "CyberSecurityNews",
         "summary": "Hackers are targeting European trucking and logistics firms with Android spyware that can redirect incoming calls, including automated calls that read out one-time security codes. The malware, a new v",
-        "cve": []
-    },
-    {
-        "title": "Microsoft Finds ARTEX Hackers Exfiltrated 19.25 Million Financial Records Using AI Agents",
-        "date": "Thu, 24 Dec 2026 15:30:57 +0000",
-        "url": "https://cybersecuritynews.com/microsoft-finds-artex-hackers/",
-        "source": "CyberSecurityNews",
-        "summary": "Microsoft uncovered evidence that attackers using the ARTEX AI framework stole financial and identity data and left some of it on a publicly accessible server. An attacker-generated task summary descr",
         "cve": []
     },
     {
