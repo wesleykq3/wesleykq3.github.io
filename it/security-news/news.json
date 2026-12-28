@@ -1,5 +1,61 @@
 [
     {
+        "title": "Blackboard confirms security breach behind global LMS outage",
+        "date": "Mon, 28 Dec 2026 16:37:41 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+        "source": "BleepingComputer",
+        "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+        "cve": []
+    },
+    {
+        "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+        "date": "Mon, 28 Dec 2026 14:59:35 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+        "source": "BleepingComputer",
+        "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+        "cve": []
+    },
+    {
+        "title": "Mistral AI discloses breach, asks users to rotate credentials",
+        "date": "Mon, 28 Dec 2026 10:45:22 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+        "source": "BleepingComputer",
+        "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+        "cve": []
+    },
+    {
+        "title": "Anthropic removes Claude app system scanner after privacy backlash",
+        "date": "Mon, 28 Dec 2026 10:23:54 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+        "source": "BleepingComputer",
+        "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+        "cve": []
+    },
+    {
+        "title": "Microsoft to disable Exchange Online basic auth by default in January",
+        "date": "Mon, 28 Dec 2026 09:39:18 -0500",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+        "source": "BleepingComputer",
+        "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+        "cve": []
+    },
+    {
+        "title": "Microsoft Teams now lets admins block custom file extensions",
+        "date": "Mon, 28 Dec 2026 08:28:56 -0500",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+        "source": "BleepingComputer",
+        "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+        "cve": []
+    },
+    {
+        "title": "Academic publishing giant Springer Nature hit by cyberattack",
+        "date": "Mon, 28 Dec 2026 07:23:41 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+        "source": "BleepingComputer",
+        "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+        "cve": []
+    },
+    {
         "title": "Vodafone data breach exposes banking details of some UK customers",
         "date": "Sun, 27 Dec 2026 11:40:59 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
@@ -24,59 +80,75 @@
         "cve": []
     },
     {
-        "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-        "date": "Sat, 26 Dec 2026 10:32:34 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-        "source": "BleepingComputer",
-        "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicio",
+        "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+        "date": "Mon, 28 Dec 2026 22:30:39 +0530",
+        "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+        "source": "The Hacker News",
+        "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in.\n\nSomeone's been digging through the board's emails for bank details. Would you have guessed a bug in the t",
         "cve": []
     },
     {
-        "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-        "date": "Sat, 26 Dec 2026 09:31:40 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-        "source": "BleepingComputer",
-        "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support f",
+        "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+        "date": "Mon, 28 Dec 2026 21:57:40 +0530",
+        "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+        "source": "The Hacker News",
+        "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an",
         "cve": []
     },
     {
-        "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-        "date": "Fri, 25 Dec 2026 10:21:32 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-        "source": "BleepingComputer",
-        "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [",
+        "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+        "date": "Mon, 28 Dec 2026 21:39:24 +0530",
+        "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+        "source": "The Hacker News",
+        "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity.\n\nThe in",
         "cve": []
     },
     {
-        "title": "Singapore healthcare data breach impacts 1.1 million people",
-        "date": "Thu, 24 Dec 2026 15:35:45 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-        "source": "BleepingComputer",
-        "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [.",
+        "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+        "date": "Mon, 28 Dec 2026 21:34:50 +0530",
+        "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+        "source": "The Hacker News",
+        "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (R",
         "cve": []
     },
     {
-        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-        "date": "Thu, 24 Dec 2026 09:00:43 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-        "source": "BleepingComputer",
-        "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+        "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+        "date": "Mon, 28 Dec 2026 21:17:05 +0530",
+        "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+        "source": "The Hacker News",
+        "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, follo",
         "cve": []
     },
     {
-        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-        "date": "Thu, 24 Dec 2026 08:02:50 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-        "source": "BleepingComputer",
-        "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+        "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+        "date": "Mon, 28 Dec 2026 11:16:55 +0530",
+        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+        "source": "The Hacker News",
+        "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PH",
         "cve": []
     },
     {
-        "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-        "date": "Thu, 24 Dec 2026 05:50:25 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-        "source": "BleepingComputer",
-        "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [",
+        "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+        "date": "Mon, 28 Dec 2026 10:04:56 +0530",
+        "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+        "source": "The Hacker News",
+        "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\n\nThe sandboxes are temporary cloud ",
+        "cve": []
+    },
+    {
+        "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+        "date": "Mon, 28 Dec 2026 09:46:20 +0530",
+        "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+        "source": "The Hacker News",
+        "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.\n\nThe fixe",
+        "cve": []
+    },
+    {
+        "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+        "date": "Mon, 28 Dec 2026 09:19:24 +0530",
+        "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+        "source": "The Hacker News",
+        "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and",
         "cve": []
     },
     {
@@ -88,155 +160,83 @@
         "cve": []
     },
     {
-        "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-        "date": "Sat, 26 Dec 2026 14:17:44 +0530",
-        "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-        "source": "The Hacker News",
-        "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers",
-        "cve": []
-    },
-    {
-        "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-        "date": "Sat, 26 Dec 2026 12:16:11 +0530",
-        "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-        "source": "The Hacker News",
-        "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to li",
-        "cve": []
-    },
-    {
-        "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-        "date": "Sat, 26 Dec 2026 03:40:54 +0530",
-        "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-        "source": "The Hacker News",
-        "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\n\n",
-        "cve": []
-    },
-    {
-        "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-        "date": "Fri, 25 Dec 2026 23:58:52 +0530",
-        "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-        "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target Wo",
-        "cve": []
-    },
-    {
-        "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-        "date": "Fri, 25 Dec 2026 22:49:21 +0530",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-        "source": "The Hacker News",
-        "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.\n\nIt called the loss \"a small amount\" of corporate cash and said the",
-        "cve": []
-    },
-    {
-        "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-        "date": "Fri, 25 Dec 2026 21:23:47 +0530",
-        "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-        "source": "The Hacker News",
-        "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management",
-        "cve": []
-    },
-    {
-        "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-        "date": "Fri, 25 Dec 2026 15:31:01 +0530",
-        "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-        "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in ",
-        "cve": []
-    },
-    {
-        "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-        "date": "Fri, 25 Dec 2026 14:45:38 +0530",
-        "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-        "source": "The Hacker News",
-        "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.\n\nThe result",
-        "cve": []
-    },
-    {
-        "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-        "date": "Fri, 25 Dec 2026 12:23:34 +0530",
-        "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-        "source": "The Hacker News",
-        "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif r",
-        "cve": []
-    },
-    {
-        "title": "Vodafone UK Data Breach Affects Fewer Than 25,000 Customers, Banking Details at Risk",
-        "date": "Mon, 28 Dec 2026 02:47:25 +0000",
-        "url": "https://cybersecuritynews.com/vodafone-uk-data-breach/",
+        "title": "North Korean Hackers Use Fake Teams Meetings to Steal Crypto Wallets From 1,900 Victims",
+        "date": "Mon, 28 Dec 2026 13:57:12 +0000",
+        "url": "https://cybersecuritynews.com/fake-teams-meetings/",
         "source": "CyberSecurityNews",
-        "summary": "Vodafone UK has confirmed a data breach affecting fewer than 25,000 customers after someone gained unauthorised access to parts of its systems on 22 December 2026. Bank account numbers, sort codes and",
+        "summary": "North Korean hackers used fake Microsoft Teams and Zoom meetings to spread malware in a campaign that compromised more than 1,900 victims across more than two dozen countries. The group, tracked as Cl",
         "cve": []
     },
     {
-        "title": "Axis Bank Confirms Cybersecurity Incident, Says Digital Banking and Payments Unaffected",
-        "date": "Mon, 28 Dec 2026 02:11:52 +0000",
-        "url": "https://cybersecuritynews.com/axis-bank-cybersecurity-incident/",
+        "title": "AI Hacking Agents Break Into Dozens of Government and Business Systems in Just 16 Hours",
+        "date": "Mon, 28 Dec 2026 13:54:41 +0000",
+        "url": "https://cybersecuritynews.com/ai-hacking-agents/",
         "source": "CyberSecurityNews",
-        "summary": "Axis Bank has confirmed that it detected a cybersecurity incident, but says digital banking and payment services continued without interruption. In its December 27 stock exchange filing, the lender sa",
+        "summary": "A single operator used AI hacking agents to survey Uzbekistan’s internet-facing infrastructure in just over 16 hours. The agents recorded 9,378 hosts and logged access to 37 systems across government,",
         "cve": []
     },
     {
-        "title": "CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV",
-        "date": "Sun, 27 Dec 2026 17:06:17 +0000",
-        "url": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/",
+        "title": "Silver Fox Hackers Spread ValleyRAT Malware Through Telegram Phishing Attacks in Belarus",
+        "date": "Mon, 28 Dec 2026 13:07:48 +0000",
+        "url": "https://cybersecuritynews.com/silver-fox-hackers-2/",
         "source": "CyberSecurityNews",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added four vulnerabilities affecting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) Catal",
+        "summary": "A Telegram message disguised as an urgent purchase order led to a ValleyRAT infection at an organization in Belarus in October 2026. The message carried a ZIP archive containing a malicious Windows sh",
         "cve": []
     },
     {
-        "title": "Hackers Steal Data From New Zealand Police System in Christmas Eve Cyberattack",
-        "date": "Sun, 27 Dec 2026 07:24:54 +0000",
-        "url": "https://cybersecuritynews.com/new-zealand-police-cyberattack/",
+        "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
+        "date": "Mon, 28 Dec 2026 12:54:49 +0000",
+        "url": "https://cybersecuritynews.com/post-quantum-cryptography-migration-guide/",
         "source": "CyberSecurityNews",
-        "summary": "New Zealand Police believe hackers took information from a vendor-supplied system during a Christmas Eve cyberattack. The vendor and the police Cyber Security Center shut down the affected platform af",
+        "summary": "New York, United States, December 27th, 2026, CyberNewswire Cryptography Consulting LLC today released the Post-Quantum Transition Guide, a free resource to help organizations plan their migration to ",
         "cve": []
     },
     {
-        "title": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials",
-        "date": "Sun, 27 Dec 2026 05:50:22 +0000",
-        "url": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
+        "title": "New Android Malware Disguised as File Manager Can Spy Through Cameras and Steal SMS Codes",
+        "date": "Mon, 28 Dec 2026 12:38:20 +0000",
+        "url": "https://cybersecuritynews.com/new-android-malware-disguised-as-file-manager/",
         "source": "CyberSecurityNews",
-        "summary": "Security researchers found more than 40 Hugging Face repositories set up to test whether cloud servers that import AI models could run malicious code, reach private services, or expose credentials. In",
+        "summary": "A newly identified Android malware sample poses as a File Manager app but can access a phone’s front and rear cameras, watch its screen, and read text messages. The malicious installer, CoreServices.a",
         "cve": []
     },
     {
-        "title": "Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates",
-        "date": "Sun, 27 Dec 2026 02:25:06 +0000",
-        "url": "https://cybersecuritynews.com/kali-linux-2026-4-release/",
+        "title": "Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers",
+        "date": "Mon, 28 Dec 2026 12:31:59 +0000",
+        "url": "https://cybersecuritynews.com/linux-tcp-rce-exploit/",
         "source": "CyberSecurityNews",
-        "summary": "The Kali Linux team released Kali Linux 2026.4 on December 24, 2026, with five additions to its software repositories, 148 package updates, and a move to GNOME 51. The official release announcement al",
+        "summary": "Security researcher Hyunwoo Kim demonstrated that two previously patched Linux kernel vulnerabilities can be chained to achieve remote code execution (RCE) with root privileges on an older Debian serv",
         "cve": []
     },
     {
-        "title": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions",
-        "date": "Sat, 26 Dec 2026 13:22:23 +0000",
-        "url": "https://cybersecuritynews.com/nexi-data-breach/",
+        "title": "Hackers Target WordPress Websites With 15 Billion Attack Requests, 606,000 Sites Found Infected",
+        "date": "Mon, 28 Dec 2026 12:07:57 +0000",
+        "url": "https://cybersecuritynews.com/hackers-target-wordpress-websites/",
         "source": "CyberSecurityNews",
-        "summary": "Italian payments group Nexi says hackers stole payment card data linked to approximately 42,000 transactions after gaining unauthorized access to one of its systems. The stolen data included card secu",
+        "summary": "WordPress websites faced 15 billion attack requests that Wordfence’s web application firewall blocked or logged in the third quarter of 2026, an increase of 44.3% from the previous quarter. Separately",
         "cve": []
     },
     {
-        "title": "Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi",
-        "date": "Sat, 26 Dec 2026 03:31:32 +0000",
-        "url": "https://cybersecuritynews.com/apple-tls-vulnerability/",
+        "title": "New Windows Malware Bypasses Chrome Security to Steal Passwords and Hijack Accounts",
+        "date": "Mon, 28 Dec 2026 10:51:32 +0000",
+        "url": "https://cybersecuritynews.com/new-windows-malware/",
         "source": "CyberSecurityNews",
-        "summary": "Apple has fixed a security vulnerability that could let an attacker intercept traffic from an iPhone or Mac on an untrusted network. Tracked as CVE-2026-114015, the issue affects the software that che",
+        "summary": "A Windows infostealer called AmcaStealer poses as a Microsoft system service and bypasses a Chrome security feature designed to protect browser data. First seen on December 4, 2026, the malware can co",
         "cve": []
     },
     {
-        "title": "How Selective Reel-to-Reel Electroplating Reduces Precious Metal Costs in Connector Manufacturing",
-        "date": "Fri, 25 Dec 2026 17:15:52 +0000",
-        "url": "https://cybersecuritynews.com/how-selective-reel-to-reel-electroplating-reduces-precious-metal-costs-in-connector-manufacturing/",
+        "title": "Anthropic’s Claude Desktop Quietly Scanned Users’ PCs for Hardware and Security Details",
+        "date": "Mon, 28 Dec 2026 10:16:23 +0000",
+        "url": "https://cybersecuritynews.com/claude-desktop-device-check/",
         "source": "CyberSecurityNews",
-        "summary": "Gold, palladium, and silver are the reason connector contacts stay reliable after thousands of mating cycles. They are also some of the most expensive line items on a connector bill of materials. When",
+        "summary": "Anthropic says it has switched off a Claude Desktop experiment that checked computers used by some account holders for signs of abuse. A researcher who examined the app found that the Windows version ",
         "cve": []
     },
     {
-        "title": "Japan’s My Number Portal Breach May Expose 300,000 People’s Data and Bank Account Numbers",
-        "date": "Fri, 25 Dec 2026 15:23:10 +0000",
-        "url": "https://cybersecuritynews.com/japan-my-number-portal-breach/",
+        "title": "HYFLOCK Ransomware Targets Mexico’s Energy Sector With Tools for Network Takeover",
+        "date": "Mon, 28 Dec 2026 09:46:39 +0000",
+        "url": "https://cybersecuritynews.com/hyflock-ransomware-targets/",
         "source": "CyberSecurityNews",
-        "summary": "Japan’s Digital Agency said on December 25 that a cyberattack on two application systems connected to Mynaportal may have exposed personal information belonging to about 300,000 people. Names and addr",
+        "summary": "The HYFLOCK ransomware group listed Mexico’s Secretariat of Energy, known as SENER, as an alleged victim on December 10, 2026. A separate review of files found on an exposed server uncovered scripts f",
         "cve": []
     },
     {
@@ -320,83 +320,83 @@
         "cve": []
     },
     {
-        "title": "Hackers Combine Agentic AI Frameworks With Traditional Hacking Tools to Automate Cyberattacks",
-        "date": "Sat, 26 Dec 2026 06:26:11 +0000",
-        "url": "https://gbhackers.com/agentic-ai-frameworks/",
+        "title": "Hackers Use Fake Microsoft Teams Calls to Steal Crypto Wallets and Passwords",
+        "date": "Mon, 28 Dec 2026 13:35:57 +0000",
+        "url": "https://gbhackers.com/fake-microsoft-teams-calls/",
         "source": "GBHackers",
-        "summary": "Threat actors are using agentic AI to accelerate cyberattacks without replacing the scanners, tunneling utilities, and remote-access tooling that defenders already track. ExtraHop Threat Labs found re",
+        "summary": "A North Korea-linked group tracked as Cloverworm (aka BlueNoroff, Sapphire Sleet, APT38) has used fake Microsoft Teams and Zoom meetings to compromise more than 1,900 people in over two dozen countrie",
         "cve": []
     },
     {
-        "title": "Coinbase Confirms Christmas Day Exploit, Estimated $85.6 Million Stolen",
-        "date": "Sat, 26 Dec 2026 06:07:43 +0000",
-        "url": "https://gbhackers.com/coinbase-confirms-christmas-day-exploit/",
+        "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
+        "date": "Mon, 28 Dec 2026 12:54:58 +0000",
+        "url": "https://gbhackers.com/post-quantum-cryptography-migration-guide/",
         "source": "GBHackers",
-        "summary": "Coinbase confirmed on December 25 that an attacker exploited a defect in its deposit-processing software to steal corporate funds. Chief Security Officer Jeff Lunglhofer said the exchange detected the",
+        "summary": "New York, United States, December 27th, 2026, CyberNewswire Cryptography Consulting LLC today released the Post-Quantum Transition Guide, a free resource to help organizations plan their migration to ",
         "cve": []
     },
     {
-        "title": "New Rekoobe Backdoor Targets Linux Systems to Execute Remote Commands",
-        "date": "Sat, 26 Dec 2026 05:49:59 +0000",
-        "url": "https://gbhackers.com/rekoobe-backdoor-linux-systems-2/",
+        "title": "CaravanCrawler AI Agents Scan 9,378 Hosts and Gain Access to 37 Systems Across Uzbekistan",
+        "date": "Mon, 28 Dec 2026 12:44:47 +0000",
+        "url": "https://gbhackers.com/caravancrawler-ai-agents/",
         "source": "GBHackers",
-        "summary": "An incident response investigation uncovered a new variant of the Rekoobe Linux backdoor. In its December 18, 2026, report, the team described a 64-bit Executable and Linkable Format (ELF) implant der",
+        "summary": "An AI-driven intrusion campaign against Uzbekistan. The operator, tracked as CaravanCrawler, ran an open-source penetration-testing framework against the country&#8217;s whole internet-facing address ",
         "cve": []
     },
     {
-        "title": "Hackers Exploit Microsoft IIS Vulnerability to Compromise 110+ Servers in 34 Hours.",
-        "date": "Sat, 26 Dec 2026 05:30:53 +0000",
-        "url": "https://gbhackers.com/microsoft-iis-vulnerability/",
+        "title": "Hackers Spread ValleyRAT Through Telegram Messages to Spy on Windows Users",
+        "date": "Mon, 28 Dec 2026 11:14:43 +0000",
+        "url": "https://gbhackers.com/valleyrat-malware-campaign/",
         "source": "GBHackers",
-        "summary": "Multiple threat actors compromised 115 Microsoft Internet Information Services (IIS) servers across more than 80 organizations in 34 hours, according to Check Point Research’s December 16 analysis. Ch",
+        "summary": "A Silver Fox-linked campaign in October 2026 that delivers the ValleyRAT backdoor through Telegram phishing messages. The victim was in Belarus, a country earlier Silver Fox operations had not targete",
         "cve": []
     },
     {
-        "title": "Adminer SQL Injection Vulnerability Lets Hackers Execute SQL Commands With Admin Privileges",
-        "date": "Sat, 26 Dec 2026 05:18:19 +0000",
-        "url": "https://gbhackers.com/adminer-sql-injection-vulnerability/",
+        "title": "New CoreServices Android RAT Disguised as File Manager Enables Remote Phone Control and SMS Theft",
+        "date": "Mon, 28 Dec 2026 09:44:35 +0000",
+        "url": "https://gbhackers.com/coreservices-android-rat/",
         "source": "GBHackers",
-        "summary": "Adminer 6.3.4 patches a critical pre-authentication remote code execution flaw in the PHP database management tool. The issue, tracked as GHSA-ppcf-545x-q33p, affects the vrana/adminer Composer packag",
+        "summary": "A previously undocumented Android remote access trojan is being distributed as a utility app called File Manager. Researcher Anurag (@Malwarehunterr) found it during threat hunting on December 26. The",
         "cve": []
     },
     {
-        "title": "The Cabal Hackers Abuse ARTEX and Stolen AI Tokens to Breach Enterprises",
-        "date": "Fri, 25 Dec 2026 14:05:39 +0000",
-        "url": "https://gbhackers.com/the-cabal-hackers-abuse-artex/",
+        "title": "Choosing a Healthcare WAF in 2027: 10 Top Solutions",
+        "date": "Mon, 28 Dec 2026 07:26:19 +0000",
+        "url": "https://gbhackers.com/waf-for-healthcare/",
         "source": "GBHackers",
-        "summary": "The Cabal, a data extortion group that surfaced in November 2026, claims it used the ARTEX artificial intelligence framework and stolen AI tokens in an attack on DoorDash. In a December 22 threat inte",
+        "summary": "Healthcare has quietly become a web-and-API business. Patient portals, telehealth platforms, appointment and billing systems, and the FHIR APIs that stitch records between providers all face the inter",
         "cve": []
     },
     {
-        "title": "KFC Japan Data Breach Could Impact 17.45 Million App Users",
-        "date": "Fri, 25 Dec 2026 13:48:49 +0000",
-        "url": "https://gbhackers.com/kfc-japan-data-breach/",
+        "title": "10 WAF Solutions Startups Should Shortlist in 2027",
+        "date": "Mon, 28 Dec 2026 07:24:24 +0000",
+        "url": "https://gbhackers.com/waf-for-startups/",
         "source": "GBHackers",
-        "summary": "KFC Japan is investigating a potential data breach involving up to 17.45 million app members after an unauthorized third party accessed a cloud analytics service operated by an external vendor. The fi",
+        "summary": "A startup’s web application firewall has to solve a puzzle the startup itself embodies: protect a product that is changing weekly, built largely on APIs, hosted in the cloud, and watched over by engin",
         "cve": []
     },
     {
-        "title": "Lazarus Hackers Deploy Rewritten BLINDINGCAN Backdoor to Steal Browser Passwords and Cookies",
-        "date": "Fri, 25 Dec 2026 13:34:09 +0000",
-        "url": "https://gbhackers.com/lazarus-hackers-deploy-rewritten-blindingcan-backdoor/",
+        "title": "Enterprise WAF in 2027: 10 Leading Solutions Ranked",
+        "date": "Mon, 28 Dec 2026 07:21:45 +0000",
+        "url": "https://gbhackers.com/enterprise-waf/",
         "source": "GBHackers",
-        "summary": "Lazarus hackers deployed a rewritten BLINDINGCAN backdoor on a Windows machine in Japan in November 2026, using it to install tools that stole saved browser passwords and session cookies. Gen Threat L",
+        "summary": "At enterprise scale a web application firewall is no longer a single shield in front of a single site it is a programme. It has to protect hundreds of applications and APIs across data centres and mul",
         "cve": []
     },
     {
-        "title": "Bank of India Suspends Online Banking and Fund Transfers After Suspected Cyberattack",
-        "date": "Fri, 25 Dec 2026 13:08:52 +0000",
-        "url": "https://gbhackers.com/bank-of-india-cyberattack/",
+        "title": "WAF for Small Businesses in 2027: 10 Solutions Reviewed",
+        "date": "Mon, 28 Dec 2026 07:16:14 +0000",
+        "url": "https://gbhackers.com/waf-for-small-business/",
         "source": "GBHackers",
-        "summary": "Bank of India temporarily suspended several digital banking services on December 24 after detecting an attempted cybersecurity incident in the transaction flow of its Universal Application. The state-",
+        "summary": "A web application firewall is the thing standing between a small business’s website or web app and the constant background noise of the internet the bots probing for weak logins, the injection attempt",
         "cve": []
     },
     {
-        "title": "Hackers Compromise 300+ Payment Pages Across 8 Countries to Steal Credit Card Data",
-        "date": "Fri, 25 Dec 2026 05:49:18 +0000",
-        "url": "https://gbhackers.com/hackers-compromise-300-payment-pages/",
+        "title": "Wordfence Reveals 3,739 WordPress Flaws, Including 401 High-Threat Vulnerabilities",
+        "date": "Mon, 28 Dec 2026 07:13:50 +0000",
+        "url": "https://gbhackers.com/wordpress-vulnerability-landscape/",
         "source": "GBHackers",
-        "summary": "Hackers planted a credit card skimmer on more than 300 payment pages across eight countries, targeting portals people use to pay parking fines, utility bills and property taxes. Guardio Labs named the",
+        "summary": "Wordfence&#8217;s Q3 2026 WordPress Threat Intelligence Report shows a sharp rise in vulnerability disclosures. The company cataloged 3,739 new flaws, up 80.4% from the previous quarter. Of these, 401",
         "cve": []
     }
 ]
