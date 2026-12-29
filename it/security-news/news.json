@@ -1,5 +1,13 @@
 [
     {
+        "title": "Japan suspends some online services after My Number Portal breach",
+        "date": "Mon, 28 Dec 2026 17:51:08 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+        "source": "BleepingComputer",
+        "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+        "cve": []
+    },
+    {
         "title": "Blackboard confirms security breach behind global LMS outage",
         "date": "Mon, 28 Dec 2026 16:37:41 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
@@ -72,11 +80,59 @@
         "cve": []
     },
     {
-        "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-        "date": "Sat, 26 Dec 2026 11:49:38 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-        "source": "BleepingComputer",
-        "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+        "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+        "date": "Tue, 29 Dec 2026 09:48:04 +0530",
+        "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+        "source": "The Hacker News",
+        "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.\n\n\"Exploitation of the ",
+        "cve": []
+    },
+    {
+        "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+        "date": "Tue, 29 Dec 2026 09:37:44 +0530",
+        "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+        "source": "The Hacker News",
+        "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.\n\nA test build released on Sunday s",
+        "cve": []
+    },
+    {
+        "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+        "date": "Tue, 29 Dec 2026 09:18:40 +0530",
+        "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+        "source": "The Hacker News",
+        "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday.\n\nThe theft affect",
+        "cve": []
+    },
+    {
+        "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+        "date": "Tue, 29 Dec 2026 09:06:54 +0530",
+        "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+        "source": "The Hacker News",
+        "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said.",
+        "cve": []
+    },
+    {
+        "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+        "date": "Tue, 29 Dec 2026 08:48:00 +0530",
+        "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+        "source": "The Hacker News",
+        "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes late",
+        "cve": []
+    },
+    {
+        "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+        "date": "Tue, 29 Dec 2026 08:47:05 +0530",
+        "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+        "source": "The Hacker News",
+        "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security comp",
+        "cve": []
+    },
+    {
+        "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+        "date": "Tue, 29 Dec 2026 08:31:25 +0530",
+        "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+        "source": "The Hacker News",
+        "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of at",
         "cve": []
     },
     {
@@ -104,59 +160,27 @@
         "cve": []
     },
     {
-        "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-        "date": "Mon, 28 Dec 2026 21:34:50 +0530",
-        "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-        "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (R",
+        "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
+        "date": "Tue, 29 Dec 2026 04:54:25 +0000",
+        "url": "https://cybersecuritynews.com/citrix-cloud-breach/",
+        "source": "CyberSecurityNews",
+        "summary": "An attacker broke into Citrix Endpoint Management (CEM) cloud on December 24, 2026, and copied customer data from the service, which businesses use to manage employee devices. Citrix says it cut off t",
         "cve": []
     },
     {
-        "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-        "date": "Mon, 28 Dec 2026 21:17:05 +0530",
-        "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-        "source": "The Hacker News",
-        "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, follo",
+        "title": "Microsoft Teams Expands Weaponizable File Protection to Block Dangerous Files in Workplace Chats",
+        "date": "Tue, 29 Dec 2026 04:25:29 +0000",
+        "url": "https://cybersecuritynews.com/microsoft-teams-weaponizable-file-protection/",
+        "source": "CyberSecurityNews",
+        "summary": "Microsoft has expanded weaponizable file protection in Microsoft Teams, giving administrators control over which file extensions the platform blocks in workplace chats and channels. The protection is ",
         "cve": []
     },
     {
-        "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-        "date": "Mon, 28 Dec 2026 11:16:55 +0530",
-        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-        "source": "The Hacker News",
-        "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PH",
-        "cve": []
-    },
-    {
-        "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-        "date": "Mon, 28 Dec 2026 10:04:56 +0530",
-        "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-        "source": "The Hacker News",
-        "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\n\nThe sandboxes are temporary cloud ",
-        "cve": []
-    },
-    {
-        "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-        "date": "Mon, 28 Dec 2026 09:46:20 +0530",
-        "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-        "source": "The Hacker News",
-        "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.\n\nThe fixe",
-        "cve": []
-    },
-    {
-        "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-        "date": "Mon, 28 Dec 2026 09:19:24 +0530",
-        "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-        "source": "The Hacker News",
-        "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and",
-        "cve": []
-    },
-    {
-        "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-        "date": "Mon, 28 Dec 2026 08:34:29 +0530",
-        "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-        "source": "The Hacker News",
-        "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.\n\nThe ",
+        "title": "Orlando Health Confirms ARTEX AI Cyberattack Disrupted Hospital IT and Patient Records",
+        "date": "Tue, 29 Dec 2026 03:33:17 +0000",
+        "url": "https://cybersecuritynews.com/orlando-health-artex-cyberattack/",
+        "source": "CyberSecurityNews",
+        "summary": "Orlando Health confirmed that a cyberattack involving ARTEX, which it described as an AI-enabled hacking tool, disrupted hospital IT systems and access to electronic patient records. The health system",
         "cve": []
     },
     {
@@ -213,30 +237,6 @@
         "url": "https://cybersecuritynews.com/hackers-target-wordpress-websites/",
         "source": "CyberSecurityNews",
         "summary": "WordPress websites faced 15 billion attack requests that Wordfence’s web application firewall blocked or logged in the third quarter of 2026, an increase of 44.3% from the previous quarter. Separately",
-        "cve": []
-    },
-    {
-        "title": "New Windows Malware Bypasses Chrome Security to Steal Passwords and Hijack Accounts",
-        "date": "Mon, 28 Dec 2026 10:51:32 +0000",
-        "url": "https://cybersecuritynews.com/new-windows-malware/",
-        "source": "CyberSecurityNews",
-        "summary": "A Windows infostealer called AmcaStealer poses as a Microsoft system service and bypasses a Chrome security feature designed to protect browser data. First seen on December 4, 2026, the malware can co",
-        "cve": []
-    },
-    {
-        "title": "Anthropic’s Claude Desktop Quietly Scanned Users’ PCs for Hardware and Security Details",
-        "date": "Mon, 28 Dec 2026 10:16:23 +0000",
-        "url": "https://cybersecuritynews.com/claude-desktop-device-check/",
-        "source": "CyberSecurityNews",
-        "summary": "Anthropic says it has switched off a Claude Desktop experiment that checked computers used by some account holders for signs of abuse. A researcher who examined the app found that the Windows version ",
-        "cve": []
-    },
-    {
-        "title": "HYFLOCK Ransomware Targets Mexico’s Energy Sector With Tools for Network Takeover",
-        "date": "Mon, 28 Dec 2026 09:46:39 +0000",
-        "url": "https://cybersecuritynews.com/hyflock-ransomware-targets/",
-        "source": "CyberSecurityNews",
-        "summary": "The HYFLOCK ransomware group listed Mexico’s Secretariat of Energy, known as SENER, as an alleged victim on December 10, 2026. A separate review of files found on an exposed server uncovered scripts f",
         "cve": []
     },
     {
