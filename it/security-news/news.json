@@ -1,5 +1,61 @@
 [
     {
+        "title": "Wyoming declares state of emergency after flood of cyberattacks",
+        "date": "Tue, 29 Dec 2026 11:32:43 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+        "source": "BleepingComputer",
+        "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+        "cve": []
+    },
+    {
+        "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+        "date": "Tue, 29 Dec 2026 10:00:16 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "source": "BleepingComputer",
+        "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+        "cve": []
+    },
+    {
+        "title": "Hidden Claude Code data collector used on less than 10% of users",
+        "date": "Tue, 29 Dec 2026 09:43:10 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+        "source": "BleepingComputer",
+        "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+        "cve": []
+    },
+    {
+        "title": "Red Hat takes Ansible Galaxy offline following security breach",
+        "date": "Tue, 29 Dec 2026 07:28:42 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+        "source": "BleepingComputer",
+        "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+        "cve": []
+    },
+    {
+        "title": "Microsoft Defender fails to block malicious sites on iPhones",
+        "date": "Tue, 29 Dec 2026 05:56:50 -0500",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+        "source": "BleepingComputer",
+        "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+        "cve": []
+    },
+    {
+        "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+        "date": "Tue, 29 Dec 2026 04:16:32 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+        "source": "BleepingComputer",
+        "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies",
+        "cve": []
+    },
+    {
+        "title": "Citrix discloses breach, urges customers to rotate credentials",
+        "date": "Tue, 29 Dec 2026 03:14:58 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+        "source": "BleepingComputer",
+        "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+        "cve": []
+    },
+    {
         "title": "Japan suspends some online services after My Number Portal breach",
         "date": "Mon, 28 Dec 2026 17:51:08 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
@@ -24,59 +80,67 @@
         "cve": []
     },
     {
-        "title": "Mistral AI discloses breach, asks users to rotate credentials",
-        "date": "Mon, 28 Dec 2026 10:45:22 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-        "source": "BleepingComputer",
-        "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+        "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+        "date": "Tue, 29 Dec 2026 21:41:48 +0530",
+        "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+        "source": "The Hacker News",
+        "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber",
         "cve": []
     },
     {
-        "title": "Anthropic removes Claude app system scanner after privacy backlash",
-        "date": "Mon, 28 Dec 2026 10:23:54 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-        "source": "BleepingComputer",
-        "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+        "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+        "date": "Tue, 29 Dec 2026 21:41:45 +0530",
+        "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+        "source": "The Hacker News",
+        "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.\n\nIn a state",
         "cve": []
     },
     {
-        "title": "Microsoft to disable Exchange Online basic auth by default in January",
-        "date": "Mon, 28 Dec 2026 09:39:18 -0500",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-        "source": "BleepingComputer",
-        "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+        "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+        "date": "Tue, 29 Dec 2026 21:37:53 +0530",
+        "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+        "source": "The Hacker News",
+        "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.\n",
         "cve": []
     },
     {
-        "title": "Microsoft Teams now lets admins block custom file extensions",
-        "date": "Mon, 28 Dec 2026 08:28:56 -0500",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-        "source": "BleepingComputer",
-        "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+        "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+        "date": "Tue, 29 Dec 2026 18:16:39 +0530",
+        "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+        "source": "The Hacker News",
+        "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated ",
         "cve": []
     },
     {
-        "title": "Academic publishing giant Springer Nature hit by cyberattack",
-        "date": "Mon, 28 Dec 2026 07:23:41 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-        "source": "BleepingComputer",
-        "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+        "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+        "date": "Tue, 29 Dec 2026 18:01:15 +0530",
+        "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+        "source": "The Hacker News",
+        "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.\n\nThe vulnerability, which does n",
         "cve": []
     },
     {
-        "title": "Vodafone data breach exposes banking details of some UK customers",
-        "date": "Sun, 27 Dec 2026 11:40:59 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-        "source": "BleepingComputer",
-        "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+        "title": "A Defensive Framework to Mitigate Agentic Attacks",
+        "date": "Tue, 29 Dec 2026 17:45:11 +0530",
+        "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+        "source": "The Hacker News",
+        "summary": "The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents sc",
         "cve": []
     },
     {
-        "title": "Rogers warns of data breach impacting internet and TV customers",
-        "date": "Sun, 27 Dec 2026 10:37:46 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-        "source": "BleepingComputer",
-        "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+        "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+        "date": "Tue, 29 Dec 2026 17:33:05 +0530",
+        "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+        "source": "The Hacker News",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances",
+        "cve": []
+    },
+    {
+        "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+        "date": "Tue, 29 Dec 2026 13:20:25 +0530",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+        "source": "The Hacker News",
+        "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026",
         "cve": []
     },
     {
@@ -93,150 +157,6 @@
         "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
         "source": "The Hacker News",
         "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.\n\nA test build released on Sunday s",
-        "cve": []
-    },
-    {
-        "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-        "date": "Tue, 29 Dec 2026 09:18:40 +0530",
-        "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-        "source": "The Hacker News",
-        "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday.\n\nThe theft affect",
-        "cve": []
-    },
-    {
-        "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-        "date": "Tue, 29 Dec 2026 09:06:54 +0530",
-        "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-        "source": "The Hacker News",
-        "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said.",
-        "cve": []
-    },
-    {
-        "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-        "date": "Tue, 29 Dec 2026 08:48:00 +0530",
-        "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-        "source": "The Hacker News",
-        "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes late",
-        "cve": []
-    },
-    {
-        "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-        "date": "Tue, 29 Dec 2026 08:47:05 +0530",
-        "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-        "source": "The Hacker News",
-        "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security comp",
-        "cve": []
-    },
-    {
-        "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-        "date": "Tue, 29 Dec 2026 08:31:25 +0530",
-        "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-        "source": "The Hacker News",
-        "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of at",
-        "cve": []
-    },
-    {
-        "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-        "date": "Mon, 28 Dec 2026 22:30:39 +0530",
-        "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-        "source": "The Hacker News",
-        "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in.\n\nSomeone's been digging through the board's emails for bank details. Would you have guessed a bug in the t",
-        "cve": []
-    },
-    {
-        "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-        "date": "Mon, 28 Dec 2026 21:57:40 +0530",
-        "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-        "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an",
-        "cve": []
-    },
-    {
-        "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-        "date": "Mon, 28 Dec 2026 21:39:24 +0530",
-        "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-        "source": "The Hacker News",
-        "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity.\n\nThe in",
-        "cve": []
-    },
-    {
-        "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
-        "date": "Tue, 29 Dec 2026 04:54:25 +0000",
-        "url": "https://cybersecuritynews.com/citrix-cloud-breach/",
-        "source": "CyberSecurityNews",
-        "summary": "An attacker broke into Citrix Endpoint Management (CEM) cloud on December 24, 2026, and copied customer data from the service, which businesses use to manage employee devices. Citrix says it cut off t",
-        "cve": []
-    },
-    {
-        "title": "Microsoft Teams Expands Weaponizable File Protection to Block Dangerous Files in Workplace Chats",
-        "date": "Tue, 29 Dec 2026 04:25:29 +0000",
-        "url": "https://cybersecuritynews.com/microsoft-teams-weaponizable-file-protection/",
-        "source": "CyberSecurityNews",
-        "summary": "Microsoft has expanded weaponizable file protection in Microsoft Teams, giving administrators control over which file extensions the platform blocks in workplace chats and channels. The protection is ",
-        "cve": []
-    },
-    {
-        "title": "Orlando Health Confirms ARTEX AI Cyberattack Disrupted Hospital IT and Patient Records",
-        "date": "Tue, 29 Dec 2026 03:33:17 +0000",
-        "url": "https://cybersecuritynews.com/orlando-health-artex-cyberattack/",
-        "source": "CyberSecurityNews",
-        "summary": "Orlando Health confirmed that a cyberattack involving ARTEX, which it described as an AI-enabled hacking tool, disrupted hospital IT systems and access to electronic patient records. The health system",
-        "cve": []
-    },
-    {
-        "title": "North Korean Hackers Use Fake Teams Meetings to Steal Crypto Wallets From 1,900 Victims",
-        "date": "Mon, 28 Dec 2026 13:57:12 +0000",
-        "url": "https://cybersecuritynews.com/fake-teams-meetings/",
-        "source": "CyberSecurityNews",
-        "summary": "North Korean hackers used fake Microsoft Teams and Zoom meetings to spread malware in a campaign that compromised more than 1,900 victims across more than two dozen countries. The group, tracked as Cl",
-        "cve": []
-    },
-    {
-        "title": "AI Hacking Agents Break Into Dozens of Government and Business Systems in Just 16 Hours",
-        "date": "Mon, 28 Dec 2026 13:54:41 +0000",
-        "url": "https://cybersecuritynews.com/ai-hacking-agents/",
-        "source": "CyberSecurityNews",
-        "summary": "A single operator used AI hacking agents to survey Uzbekistan’s internet-facing infrastructure in just over 16 hours. The agents recorded 9,378 hosts and logged access to 37 systems across government,",
-        "cve": []
-    },
-    {
-        "title": "Silver Fox Hackers Spread ValleyRAT Malware Through Telegram Phishing Attacks in Belarus",
-        "date": "Mon, 28 Dec 2026 13:07:48 +0000",
-        "url": "https://cybersecuritynews.com/silver-fox-hackers-2/",
-        "source": "CyberSecurityNews",
-        "summary": "A Telegram message disguised as an urgent purchase order led to a ValleyRAT infection at an organization in Belarus in October 2026. The message carried a ZIP archive containing a malicious Windows sh",
-        "cve": []
-    },
-    {
-        "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
-        "date": "Mon, 28 Dec 2026 12:54:49 +0000",
-        "url": "https://cybersecuritynews.com/post-quantum-cryptography-migration-guide/",
-        "source": "CyberSecurityNews",
-        "summary": "New York, United States, December 27th, 2026, CyberNewswire Cryptography Consulting LLC today released the Post-Quantum Transition Guide, a free resource to help organizations plan their migration to ",
-        "cve": []
-    },
-    {
-        "title": "New Android Malware Disguised as File Manager Can Spy Through Cameras and Steal SMS Codes",
-        "date": "Mon, 28 Dec 2026 12:38:20 +0000",
-        "url": "https://cybersecuritynews.com/new-android-malware-disguised-as-file-manager/",
-        "source": "CyberSecurityNews",
-        "summary": "A newly identified Android malware sample poses as a File Manager app but can access a phone’s front and rear cameras, watch its screen, and read text messages. The malicious installer, CoreServices.a",
-        "cve": []
-    },
-    {
-        "title": "Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers",
-        "date": "Mon, 28 Dec 2026 12:31:59 +0000",
-        "url": "https://cybersecuritynews.com/linux-tcp-rce-exploit/",
-        "source": "CyberSecurityNews",
-        "summary": "Security researcher Hyunwoo Kim demonstrated that two previously patched Linux kernel vulnerabilities can be chained to achieve remote code execution (RCE) with root privileges on an older Debian serv",
-        "cve": []
-    },
-    {
-        "title": "Hackers Target WordPress Websites With 15 Billion Attack Requests, 606,000 Sites Found Infected",
-        "date": "Mon, 28 Dec 2026 12:07:57 +0000",
-        "url": "https://cybersecuritynews.com/hackers-target-wordpress-websites/",
-        "source": "CyberSecurityNews",
-        "summary": "WordPress websites faced 15 billion attack requests that Wordfence’s web application firewall blocked or logged in the third quarter of 2026, an increase of 44.3% from the previous quarter. Separately",
         "cve": []
     },
     {
@@ -320,6 +240,54 @@
         "cve": []
     },
     {
+        "title": "GROWI Flaw Lets Suspended Users Regain Access to Private Company Pages Without Approval",
+        "date": "Tue, 29 Dec 2026 18:12:08 +0000",
+        "url": "https://gbhackers.com/growi-security-flaw/",
+        "source": "GBHackers",
+        "summary": "A high-severity authorization flaw in GROWI, the open-source wiki platform, lets blocked users reactivate their own accounts without any administrator action. The maintainers published the advisory (G",
+        "cve": []
+    },
+    {
+        "title": "Hacker Breaches Google Gemini to Steal Two Gemini 4 AI Model Codes",
+        "date": "Tue, 29 Dec 2026 16:55:12 +0000",
+        "url": "https://gbhackers.com/hacker-breaches-google-gemini-to-steal-two-gemini-4-ai-model-codes/",
+        "source": "GBHackers",
+        "summary": "A hacker abused an employee credential to enter a Google testing environment on December 24 and 25, then copied code from two Gemini 4 AI models. Google confirmed the theft on December 29, 2026. The a",
+        "cve": []
+    },
+    {
+        "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
+        "date": "Tue, 29 Dec 2026 11:09:14 +0000",
+        "url": "https://gbhackers.com/citrix-cloud-data-breach/",
+        "source": "GBHackers",
+        "summary": "Cloud Software Group has disclosed that an attacker broke into the production environment of its Citrix Endpoint Management(CEM) cloud service on 24 December 2026 and copied customer data. The attacke",
+        "cve": []
+    },
+    {
+        "title": "Microsoft Teams Expands Weaponizable File Protection to Block Dangerous Files in Workplace Chats",
+        "date": "Tue, 29 Dec 2026 09:09:39 +0000",
+        "url": "https://gbhackers.com/microsoft-teams-file-protection/",
+        "source": "GBHackers",
+        "summary": "Microsoft Teams now blocks messages that contain potentially weaponizable file types in chats and channels. The protection is on by default, and it aims to stop file-based attacks from spreading throu",
+        "cve": []
+    },
+    {
+        "title": "Hackers Breach Ansible Galaxy, Putting Cloud Credentials and GitHub Tokens at Risk",
+        "date": "Tue, 29 Dec 2026 05:52:22 +0000",
+        "url": "https://gbhackers.com/ansible-galaxy-breach/",
+        "source": "GBHackers",
+        "summary": "The Ansible community confirmed on 28 December 2026 that attackers compromised Ansible Galaxy (galaxy.ansible.com), the public registry most teams use to download Ansible collections and roles. The si",
+        "cve": []
+    },
+    {
+        "title": "Hackers Steal Cloud Keys From Exposed Servers to Access and Leak Company Data",
+        "date": "Tue, 29 Dec 2026 05:04:30 +0000",
+        "url": "https://gbhackers.com/cloud-credential-theft/",
+        "source": "GBHackers",
+        "summary": "Threat actors are compromising internet-facing servers, taking the cloud credentials stored on them, and using legitimate provider APIs to map infrastructure and exfiltrate internal data. Some of thes",
+        "cve": []
+    },
+    {
         "title": "Hackers Use Fake Microsoft Teams Calls to Steal Crypto Wallets and Passwords",
         "date": "Mon, 28 Dec 2026 13:35:57 +0000",
         "url": "https://gbhackers.com/fake-microsoft-teams-calls/",
@@ -352,51 +320,83 @@
         "cve": []
     },
     {
-        "title": "New CoreServices Android RAT Disguised as File Manager Enables Remote Phone Control and SMS Theft",
-        "date": "Mon, 28 Dec 2026 09:44:35 +0000",
-        "url": "https://gbhackers.com/coreservices-android-rat/",
-        "source": "GBHackers",
-        "summary": "A previously undocumented Android remote access trojan is being distributed as a utility app called File Manager. Researcher Anurag (@Malwarehunterr) found it during threat hunting on December 26. The",
+        "title": "NVIDIA RTX 50 vs. AMD RX 9000 vs. Intel Arc B-Series Linux Performance For EOY2026",
+        "date": "Tue, 29 Dec 2026 10:00:49 -0500",
+        "url": "https://www.phoronix.com/review/linux-graphics-eoy2026",
+        "source": "Phoronix",
+        "summary": "For those wondering how the latest NVIDIA GeForce RTX 50, AMD Radeon RX 9000 series, and Intel Arc Battlemage graphics cards are competing under Linux with the very latest drivers, here is a year-end ",
         "cve": []
     },
     {
-        "title": "Choosing a Healthcare WAF in 2027: 10 Top Solutions",
-        "date": "Mon, 28 Dec 2026 07:26:19 +0000",
-        "url": "https://gbhackers.com/waf-for-healthcare/",
-        "source": "GBHackers",
-        "summary": "Healthcare has quietly become a web-and-API business. Patient portals, telehealth platforms, appointment and billing systems, and the FHIR APIs that stitch records between providers all face the inter",
+        "title": "NTFS3 Driver Sees Fixes & New Improvements With Linux 7.5",
+        "date": "Tue, 29 Dec 2026 08:13:40 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.5-NTFS3",
+        "source": "Phoronix",
+        "summary": "Following the merge request last week for improvements to the modern NTFS kernel driver for Linux 7.5, merged this week are improvements to the existing NTFS3 read/write kernel driver maintained by Pa",
         "cve": []
     },
     {
-        "title": "10 WAF Solutions Startups Should Shortlist in 2027",
-        "date": "Mon, 28 Dec 2026 07:24:24 +0000",
-        "url": "https://gbhackers.com/waf-for-startups/",
-        "source": "GBHackers",
-        "summary": "A startup’s web application firewall has to solve a puzzle the startup itself embodies: protect a product that is changing weekly, built largely on APIs, hosted in the cloud, and watched over by engin",
+        "title": "Ur Project Achieving Up To 54% Faster Performance With -O3, PGO + LTO Optimizations",
+        "date": "Tue, 29 Dec 2026 06:22:19 -0500",
+        "url": "https://www.phoronix.com/news/Ur-Project-PGO-LTO",
+        "source": "Phoronix",
+        "summary": "Taking shape this year has been a new Linux distribution initiative led by a former Intel Clear Linux architect. That is The Ur Project and its Sandcastle general purpose OS. Similar to the nice perfo",
         "cve": []
     },
     {
-        "title": "Enterprise WAF in 2027: 10 Leading Solutions Ranked",
-        "date": "Mon, 28 Dec 2026 07:21:45 +0000",
-        "url": "https://gbhackers.com/enterprise-waf/",
-        "source": "GBHackers",
-        "summary": "At enterprise scale a web application firewall is no longer a single shield in front of a single site it is a programme. It has to protect hundreds of applications and APIs across data centres and mul",
+        "title": "Zlib Modernization Off To A \"Good Start\" In Linux 7.5, More Coming In Linux 7.6",
+        "date": "Tue, 29 Dec 2026 06:11:02 -0500",
+        "url": "https://www.phoronix.com/news/Zlib-Modernization-LInux-7.5",
+        "source": "Phoronix",
+        "summary": "As covered a few weeks ago on Phoronix, patches have been floating about for updating Zlib's DEFLATE code to advance it beyond its late 1990s state. Yes, the Zlib code in the kernel hadn't been update",
         "cve": []
     },
     {
-        "title": "WAF for Small Businesses in 2027: 10 Solutions Reviewed",
-        "date": "Mon, 28 Dec 2026 07:16:14 +0000",
-        "url": "https://gbhackers.com/waf-for-small-business/",
-        "source": "GBHackers",
-        "summary": "A web application firewall is the thing standing between a small business’s website or web app and the constant background noise of the internet the bots probing for weak logins, the injection attempt",
+        "title": "Con Kolivas Posts New MuQSS Scheduler Patches For The Linux Kernel",
+        "date": "Tue, 29 Dec 2026 05:58:18 -0500",
+        "url": "https://www.phoronix.com/news/MuQSS-Linux-7.4-ck2",
+        "source": "Phoronix",
+        "summary": "A big surprise this year was Con Kolivas returning to Linux kernel development in maintaining his various out-of-tree patches. He revived his \"-ck\" patchset and his work on the MuQSS scheduler that ev",
         "cve": []
     },
     {
-        "title": "Wordfence Reveals 3,739 WordPress Flaws, Including 401 High-Threat Vulnerabilities",
-        "date": "Mon, 28 Dec 2026 07:13:50 +0000",
-        "url": "https://gbhackers.com/wordpress-vulnerability-landscape/",
-        "source": "GBHackers",
-        "summary": "Wordfence&#8217;s Q3 2026 WordPress Threat Intelligence Report shows a sharp rise in vulnerability disclosures. The company cataloged 3,739 new flaws, up 80.4% from the previous quarter. Of these, 401",
+        "title": "Linux 7.5 Speeding Up IOremap, vmalloc & vmap With Contiguous Memory",
+        "date": "Tue, 29 Dec 2026 05:45:06 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.5-ioremap-vmalloc-vmap",
+        "source": "Phoronix",
+        "summary": "In addition to the Core MM pull last week introducing MGLRU-FG for better performance, there was another interesting memory management change also benefiting performance for Linux 7.5 that I initially",
+        "cve": []
+    },
+    {
+        "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
+        "date": "Mon, 28 Dec 2026 20:47:58 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.5-USB",
+        "source": "Phoronix",
+        "summary": "Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the ",
+        "cve": []
+    },
+    {
+        "title": "Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit",
+        "date": "Mon, 28 Dec 2026 15:15:06 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.5-Staging",
+        "source": "Phoronix",
+        "summary": "The Linux kernel's staging area with the drivers/staging/ directory has long been where drivers still being reworked and cleaned-up live until being ready to being promoted to the appropriate Linux ke",
+        "cve": []
+    },
+    {
+        "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
+        "date": "Mon, 28 Dec 2026 11:51:43 -0500",
+        "url": "https://www.phoronix.com/review/apple-m6-macos-linux",
+        "source": "Phoronix",
+        "summary": "Released last week was the Aurora Silicon Beta with Apple M1 to M6 coverage as quite an AI engineering feat. While Asahi Linux is only supporting M3 and older and Gravity Linux rolled out M4 support e",
+        "cve": []
+    },
+    {
+        "title": "OpenSSH 10.7 Released, More Frequent Releases Expected Due To AI Security Reports",
+        "date": "Mon, 28 Dec 2026 09:01:48 -0500",
+        "url": "https://www.phoronix.com/news/OpenSSH-10.7-Released",
+        "source": "Phoronix",
+        "summary": "OpenSSH 10.7 is out today as the newest version of the widely-used SSH client/server code. OpenSSH 10.7 follows a surge in recent AI security bug reports. This increase in security tickets is also lea",
         "cve": []
     }
 ]
