@@ -1,5 +1,21 @@
 [
     {
+        "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+        "date": "Tue, 29 Dec 2026 15:36:45 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+        "source": "BleepingComputer",
+        "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+        "cve": []
+    },
+    {
+        "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+        "date": "Tue, 29 Dec 2026 14:17:32 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+        "source": "BleepingComputer",
+        "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+        "cve": []
+    },
+    {
         "title": "Wyoming declares state of emergency after flood of cyberattacks",
         "date": "Tue, 29 Dec 2026 11:32:43 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
@@ -64,19 +80,11 @@
         "cve": []
     },
     {
-        "title": "Blackboard confirms security breach behind global LMS outage",
-        "date": "Mon, 28 Dec 2026 16:37:41 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-        "source": "BleepingComputer",
-        "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-        "cve": []
-    },
-    {
-        "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-        "date": "Mon, 28 Dec 2026 14:59:35 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-        "source": "BleepingComputer",
-        "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+        "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+        "date": "Wed, 30 Dec 2026 08:08:42 +0530",
+        "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+        "source": "The Hacker News",
+        "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way i",
         "cve": []
     },
     {
@@ -152,11 +160,91 @@
         "cve": []
     },
     {
-        "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-        "date": "Tue, 29 Dec 2026 09:37:44 +0530",
-        "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-        "source": "The Hacker News",
-        "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.\n\nA test build released on Sunday s",
+        "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password",
+        "date": "Wed, 30 Dec 2026 02:33:22 +0000",
+        "url": "https://cybersecuritynews.com/linux-glibc-privilege-escalation/",
+        "source": "CyberSecurityNews",
+        "summary": "A vulnerability in the GNU C Library, or glibc, lets a user with limited access gain root privileges on affected Linux systems without entering an administrator password. Wakefield researchers demonst",
+        "cve": []
+    },
+    {
+        "title": "Google Gemini Hacked – Attackers Steal Data from Two Gemini 4 AI Models",
+        "date": "Tue, 29 Dec 2026 16:36:27 +0000",
+        "url": "https://cybersecuritynews.com/google-gemini-hacked/",
+        "source": "CyberSecurityNews",
+        "summary": "Google has confirmed that an intruder broke into a cloud testing environment over Christmas and copied code belonging to two of its Gemini 4 AI models. The company says it has found no sign that custo",
+        "cve": []
+    },
+    {
+        "title": "Critical Apache ActiveMQ Flaw Lets Hackers Execute Malicious Code Without Login",
+        "date": "Tue, 29 Dec 2026 11:14:58 +0000",
+        "url": "https://cybersecuritynews.com/apache-activemq-flaw/",
+        "source": "CyberSecurityNews",
+        "summary": "Apache has disclosed a critical vulnerability in Apache ActiveMQ Classic that could let a remote attacker run malicious code without logging in. The flaw, tracked as CVE-2026-149118, affects brokers r",
+        "cve": []
+    },
+    {
+        "title": "Halo Confirms Hackers Actively Exploiting Halo2Shell 0-Day Vulnerability",
+        "date": "Tue, 29 Dec 2026 10:31:12 +0000",
+        "url": "https://cybersecuritynews.com/halo2shell-0-day-exploit/",
+        "source": "CyberSecurityNews",
+        "summary": "Halo Service Solutions confirmed on December 28, 2026, that attackers had exploited the Halo2Shell zero-day vulnerability on some unpatched, self-hosted Halo instances. The flaw affects Halo’s ticket ",
+        "cve": []
+    },
+    {
+        "title": "Top 10 Best Data Privacy Management Software in 2027 [Ranked & Scored]",
+        "date": "Tue, 29 Dec 2026 10:19:24 +0000",
+        "url": "https://cybersecuritynews.com/best-data-privacy-management/",
+        "source": "CyberSecurityNews",
+        "summary": "Privacy stopped being a policy problem and became a data-engineering problem: you cannot fulfill a deletion request against data you cannot find, and in 2027 more US states, deeper AI-governance rules",
+        "cve": []
+    },
+    {
+        "title": "Hackers Exploit Critical Citrix XenMobile Flaw to Take Over Enterprise Servers Without Login",
+        "date": "Tue, 29 Dec 2026 09:22:12 +0000",
+        "url": "https://cybersecuritynews.com/citrix-xenmobile-flaw/",
+        "source": "CyberSecurityNews",
+        "summary": "Citrix has confirmed that attackers are exploiting a critical flaw in Citrix Endpoint Management XenMobile Server, the software businesses run on their own servers to manage employee devices. The flaw",
+        "cve": []
+    },
+    {
+        "title": "13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services",
+        "date": "Tue, 29 Dec 2026 08:56:13 +0000",
+        "url": "https://cybersecuritynews.com/linux-firewalls-bypass-flaw/",
+        "source": "CyberSecurityNews",
+        "summary": "The BunkerBuster flaw (CVE-2026-157642) exploits Linux IPv6 traffic handling to let remote attackers access services blocked by server firewalls. Researchers demonstrated the bypass on Ubuntu and Arch",
+        "cve": []
+    },
+    {
+        "title": "AI Code Review Tools in 2027: 10 Leaders Scored",
+        "date": "Tue, 29 Dec 2026 08:15:10 +0000",
+        "url": "https://cybersecuritynews.com/ai-code-review-tools/",
+        "source": "CyberSecurityNews",
+        "summary": "In a mature software organisation, the pull request is the last checkpoint before code becomes someone else’s problem. It is where a colleague asks whether the change is correct, whether it is safe, a",
+        "cve": []
+    },
+    {
+        "title": "AhnLab Warns of Suspected AI-Assisted Attacks Stealing Cloud Credentials and Corporate Data",
+        "date": "Tue, 29 Dec 2026 08:02:31 +0000",
+        "url": "https://cybersecuritynews.com/ai-assisted-attacks/",
+        "source": "CyberSecurityNews",
+        "summary": "AhnLab has warned that attackers are stealing cloud credentials from internet-facing servers and using legitimate cloud services to take corporate data. In a December 28 report, the security company s",
+        "cve": []
+    },
+    {
+        "title": "Hackers Exploit Ansible Galaxy Zero-Day to Target Cloud Keys and GitHub Access Tokens",
+        "date": "Tue, 29 Dec 2026 06:28:51 +0000",
+        "url": "https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day/",
+        "source": "CyberSecurityNews",
+        "summary": "An attacker exploited a previously unknown flaw in Ansible Galaxy, the public registry for Ansible automation collections and roles, according to security firm Lava. The intrusion reportedly began on ",
+        "cve": []
+    },
+    {
+        "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+        "date": "Tue, 29 Dec 2026 23:17:21 +0000",
+        "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+        "source": "krebsonsecurity",
+        "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despi",
         "cve": []
     },
     {
@@ -232,11 +320,21 @@
         "cve": []
     },
     {
-        "title": "Want to Rent an Internet Address at the White House?",
-        "date": "Thu, 05 Nov 2026 04:36:17 +0000",
-        "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-        "source": "krebsonsecurity",
-        "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts war",
+        "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution",
+        "date": "Tue, 29 Dec 2026 19:11:15 +0000",
+        "url": "https://gbhackers.com/bytedance-ui-tars-vulnerability/",
+        "source": "GBHackers",
+        "summary": "Attackers are exploiting a maximum-severity flaw in ByteDance&#8217;s open-source UI-TARS-desktop. It lets anyone who can reach an exposed MCP server run commands on a developer&#8217;s machine withou",
+        "cve": [
+            "CVE-2026-81735"
+        ]
+    },
+    {
+        "title": "13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services",
+        "date": "Tue, 29 Dec 2026 18:37:13 +0000",
+        "url": "https://gbhackers.com/linux-firewall-flaw/",
+        "source": "GBHackers",
+        "summary": "Researchers at Ikotas Labs have disclosed BunkerBuster, a Linux kernel IPv6 flaw tracked as CVE-2026-157642. It lets a remote attacker reach services that a host firewall explicitly blocks from extern",
         "cve": []
     },
     {
@@ -301,102 +399,6 @@
         "url": "https://gbhackers.com/post-quantum-cryptography-migration-guide/",
         "source": "GBHackers",
         "summary": "New York, United States, December 27th, 2026, CyberNewswire Cryptography Consulting LLC today released the Post-Quantum Transition Guide, a free resource to help organizations plan their migration to ",
-        "cve": []
-    },
-    {
-        "title": "CaravanCrawler AI Agents Scan 9,378 Hosts and Gain Access to 37 Systems Across Uzbekistan",
-        "date": "Mon, 28 Dec 2026 12:44:47 +0000",
-        "url": "https://gbhackers.com/caravancrawler-ai-agents/",
-        "source": "GBHackers",
-        "summary": "An AI-driven intrusion campaign against Uzbekistan. The operator, tracked as CaravanCrawler, ran an open-source penetration-testing framework against the country&#8217;s whole internet-facing address ",
-        "cve": []
-    },
-    {
-        "title": "Hackers Spread ValleyRAT Through Telegram Messages to Spy on Windows Users",
-        "date": "Mon, 28 Dec 2026 11:14:43 +0000",
-        "url": "https://gbhackers.com/valleyrat-malware-campaign/",
-        "source": "GBHackers",
-        "summary": "A Silver Fox-linked campaign in October 2026 that delivers the ValleyRAT backdoor through Telegram phishing messages. The victim was in Belarus, a country earlier Silver Fox operations had not targete",
-        "cve": []
-    },
-    {
-        "title": "NVIDIA RTX 50 vs. AMD RX 9000 vs. Intel Arc B-Series Linux Performance For EOY2026",
-        "date": "Tue, 29 Dec 2026 10:00:49 -0500",
-        "url": "https://www.phoronix.com/review/linux-graphics-eoy2026",
-        "source": "Phoronix",
-        "summary": "For those wondering how the latest NVIDIA GeForce RTX 50, AMD Radeon RX 9000 series, and Intel Arc Battlemage graphics cards are competing under Linux with the very latest drivers, here is a year-end ",
-        "cve": []
-    },
-    {
-        "title": "NTFS3 Driver Sees Fixes & New Improvements With Linux 7.5",
-        "date": "Tue, 29 Dec 2026 08:13:40 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-NTFS3",
-        "source": "Phoronix",
-        "summary": "Following the merge request last week for improvements to the modern NTFS kernel driver for Linux 7.5, merged this week are improvements to the existing NTFS3 read/write kernel driver maintained by Pa",
-        "cve": []
-    },
-    {
-        "title": "Ur Project Achieving Up To 54% Faster Performance With -O3, PGO + LTO Optimizations",
-        "date": "Tue, 29 Dec 2026 06:22:19 -0500",
-        "url": "https://www.phoronix.com/news/Ur-Project-PGO-LTO",
-        "source": "Phoronix",
-        "summary": "Taking shape this year has been a new Linux distribution initiative led by a former Intel Clear Linux architect. That is The Ur Project and its Sandcastle general purpose OS. Similar to the nice perfo",
-        "cve": []
-    },
-    {
-        "title": "Zlib Modernization Off To A \"Good Start\" In Linux 7.5, More Coming In Linux 7.6",
-        "date": "Tue, 29 Dec 2026 06:11:02 -0500",
-        "url": "https://www.phoronix.com/news/Zlib-Modernization-LInux-7.5",
-        "source": "Phoronix",
-        "summary": "As covered a few weeks ago on Phoronix, patches have been floating about for updating Zlib's DEFLATE code to advance it beyond its late 1990s state. Yes, the Zlib code in the kernel hadn't been update",
-        "cve": []
-    },
-    {
-        "title": "Con Kolivas Posts New MuQSS Scheduler Patches For The Linux Kernel",
-        "date": "Tue, 29 Dec 2026 05:58:18 -0500",
-        "url": "https://www.phoronix.com/news/MuQSS-Linux-7.4-ck2",
-        "source": "Phoronix",
-        "summary": "A big surprise this year was Con Kolivas returning to Linux kernel development in maintaining his various out-of-tree patches. He revived his \"-ck\" patchset and his work on the MuQSS scheduler that ev",
-        "cve": []
-    },
-    {
-        "title": "Linux 7.5 Speeding Up IOremap, vmalloc & vmap With Contiguous Memory",
-        "date": "Tue, 29 Dec 2026 05:45:06 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-ioremap-vmalloc-vmap",
-        "source": "Phoronix",
-        "summary": "In addition to the Core MM pull last week introducing MGLRU-FG for better performance, there was another interesting memory management change also benefiting performance for Linux 7.5 that I initially",
-        "cve": []
-    },
-    {
-        "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
-        "date": "Mon, 28 Dec 2026 20:47:58 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-USB",
-        "source": "Phoronix",
-        "summary": "Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the ",
-        "cve": []
-    },
-    {
-        "title": "Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit",
-        "date": "Mon, 28 Dec 2026 15:15:06 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-Staging",
-        "source": "Phoronix",
-        "summary": "The Linux kernel's staging area with the drivers/staging/ directory has long been where drivers still being reworked and cleaned-up live until being ready to being promoted to the appropriate Linux ke",
-        "cve": []
-    },
-    {
-        "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
-        "date": "Mon, 28 Dec 2026 11:51:43 -0500",
-        "url": "https://www.phoronix.com/review/apple-m6-macos-linux",
-        "source": "Phoronix",
-        "summary": "Released last week was the Aurora Silicon Beta with Apple M1 to M6 coverage as quite an AI engineering feat. While Asahi Linux is only supporting M3 and older and Gravity Linux rolled out M4 support e",
-        "cve": []
-    },
-    {
-        "title": "OpenSSH 10.7 Released, More Frequent Releases Expected Due To AI Security Reports",
-        "date": "Mon, 28 Dec 2026 09:01:48 -0500",
-        "url": "https://www.phoronix.com/news/OpenSSH-10.7-Released",
-        "source": "Phoronix",
-        "summary": "OpenSSH 10.7 is out today as the newest version of the widely-used SSH client/server code. OpenSSH 10.7 follows a surge in recent AI security bug reports. This increase in security tickets is also lea",
         "cve": []
     }
 ]
