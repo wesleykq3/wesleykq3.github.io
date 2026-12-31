@@ -1,5 +1,37 @@
 [
     {
+        "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+        "date": "Thu, 31 Dec 2026 11:14:11 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+        "source": "BleepingComputer",
+        "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+        "cve": []
+    },
+    {
+        "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+        "date": "Thu, 31 Dec 2026 10:49:47 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+        "source": "BleepingComputer",
+        "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+        "cve": []
+    },
+    {
+        "title": "Zoho confirms data breach after hackers compromise employee accounts",
+        "date": "Thu, 31 Dec 2026 09:45:30 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+        "source": "BleepingComputer",
+        "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+        "cve": []
+    },
+    {
+        "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+        "date": "Thu, 31 Dec 2026 03:15:23 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+        "source": "BleepingComputer",
+        "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files",
+        "cve": []
+    },
+    {
         "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
         "date": "Wed, 30 Dec 2026 17:47:28 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
@@ -48,35 +80,43 @@
         "cve": []
     },
     {
-        "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-        "date": "Wed, 30 Dec 2026 04:16:32 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-        "source": "BleepingComputer",
-        "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+        "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+        "date": "Thu, 31 Dec 2026 20:47:26 +0530",
+        "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+        "source": "The Hacker News",
+        "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.\n\nAccording to the virtual n",
         "cve": []
     },
     {
-        "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-        "date": "Wed, 30 Dec 2026 03:14:11 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-        "source": "BleepingComputer",
-        "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the ",
+        "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+        "date": "Thu, 31 Dec 2026 17:24:01 +0530",
+        "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+        "source": "The Hacker News",
+        "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.\n\n\"Last night we became aw",
         "cve": []
     },
     {
-        "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-        "date": "Tue, 29 Dec 2026 15:36:45 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-        "source": "BleepingComputer",
-        "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+        "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+        "date": "Thu, 31 Dec 2026 14:21:31 +0530",
+        "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+        "source": "The Hacker News",
+        "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.\n\nThe AI behemoth detected and successfully bloc",
         "cve": []
     },
     {
-        "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-        "date": "Tue, 29 Dec 2026 14:17:32 -0500",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-        "source": "BleepingComputer",
-        "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+        "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+        "date": "Thu, 31 Dec 2026 14:18:35 +0530",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+        "source": "The Hacker News",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Expl",
+        "cve": []
+    },
+    {
+        "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+        "date": "Thu, 31 Dec 2026 14:04:19 +0530",
+        "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+        "source": "The Hacker News",
+        "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.\n\nTo that end, the tech giant said it's r",
         "cve": []
     },
     {
@@ -117,46 +157,6 @@
         "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
         "source": "The Hacker News",
         "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.\n\nThe list of cr",
-        "cve": []
-    },
-    {
-        "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-        "date": "Wed, 30 Dec 2026 17:12:48 +0530",
-        "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-        "source": "The Hacker News",
-        "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.\n\nAcco",
-        "cve": []
-    },
-    {
-        "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-        "date": "Wed, 30 Dec 2026 13:27:59 +0530",
-        "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-        "source": "The Hacker News",
-        "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 9",
-        "cve": []
-    },
-    {
-        "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-        "date": "Wed, 30 Dec 2026 10:48:45 +0530",
-        "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-        "source": "The Hacker News",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploi",
-        "cve": []
-    },
-    {
-        "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-        "date": "Wed, 30 Dec 2026 08:08:42 +0530",
-        "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-        "source": "The Hacker News",
-        "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way i",
-        "cve": []
-    },
-    {
-        "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-        "date": "Tue, 29 Dec 2026 21:41:48 +0530",
-        "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-        "source": "The Hacker News",
-        "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber",
         "cve": []
     },
     {
@@ -240,83 +240,139 @@
         "cve": []
     },
     {
-        "title": "Critical UniFi OS Vulnerability Lets Hackers Access Devices Without Authentication",
-        "date": "Wed, 30 Dec 2026 14:29:35 +0000",
-        "url": "https://gbhackers.com/critical-unifi-os-vulnerability/",
+        "title": "SynkLoader Malware Steals 43.8GB of Corporate Data Through Fake IT Support Attacks",
+        "date": "Thu, 31 Dec 2026 13:29:45 +0000",
+        "url": "https://gbhackers.com/synkloader-malware/",
         "source": "GBHackers",
-        "summary": "Ubiquiti has disclosed a critical UniFi OS vulnerability that could let an attacker with network access bypass authentication and gain unauthorized access to an affected host device. Tracked as CVE-20",
+        "summary": "A fake IT support campaign delivered SynkLoader variants and let attackers pull about 43.8 GB of corporate data into cloud storage. Researcher Or Cohen tracked the activity between Nov. 20 and Dec. 10",
         "cve": []
     },
     {
-        "title": "Hackers Use Fake Chrome Updater to Steal Mac Passwords and Control Browsers Remotely",
-        "date": "Wed, 30 Dec 2026 13:37:58 +0000",
-        "url": "https://gbhackers.com/fake-chrome-updater/",
+        "title": "GitHub Actions Security Flaw Triggers Temporary Service Disruption",
+        "date": "Thu, 31 Dec 2026 13:15:31 +0000",
+        "url": "https://gbhackers.com/github-actions-security-flaw/",
         "source": "GBHackers",
-        "summary": "Jamf Threat Labs has uncovered RPG Stealer, a Developer ID-signed macOS infostealer and remote access tool that poses as a Google Chrome updater. It steals credentials and wallets, and it also gives o",
+        "summary": "GitHub Actions experienced reduced availability after GitHub moved to contain a potential security issue that could have allowed an attacker to compromise certain workflows. In a December 31 post on X",
         "cve": []
     },
     {
-        "title": "RBI Directs Indian Banks to Test Defenses Against Cyberattacks and Financial Fraud",
-        "date": "Wed, 30 Dec 2026 11:54:09 +0000",
-        "url": "https://gbhackers.com/indian-banks-to-test-defenses-against-cyberattacks/",
+        "title": "Claude Desktop Sends Private Chat Titles and Account IDs to Third-Party Fraud Tracker",
+        "date": "Thu, 31 Dec 2026 13:07:38 +0000",
+        "url": "https://gbhackers.com/claude-desktop-sends-private-chat-titles/",
         "source": "GBHackers",
-        "summary": "The Reserve Bank of India has directed banks to simulate more than two dozen cyberattack and financial fraud scenarios to assess how well they can protect customer data, funds and critical payment ser",
+        "summary": "Anthropic’s Claude Desktop application for macOS sent a private conversation title, an account identifier, and device fingerprinting data to fraud detection provider Sift Science, according to cache e",
         "cve": []
     },
     {
-        "title": "BunkerBuster Linux Kernel Flaw Allows Attackers to Bypass Firewalls and Access Protected Services",
-        "date": "Wed, 30 Dec 2026 11:42:41 +0000",
-        "url": "https://gbhackers.com/bunkerbuster-linux-kernel-flaw/",
+        "title": "DisnyLoggerr Advertises VPN, RDP and Domain Admin Access Alongside 996 C2 Sessions",
+        "date": "Thu, 31 Dec 2026 12:29:49 +0000",
+        "url": "https://gbhackers.com/disnyloggerr-access-sale/",
         "source": "GBHackers",
-        "summary": "Researchers disclosed BunkerBuster on December 28, 2026, a Linux kernel vulnerability that can let remote attackers reach services blocked by a host firewall. Tracked as CVE-2026-157642, the flaw affe",
+        "summary": "A newly created BreachForums account, DisnyLoggerr, is marketing corporate network access and a command-and-control panel. The account was created on December 24, 2026, and quickly posted listings tie",
         "cve": []
     },
     {
-        "title": "Microsoft Warns iOS 27 Connectivity Assist Can Bypass Defender Web Protection",
-        "date": "Wed, 30 Dec 2026 11:34:56 +0000",
-        "url": "https://gbhackers.com/microsoft-warns-ios-27-connectivity-assist/",
+        "title": "Google to Upgrade Android Network Security to Defend Against Quantum Computing Attacks",
+        "date": "Thu, 31 Dec 2026 12:16:23 +0000",
+        "url": "https://gbhackers.com/google-to-upgrade-android-network-security/",
         "source": "GBHackers",
-        "summary": "Microsoft has warned that websites blocked by Defender for Endpoint Web Protection can still open on iPhones running iOS 27 when Apple’s Connectivity Assist is enabled. The issue can leave phishing pa",
+        "summary": "Google will upgrade Android’s network security to protect encrypted app traffic against future quantum computing attacks. The company announced the transition on December 29, with hybrid post-quantum ",
         "cve": []
     },
     {
-        "title": "Fortinet Uncovers Malicious Chrome and Edge Extensions That Steal Banking Credentials and OTPs",
-        "date": "Wed, 30 Dec 2026 10:54:23 +0000",
-        "url": "https://gbhackers.com/malicious-browser-extensions-3/",
+        "title": "Crypto.com Customer Transaction Data at Risk Following ScyllaDB Cyberattack",
+        "date": "Thu, 31 Dec 2026 12:02:54 +0000",
+        "url": "https://gbhackers.com/crypto-com-customer-transaction-data-at-risk/",
         "source": "GBHackers",
-        "summary": "FortiGuard Labs has documented a multistage campaign that installs a malicious browser extension and a remote-access module. Together they steal banking credentials, cookies and one-time passwords (OT",
+        "summary": "Crypto.com said transaction data belonging to its Exchange customers may have been affected by a security incident at ScyllaDB, one of its third-party service providers. In a statement attributed to C",
         "cve": []
     },
     {
-        "title": "Jio Payments Bank Suffers Cyberattack, Hackers Reportedly Steal ₹3.63 Crore",
-        "date": "Wed, 30 Dec 2026 09:15:41 +0000",
-        "url": "https://gbhackers.com/jio-payments-bank-suffers-cyberattack/",
+        "title": "CISA Warns of 8 Actively Exploited Vulnerabilities in VMware, Trellix, and PaperCut",
+        "date": "Thu, 31 Dec 2026 11:52:14 +0000",
+        "url": "https://gbhackers.com/cisa-warns-vulnerabilities-in-vmware-trellix-and-papercut/",
         "source": "GBHackers",
-        "summary": "Jio Financial Services confirmed a cyberattack affecting a third-party system used by its wholly owned subsidiary, Jio Payments Bank. Media reports citing a police complaint said unidentified attacker",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency added eight actively exploited vulnerabilities to its Known Exploited Vulnerabilities Catalog on December 30, 2026. The update covers four Pap",
         "cve": []
     },
     {
-        "title": "Hackers Exploit Multiple PaperCut Zero-Day Vulnerabilities to Execute Code Remotely",
-        "date": "Wed, 30 Dec 2026 07:01:21 +0000",
-        "url": "https://gbhackers.com/hackers-exploit-multiple-papercut-zero-day-vulnerabilities/",
+        "title": "Hackers Use Google Ads to Deliver iPhone Exploit Kits Through Fake Streaming Sites",
+        "date": "Thu, 31 Dec 2026 11:18:43 +0000",
+        "url": "https://gbhackers.com/google-ads-abuse/",
         "source": "GBHackers",
-        "summary": "Attackers chained up to four zero-day vulnerabilities to execute code remotely on internet-facing PaperCut Application Servers before fixes became available. PaperCut released NG and MF versions 26.0.",
+        "summary": "A financially motivated operator is using Google display ads to push iPhone exploit kits through fake streaming sites. The kits install a data stealer that iVerify tracks as P7. On December 29, 2026, ",
         "cve": []
     },
     {
-        "title": "Critical Laravel Livewire Vulnerability Enables Unauthenticated Remote Code Execution",
-        "date": "Wed, 30 Dec 2026 06:39:13 +0000",
-        "url": "https://gbhackers.com/critical-laravel-livewire-vulnerability/",
+        "title": "Flashpoint Warns State-Backed Cyber Threats Could Disrupt Critical Infrastructure in 2027",
+        "date": "Thu, 31 Dec 2026 10:42:20 +0000",
+        "url": "https://gbhackers.com/state-backed-cyber-threats/",
         "source": "GBHackers",
-        "summary": "Livewire maintainers have patched a critical vulnerability that could let unauthenticated attackers execute arbitrary PHP code on affected Laravel servers. The GitHub security advisory, published Dece",
+        "summary": "Flashpoint&#8217;s 2026 year-end analysis finds that geopolitical conflict drove hacktivist and state-linked cyber activity throughout the year. The firm expects the same dynamics, with a greater risk",
         "cve": []
     },
     {
-        "title": "Critical TP-Link Omada Controller Flaw Allows Unauthenticated Remote Code Execution",
-        "date": "Wed, 30 Dec 2026 06:23:08 +0000",
-        "url": "https://gbhackers.com/critical-tp-link-omada-controller-flaw/",
+        "title": "WhatsApp Can Track Users’ Relationships Without Reading Their Encrypted Messages",
+        "date": "Thu, 31 Dec 2026 10:32:38 +0000",
+        "url": "https://gbhackers.com/whatsapp-can-track-users-relationships/",
         "source": "GBHackers",
-        "summary": "TP-Link disclosed six vulnerabilities in its Omada Controller on December 29, 2026, including a critical flaw that allows an unauthenticated attacker to execute arbitrary code on an affected controlle",
+        "summary": "WhatsApp for Mac can record when users add a contact, how often they open that person’s profile, and whether they let messages disappear unread, according to research published by Symbolic Software on",
+        "cve": []
+    },
+    {
+        "title": "Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year",
+        "date": "Thu, 31 Dec 2026 10:23:33 -0500",
+        "url": "https://www.phoronix.com/review/intel-arc-battlemage-linux-2026",
+        "source": "Phoronix",
+        "summary": "Motivated by the recent, impressive performance gains for Intel's Jay compiler by default in Mesa 26.3, I ran some comparison benchmarks to see how far Intel Arc B-Series Battlemage performance has ev",
+        "cve": []
+    },
+    {
+        "title": "Security Vulnerabilities, Vibe Coding & Arch Linux Malware Topping 2026 Open-Source News",
+        "date": "Thu, 31 Dec 2026 09:35:38 -0500",
+        "url": "https://www.phoronix.com/news/Top-Linux-News-2026",
+        "source": "Phoronix",
+        "summary": "With 3,505 original news articles published so far this year on Phoronix, here is a look back at the most popular open-source and Linux news for the year. This year was dominated by AI-driven security",
+        "cve": []
+    },
+    {
+        "title": "Experimental Project Gets Debian User-Space Running On Google's Fuchsia",
+        "date": "Thu, 31 Dec 2026 09:27:51 -0500",
+        "url": "https://www.phoronix.com/news/Debian-On-Fuchsia",
+        "source": "Phoronix",
+        "summary": "In addition to Debian GNU/Linux, over the years we have seen interesting Debian adaptations like Debian GNU/kFreeBSD for the FreeBSD kernel with the Debian user-space and Debian GNU/Hurd. Another new,",
+        "cve": []
+    },
+    {
+        "title": "Claude AI Brought Linux On Late 1980s Sun Microsystems Workstations Back To Life",
+        "date": "Thu, 31 Dec 2026 06:59:23 -0500",
+        "url": "https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection",
+        "source": "Phoronix",
+        "summary": "While the Linux kernel has been dropping a lot of old hardware support this year due to falling into disrepair without active maintenance and being functionally obsolete while just leading to LLM nois",
+        "cve": []
+    },
+    {
+        "title": "ReactOS Now Has Better Support For Layered Windows, Aero Glass Effect Finally Working",
+        "date": "Thu, 31 Dec 2026 06:38:01 -0500",
+        "url": "https://www.phoronix.com/news/ReactOS-Layered-Windows",
+        "source": "Phoronix",
+        "summary": "Following the recent celebrations of ReactOS improving its modern hardware support and driver fixes, they have another celebration to mark on New Year's Eve: improved support for layered windows follo",
+        "cve": []
+    },
+    {
+        "title": "NVIDIA VA-API Driver \"Ultra Direct Edition\" Brings Zero-Copy Decoding, No CUDA",
+        "date": "Thu, 31 Dec 2026 06:30:19 -0500",
+        "url": "https://www.phoronix.com/news/NVIDIA-VA-API-Ultra-Direct",
+        "source": "Phoronix",
+        "summary": "While NVIDIA developed an open-source VA-API driver built atop Vulkan Video, coincidentally there is a major update to the open-source/third-party NVIDIA VA-API driver that originally provided VA-API ",
+        "cve": []
+    },
+    {
+        "title": "Linux 7.5 Introduces New Driver For RGB LEDs ON ASUS NVMe Enclosures",
+        "date": "Thu, 31 Dec 2026 06:15:50 -0500",
+        "url": "https://www.phoronix.com/news/ASUS-Aura-RGB-LED-Linux-7.5",
+        "source": "Phoronix",
+        "summary": "If you happen to have an ASUS ROG NVMe external enclosure like the ROG STRIX Arion, the \"asus-aura-scsi\" driver was merged for Linux 7.5 to allow controlling the RGB LED lighting with the device...",
         "cve": []
     },
     {
@@ -341,62 +397,6 @@
         "url": "https://www.phoronix.com/news/Box64-0.4.6-Released",
         "source": "Phoronix",
         "summary": "Box64 is out with a year-end release for this user-space x86_64 emulator that works across ARM64, RISC-V 64-bit, and LoongArch Linux systems. Box64 is one of the leading options for those wanting to r",
-        "cve": []
-    },
-    {
-        "title": "EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option",
-        "date": "Wed, 30 Dec 2026 16:08:16 -0500",
-        "url": "https://www.phoronix.com/news/EndeavourOS-Triton",
-        "source": "Phoronix",
-        "summary": "Before closing out the year, EndeavourOS is out with its new \"Triton\" release that brings a variety of improvements to this Arch Linux based distribution...",
-        "cve": []
-    },
-    {
-        "title": "Open-Source Nouveau + NVK Around 60% The Performance Of NVIDIA's Driver For 2026",
-        "date": "Wed, 30 Dec 2026 13:45:55 -0500",
-        "url": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
-        "source": "Phoronix",
-        "summary": "As part of my year-end benchmarking rituals tend to be a fresh look at open-source Nouveau graphics driver stack compared to the official NVIDIA Linux driver stack. Here is the 2026 edition at how the",
-        "cve": []
-    },
-    {
-        "title": "GNU Hurd Begins Seeing AI Contributions, Hurd Now Runs On Three Different Init Systems",
-        "date": "Wed, 30 Dec 2026 11:39:00 -0500",
-        "url": "https://www.phoronix.com/news/GNU-Hurd-Q3-2026",
-        "source": "Phoronix",
-        "summary": "While Q4 is drawing to a close tomorrow, the Q3 status report was published today for the GNU Hurd open-source project...",
-        "cve": []
-    },
-    {
-        "title": "Linux 7.5 Improves Support For 15 Year Old ASUS Transformer Tablets",
-        "date": "Wed, 30 Dec 2026 11:19:11 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-ASUS-TF-Tablets",
-        "source": "Phoronix",
-        "summary": "For those still hanging onto ASUS Transformer tablets/hybrids from the 2011~2012 era for those Android-focused devices, the mainline Linux 7.5 kernel coming out in 2027 is finally introducing some ASU",
-        "cve": []
-    },
-    {
-        "title": "Old Input Keypads & Mid-2000s Skype/VoIP Headset Drivers Retired In Linux 7.5",
-        "date": "Wed, 30 Dec 2026 10:53:04 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-Input",
-        "source": "Phoronix",
-        "summary": "Linux 7.5 input subsystem updates include the removals of some old device drivers...",
-        "cve": []
-    },
-    {
-        "title": "Linux 7.5 Shows Up To 4.2x Improvement From Scalability Enhancements For Dentry Refcounts",
-        "date": "Wed, 30 Dec 2026 06:56:18 -0500",
-        "url": "https://www.phoronix.com/news/Linux-7.5-Dentry-Refcounts",
-        "source": "Phoronix",
-        "summary": "Merged on Tuesday were some late patches for the Linux 7.5 merge window but were still honored by Linus Torvalds as they contain a nice improvement to some core kernel code. As Torvalds noted, \"I real",
-        "cve": []
-    },
-    {
-        "title": "Niri 26.12 Scrollable-Tiling Wayland Compositor Ships Latest Features",
-        "date": "Wed, 30 Dec 2026 06:37:08 -0500",
-        "url": "https://www.phoronix.com/news/Niri-26.12-Released",
-        "source": "Phoronix",
-        "summary": "Niri 26.12 released on Tuesday as the newest feature release for this scrollable-tiling Wayland compositor with its newest features for capping off 2026...",
         "cve": []
     }
 ]
