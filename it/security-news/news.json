@@ -80,6 +80,30 @@
         "cve": []
     },
     {
+        "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+        "date": "Thu, 31 Dec 2026 07:47:50 +0530",
+        "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+        "source": "The Hacker News",
+        "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures ",
+        "cve": []
+    },
+    {
+        "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+        "date": "Thu, 31 Dec 2026 06:48:44 +0530",
+        "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+        "source": "The Hacker News",
+        "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the busine",
+        "cve": []
+    },
+    {
+        "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+        "date": "Thu, 31 Dec 2026 06:44:13 +0530",
+        "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+        "source": "The Hacker News",
+        "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.\n\nThe activity involved Numa, an",
+        "cve": []
+    },
+    {
         "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
         "date": "Wed, 30 Dec 2026 20:48:58 +0530",
         "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
@@ -133,112 +157,6 @@
         "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
         "source": "The Hacker News",
         "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber",
-        "cve": []
-    },
-    {
-        "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-        "date": "Tue, 29 Dec 2026 21:41:45 +0530",
-        "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-        "source": "The Hacker News",
-        "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.\n\nIn a state",
-        "cve": []
-    },
-    {
-        "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-        "date": "Tue, 29 Dec 2026 21:37:53 +0530",
-        "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-        "source": "The Hacker News",
-        "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.\n",
-        "cve": []
-    },
-    {
-        "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-        "date": "Tue, 29 Dec 2026 18:16:39 +0530",
-        "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-        "source": "The Hacker News",
-        "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated ",
-        "cve": []
-    },
-    {
-        "title": "Hackers Hide Malware Servers in Nike and Facebook Logos to Steal iPhone Passwords",
-        "date": "Wed, 30 Dec 2026 12:50:55 +0000",
-        "url": "https://cybersecuritynews.com/hackers-hide-malware-servers-2/",
-        "source": "CyberSecurityNews",
-        "summary": "Hackers are hiding the addresses of servers that receive stolen iPhone passwords inside copies of Nike, Facebook and Telegram logos. The P7 iPhone stealer downloads the images from public cloud storag",
-        "cve": []
-    },
-    {
-        "title": "Hackers Use Stolen AWS Credentials to Hunt Cloud Secrets as AI Attack Infrastructure Emerges",
-        "date": "Wed, 30 Dec 2026 12:50:12 +0000",
-        "url": "https://cybersecuritynews.com/hackers-use-stolen-aws-credentials/",
-        "source": "CyberSecurityNews",
-        "summary": "Hackers used stolen Amazon Web Services (AWS) credentials from eight identities across four accounts, reading secrets and pulling cloud server startup data at a speed that points to automation. In the",
-        "cve": []
-    },
-    {
-        "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution",
-        "date": "Wed, 30 Dec 2026 11:35:20 +0000",
-        "url": "https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/",
-        "source": "CyberSecurityNews",
-        "summary": "Hackers are exploiting CVE-2026-81735, a critical vulnerability in ByteDance’s open-source UI-TARS project that lets attackers run commands on a developer’s machine without a password. VulnCheck’s adv",
-        "cve": [
-            "CVE-2026-81735"
-        ]
-    },
-    {
-        "title": "Hackers Breach Cybercrime Forum, Leak 14,435 Accounts and Thousands of Private Messages",
-        "date": "Wed, 30 Dec 2026 11:18:47 +0000",
-        "url": "https://cybersecuritynews.com/hackers-breach-cybercrime-forum/",
-        "source": "CyberSecurityNews",
-        "summary": "A hacker using the name dlresv published a database dump from Voided on December 28, 2026, exposing 14,435 accounts and thousands of private messages. The leak contained 14,079 message records, repres",
-        "cve": []
-    },
-    {
-        "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
-        "date": "Wed, 30 Dec 2026 11:03:59 +0000",
-        "url": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/",
-        "source": "CyberSecurityNews",
-        "summary": "Ubiquiti has released security updates for 10 UniFi OS vulnerabilities, including a critical login bypass that can give an attacker unauthorized access to a device. The issue, tracked as CVE-2026-1623",
-        "cve": []
-    },
-    {
-        "title": "Hackers Breach Mistral AI Coding Workspaces, Putting Source Code and API Keys at Risk",
-        "date": "Wed, 30 Dec 2026 10:29:57 +0000",
-        "url": "https://cybersecuritynews.com/mistral-ai-breach/",
-        "source": "CyberSecurityNews",
-        "summary": "Mistral AI confirmed that an unidentified intruder accessed a limited number of Vibe cloud workspaces in November 2026, putting customer source code, uploaded files, and API keys at risk. The French A",
-        "cve": []
-    },
-    {
-        "title": "Critical Cacti Zero-Day Could Give Hackers Full Admin Access Without a Password",
-        "date": "Wed, 30 Dec 2026 10:27:22 +0000",
-        "url": "https://cybersecuritynews.com/cacti-zero-day-vulnerability/",
-        "source": "CyberSecurityNews",
-        "summary": "A critical zero-day in Cacti, an open-source network monitoring tool, could let a remote attacker create a permanent administrator account without knowing an existing password. The flaw affects certai",
-        "cve": []
-    },
-    {
-        "title": "Microsoft Warns iOS 27 iPhones Can Open Phishing Sites Despite Defender Blocks",
-        "date": "Wed, 30 Dec 2026 10:23:01 +0000",
-        "url": "https://cybersecuritynews.com/ios-27-defender-phishing-blocks/",
-        "source": "CyberSecurityNews",
-        "summary": "Microsoft warned that iPhones running iOS 27 may open phishing and other blocked websites even when Microsoft Defender for Endpoint reports blocking them. The company linked the issue to Apple’s Conne",
-        "cve": []
-    },
-    {
-        "title": "Critical Laravel Livewire Vulnerability Allows Unauthenticated Remote Code Execution",
-        "date": "Wed, 30 Dec 2026 10:15:31 +0000",
-        "url": "https://cybersecuritynews.com/laravel-livewire-vulnerability/",
-        "source": "CyberSecurityNews",
-        "summary": "Livewire maintainers have patched a critical vulnerability that lets attackers run PHP code on vulnerable Laravel servers without signing in. The flaw affects Livewire 4.3.2 through 4.4.13 when an att",
-        "cve": []
-    },
-    {
-        "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
-        "date": "Wed, 30 Dec 2026 10:09:22 +0000",
-        "url": "https://cybersecuritynews.com/papercut-zero-day-flaws/",
-        "source": "CyberSecurityNews",
-        "summary": "Hackers exploited zero-day flaws in PaperCut NG and MF to run code on business print servers exposed to the internet. PaperCut released versions 26.0.8 and 25.0.15 on December 29, 2026, after confirmi",
         "cve": []
     },
     {
@@ -399,6 +317,86 @@
         "url": "https://gbhackers.com/critical-tp-link-omada-controller-flaw/",
         "source": "GBHackers",
         "summary": "TP-Link disclosed six vulnerabilities in its Omada Controller on December 29, 2026, including a critical flaw that allows an unauthenticated attacker to execute arbitrary code on an affected controlle",
+        "cve": []
+    },
+    {
+        "title": "GNU Hurd Achieves Booting In UEFI - Early Support Too For Booting From An NVMe SSD",
+        "date": "Wed, 30 Dec 2026 21:36:00 -0500",
+        "url": "https://www.phoronix.com/news/GNU-Hurd-NVMe-SSD-UEFI",
+        "source": "Phoronix",
+        "summary": "While it was only earlier today that the GNU Hurd Q3-2026 status report was published, hours later the Q4-2026 status report was publishes ahead of New Year's Eve. The major milestone this quarter is ",
+        "cve": []
+    },
+    {
+        "title": "Intel Graphics, NVIDIA Vera & Ryzen 9 9950X3D2 Topped 2026 For Linux Fans",
+        "date": "Wed, 30 Dec 2026 20:46:46 -0500",
+        "url": "https://www.phoronix.com/news/Top-Phoronix-Articles-2026",
+        "source": "Phoronix",
+        "summary": "So far this year on Phoronix were 229 original Linux hardware reviews / multi-page featured benchmark articles (a 230th still should be out tomorrow...) with a wide range of CPU, GPU, and other hardwa",
+        "cve": []
+    },
+    {
+        "title": "Box64 0.4.6 Released With Scalability Fixes, Better Non-4K Pagesize Handling",
+        "date": "Wed, 30 Dec 2026 19:05:06 -0500",
+        "url": "https://www.phoronix.com/news/Box64-0.4.6-Released",
+        "source": "Phoronix",
+        "summary": "Box64 is out with a year-end release for this user-space x86_64 emulator that works across ARM64, RISC-V 64-bit, and LoongArch Linux systems. Box64 is one of the leading options for those wanting to r",
+        "cve": []
+    },
+    {
+        "title": "EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option",
+        "date": "Wed, 30 Dec 2026 16:08:16 -0500",
+        "url": "https://www.phoronix.com/news/EndeavourOS-Triton",
+        "source": "Phoronix",
+        "summary": "Before closing out the year, EndeavourOS is out with its new \"Triton\" release that brings a variety of improvements to this Arch Linux based distribution...",
+        "cve": []
+    },
+    {
+        "title": "Open-Source Nouveau + NVK Around 60% The Performance Of NVIDIA's Driver For 2026",
+        "date": "Wed, 30 Dec 2026 13:45:55 -0500",
+        "url": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
+        "source": "Phoronix",
+        "summary": "As part of my year-end benchmarking rituals tend to be a fresh look at open-source Nouveau graphics driver stack compared to the official NVIDIA Linux driver stack. Here is the 2026 edition at how the",
+        "cve": []
+    },
+    {
+        "title": "GNU Hurd Begins Seeing AI Contributions, Hurd Now Runs On Three Different Init Systems",
+        "date": "Wed, 30 Dec 2026 11:39:00 -0500",
+        "url": "https://www.phoronix.com/news/GNU-Hurd-Q3-2026",
+        "source": "Phoronix",
+        "summary": "While Q4 is drawing to a close tomorrow, the Q3 status report was published today for the GNU Hurd open-source project...",
+        "cve": []
+    },
+    {
+        "title": "Linux 7.5 Improves Support For 15 Year Old ASUS Transformer Tablets",
+        "date": "Wed, 30 Dec 2026 11:19:11 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.5-ASUS-TF-Tablets",
+        "source": "Phoronix",
+        "summary": "For those still hanging onto ASUS Transformer tablets/hybrids from the 2011~2012 era for those Android-focused devices, the mainline Linux 7.5 kernel coming out in 2027 is finally introducing some ASU",
+        "cve": []
+    },
+    {
+        "title": "Old Input Keypads & Mid-2000s Skype/VoIP Headset Drivers Retired In Linux 7.5",
+        "date": "Wed, 30 Dec 2026 10:53:04 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.5-Input",
+        "source": "Phoronix",
+        "summary": "Linux 7.5 input subsystem updates include the removals of some old device drivers...",
+        "cve": []
+    },
+    {
+        "title": "Linux 7.5 Shows Up To 4.2x Improvement From Scalability Enhancements For Dentry Refcounts",
+        "date": "Wed, 30 Dec 2026 06:56:18 -0500",
+        "url": "https://www.phoronix.com/news/Linux-7.5-Dentry-Refcounts",
+        "source": "Phoronix",
+        "summary": "Merged on Tuesday were some late patches for the Linux 7.5 merge window but were still honored by Linus Torvalds as they contain a nice improvement to some core kernel code. As Torvalds noted, \"I real",
+        "cve": []
+    },
+    {
+        "title": "Niri 26.12 Scrollable-Tiling Wayland Compositor Ships Latest Features",
+        "date": "Wed, 30 Dec 2026 06:37:08 -0500",
+        "url": "https://www.phoronix.com/news/Niri-26.12-Released",
+        "source": "Phoronix",
+        "summary": "Niri 26.12 released on Tuesday as the newest feature release for this scrollable-tiling Wayland compositor with its newest features for capping off 2026...",
         "cve": []
     }
 ]
