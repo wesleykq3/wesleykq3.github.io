@@ -1,5 +1,13 @@
 [
     {
+        "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+        "date": "Thu, 31 Dec 2026 15:56:54 -0500",
+        "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+        "source": "BleepingComputer",
+        "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intellige",
+        "cve": []
+    },
+    {
         "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
         "date": "Thu, 31 Dec 2026 11:14:11 -0500",
         "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
@@ -72,11 +80,11 @@
         "cve": []
     },
     {
-        "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-        "date": "Wed, 30 Dec 2026 07:51:52 -0500",
-        "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-        "source": "BleepingComputer",
-        "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+        "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+        "date": "Fri, 01 Jan 2027 07:33:26 +0530",
+        "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+        "source": "The Hacker News",
+        "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build the",
         "cve": []
     },
     {
@@ -152,11 +160,83 @@
         "cve": []
     },
     {
-        "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-        "date": "Wed, 30 Dec 2026 20:37:26 +0530",
-        "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-        "source": "The Hacker News",
-        "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.\n\nThe list of cr",
+        "title": "Hackers Exploit iOS 27 Safari Flaws Using d0wnp0ur Exploit Kit to Steal iPhone Login Cookies",
+        "date": "Fri, 01 Jan 2027 03:53:22 +0000",
+        "url": "https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit/",
+        "source": "CyberSecurityNews",
+        "summary": "Hackers deployed the d0wnp0ur exploit kit on live websites about 14 hours after a researcher published code targeting an iOS 27 Safari vulnerability. The kit tries to steal iPhone login cookies, but r",
+        "cve": []
+    },
+    {
+        "title": "Zapier Confirms Data Breach Affecting Customer Records and Automation Configurations",
+        "date": "Fri, 01 Jan 2027 03:29:05 +0000",
+        "url": "https://cybersecuritynews.com/zapier-data-breach/",
+        "source": "CyberSecurityNews",
+        "summary": "Zapier has confirmed a data breach involving customer records and automated workflow settings. In a December 31 security bulletin, the company said an unauthorized third party used a staff account to ",
+        "cve": []
+    },
+    {
+        "title": "France Shuts Down Passport, ID and Tax Websites Amid Cyberattacks and Data Breach",
+        "date": "Thu, 31 Dec 2026 17:33:02 +0000",
+        "url": "https://cybersecuritynews.com/france-passport-and-tax-website-shutdown/",
+        "source": "CyberSecurityNews",
+        "summary": "France took its passport, national identity card and driver’s license website offline on Thursday, December 31, 2026, after confirming a data breach at France Titres. The government also shut down its",
+        "cve": []
+    },
+    {
+        "title": "GitHub Warns Security Flaw Could Let Hackers Hijack Actions Workflows",
+        "date": "Thu, 31 Dec 2026 17:20:01 +0000",
+        "url": "https://cybersecuritynews.com/github-actions-security-flaw/",
+        "source": "CyberSecurityNews",
+        "summary": "GitHub patched a security flaw that could have let attackers hijack some GitHub Actions workflows, the automated jobs developers use to test, build, and release software. The company temporarily reduc",
+        "cve": []
+    },
+    {
+        "title": "Google to Secure Android 12+ App Connections Against Future Quantum Computing Attacks",
+        "date": "Thu, 31 Dec 2026 12:54:07 +0000",
+        "url": "https://cybersecuritynews.com/android-post-quantum-secure/",
+        "source": "CyberSecurityNews",
+        "summary": "Google plans to bring quantum-resistant encryption to app connections on supported devices running Android 12 and later. The company is targeting January 2027 for a Google Play system update that will",
+        "cve": []
+    },
+    {
+        "title": "Hackers Pose as IT Support to Steal 43.8GB of Company Data in Just 80 Minutes",
+        "date": "Thu, 31 Dec 2026 12:20:15 +0000",
+        "url": "https://cybersecuritynews.com/hackers-pose-as-it-support/",
+        "source": "CyberSecurityNews",
+        "summary": "Hackers posing as IT support staff stole roughly 43.8 GB of company data in about 80 minutes during a Nov. 27, 2026, intrusion. They used Microsoft’s legitimate AzCopy utility to upload files to Azure",
+        "cve": []
+    },
+    {
+        "title": "Crypto.com Warns Customer Transaction Data May Be Exposed After ScyllaDB Hack",
+        "date": "Thu, 31 Dec 2026 12:11:54 +0000",
+        "url": "https://cybersecuritynews.com/crypto-com-scylladb-hack/",
+        "source": "CyberSecurityNews",
+        "summary": "Crypto.com warned on December 31 that transaction data belonging to some customers of its Exchange trading platform may have been exposed in a security incident at ScyllaDB, a third-party database pro",
+        "cve": []
+    },
+    {
+        "title": "Hacker Claims Access to 20 Corporate Networks, Puts 996 C2 Sessions Up for Sale",
+        "date": "Thu, 31 Dec 2026 12:05:54 +0000",
+        "url": "https://cybersecuritynews.com/corporate-networks/",
+        "source": "CyberSecurityNews",
+        "summary": "A hacker using the name DisnyLoggerr advertised access to networks associated with 20 organizations and separately offered a command-and-control (C2) panel that allegedly held 996 sessions. The listin",
+        "cve": []
+    },
+    {
+        "title": "Hackers Use Google Ads to Target iPhones With Malware That Steals Passwords and Crypto Wallets",
+        "date": "Thu, 31 Dec 2026 11:44:27 +0000",
+        "url": "https://cybersecuritynews.com/hackers-use-google-ads-to-target-iphones/",
+        "source": "CyberSecurityNews",
+        "summary": "Hackers used Google Display Ads to send iPhone users to a fake streaming website that could try to install password-stealing malware. The malware, tracked as P7, targets saved credentials, cryptocurre",
+        "cve": []
+    },
+    {
+        "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+        "date": "Thu, 31 Dec 2026 11:08:19 +0000",
+        "url": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/",
+        "source": "CyberSecurityNews",
+        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added eight actively exploited flaws to its Known Exploited Vulnerabilities Catalog on December 30, 2026. The update covers four vulner",
         "cve": []
     },
     {
@@ -317,86 +397,6 @@
         "url": "https://gbhackers.com/whatsapp-can-track-users-relationships/",
         "source": "GBHackers",
         "summary": "WhatsApp for Mac can record when users add a contact, how often they open that person’s profile, and whether they let messages disappear unread, according to research published by Symbolic Software on",
-        "cve": []
-    },
-    {
-        "title": "Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year",
-        "date": "Thu, 31 Dec 2026 10:23:33 -0500",
-        "url": "https://www.phoronix.com/review/intel-arc-battlemage-linux-2026",
-        "source": "Phoronix",
-        "summary": "Motivated by the recent, impressive performance gains for Intel's Jay compiler by default in Mesa 26.3, I ran some comparison benchmarks to see how far Intel Arc B-Series Battlemage performance has ev",
-        "cve": []
-    },
-    {
-        "title": "Security Vulnerabilities, Vibe Coding & Arch Linux Malware Topping 2026 Open-Source News",
-        "date": "Thu, 31 Dec 2026 09:35:38 -0500",
-        "url": "https://www.phoronix.com/news/Top-Linux-News-2026",
-        "source": "Phoronix",
-        "summary": "With 3,505 original news articles published so far this year on Phoronix, here is a look back at the most popular open-source and Linux news for the year. This year was dominated by AI-driven security",
-        "cve": []
-    },
-    {
-        "title": "Experimental Project Gets Debian User-Space Running On Google's Fuchsia",
-        "date": "Thu, 31 Dec 2026 09:27:51 -0500",
-        "url": "https://www.phoronix.com/news/Debian-On-Fuchsia",
-        "source": "Phoronix",
-        "summary": "In addition to Debian GNU/Linux, over the years we have seen interesting Debian adaptations like Debian GNU/kFreeBSD for the FreeBSD kernel with the Debian user-space and Debian GNU/Hurd. Another new,",
-        "cve": []
-    },
-    {
-        "title": "Claude AI Brought Linux On Late 1980s Sun Microsystems Workstations Back To Life",
-        "date": "Thu, 31 Dec 2026 06:59:23 -0500",
-        "url": "https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection",
-        "source": "Phoronix",
-        "summary": "While the Linux kernel has been dropping a lot of old hardware support this year due to falling into disrepair without active maintenance and being functionally obsolete while just leading to LLM nois",
-        "cve": []
-    },
-    {
-        "title": "ReactOS Now Has Better Support For Layered Windows, Aero Glass Effect Finally Working",
-        "date": "Thu, 31 Dec 2026 06:38:01 -0500",
-        "url": "https://www.phoronix.com/news/ReactOS-Layered-Windows",
-        "source": "Phoronix",
-        "summary": "Following the recent celebrations of ReactOS improving its modern hardware support and driver fixes, they have another celebration to mark on New Year's Eve: improved support for layered windows follo",
-        "cve": []
-    },
-    {
-        "title": "NVIDIA VA-API Driver \"Ultra Direct Edition\" Brings Zero-Copy Decoding, No CUDA",
-        "date": "Thu, 31 Dec 2026 06:30:19 -0500",
-        "url": "https://www.phoronix.com/news/NVIDIA-VA-API-Ultra-Direct",
-        "source": "Phoronix",
-        "summary": "While NVIDIA developed an open-source VA-API driver built atop Vulkan Video, coincidentally there is a major update to the open-source/third-party NVIDIA VA-API driver that originally provided VA-API ",
-        "cve": []
-    },
-    {
-        "title": "Linux 7.5 Introduces New Driver For RGB LEDs ON ASUS NVMe Enclosures",
-        "date": "Thu, 31 Dec 2026 06:15:50 -0500",
-        "url": "https://www.phoronix.com/news/ASUS-Aura-RGB-LED-Linux-7.5",
-        "source": "Phoronix",
-        "summary": "If you happen to have an ASUS ROG NVMe external enclosure like the ROG STRIX Arion, the \"asus-aura-scsi\" driver was merged for Linux 7.5 to allow controlling the RGB LED lighting with the device...",
-        "cve": []
-    },
-    {
-        "title": "GNU Hurd Achieves Booting In UEFI - Early Support Too For Booting From An NVMe SSD",
-        "date": "Wed, 30 Dec 2026 21:36:00 -0500",
-        "url": "https://www.phoronix.com/news/GNU-Hurd-NVMe-SSD-UEFI",
-        "source": "Phoronix",
-        "summary": "While it was only earlier today that the GNU Hurd Q3-2026 status report was published, hours later the Q4-2026 status report was publishes ahead of New Year's Eve. The major milestone this quarter is ",
-        "cve": []
-    },
-    {
-        "title": "Intel Graphics, NVIDIA Vera & Ryzen 9 9950X3D2 Topped 2026 For Linux Fans",
-        "date": "Wed, 30 Dec 2026 20:46:46 -0500",
-        "url": "https://www.phoronix.com/news/Top-Phoronix-Articles-2026",
-        "source": "Phoronix",
-        "summary": "So far this year on Phoronix were 229 original Linux hardware reviews / multi-page featured benchmark articles (a 230th still should be out tomorrow...) with a wide range of CPU, GPU, and other hardwa",
-        "cve": []
-    },
-    {
-        "title": "Box64 0.4.6 Released With Scalability Fixes, Better Non-4K Pagesize Handling",
-        "date": "Wed, 30 Dec 2026 19:05:06 -0500",
-        "url": "https://www.phoronix.com/news/Box64-0.4.6-Released",
-        "source": "Phoronix",
-        "summary": "Box64 is out with a year-end release for this user-space x86_64 emulator that works across ARM64, RISC-V 64-bit, and LoongArch Linux systems. Box64 is one of the leading options for those wanting to r",
         "cve": []
     }
 ]
