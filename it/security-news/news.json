@@ -80,6 +80,14 @@
         "cve": []
     },
     {
+        "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+        "date": "Sat, 02 Jan 2027 07:22:58 +0530",
+        "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+        "source": "The Hacker News",
+        "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report U",
+        "cve": []
+    },
+    {
         "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
         "date": "Fri, 01 Jan 2027 17:00:00 +0530",
         "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
@@ -152,11 +160,11 @@
         "cve": []
     },
     {
-        "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-        "date": "Thu, 31 Dec 2026 14:21:31 +0530",
-        "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-        "source": "The Hacker News",
-        "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.\n\nThe AI behemoth detected and successfully bloc",
+        "title": "Michelin Confirms Cybersecurity Incident, Isolates IT Systems as Services Face Disruption Risk",
+        "date": "Sat, 02 Jan 2027 03:29:43 +0000",
+        "url": "https://cybersecuritynews.com/michelin-cybersecurity-incident/",
+        "source": "CyberSecurityNews",
+        "summary": "Michelin confirmed on January 1, 2027, that a cybersecurity incident affected part of its IT systems. The French tire maker said its teams moved to isolate affected systems as soon as they detected th",
         "cve": []
     },
     {
@@ -229,14 +237,6 @@
         "url": "https://cybersecuritynews.com/android-post-quantum-secure/",
         "source": "CyberSecurityNews",
         "summary": "Google plans to bring quantum-resistant encryption to app connections on supported devices running Android 12 and later. The company is targeting January 2027 for a Google Play system update that will",
-        "cve": []
-    },
-    {
-        "title": "Hackers Pose as IT Support to Steal 43.8GB of Company Data in Just 80 Minutes",
-        "date": "Thu, 31 Dec 2026 12:20:15 +0000",
-        "url": "https://cybersecuritynews.com/hackers-pose-as-it-support/",
-        "source": "CyberSecurityNews",
-        "summary": "Hackers posing as IT support staff stole roughly 43.8 GB of company data in about 80 minutes during a Nov. 27, 2026, intrusion. They used Microsoft’s legitimate AzCopy utility to upload files to Azure",
         "cve": []
     },
     {
@@ -320,6 +320,14 @@
         "cve": []
     },
     {
+        "title": "Hackers Compromise ProjectDiscovery Nuclei Templates to Deploy Signed Credential Stealer Targeting Cloud Secrets",
+        "date": "Fri, 01 Jan 2027 20:15:36 +0000",
+        "url": "https://gbhackers.com/projectdiscovery-nuclei-attack/",
+        "source": "GBHackers",
+        "summary": "A pull request from an hour-old GitHub account ran code in the CI of projectdiscovery/nuclei-templates on 1 January 2027 and leaked a personal access token. The token was then used across ProjectDisco",
+        "cve": []
+    },
+    {
         "title": "Attackers Exploit Stolen Foxit Credentials to Infiltrate Customer Microsoft Entra ID Applications",
         "date": "Fri, 01 Jan 2027 17:42:29 +0000",
         "url": "https://gbhackers.com/stolen-foxit-credentials/",
@@ -389,14 +397,6 @@
         "url": "https://gbhackers.com/crypto-com-customer-transaction-data-at-risk/",
         "source": "GBHackers",
         "summary": "Crypto.com said transaction data belonging to its Exchange customers may have been affected by a security incident at ScyllaDB, one of its third-party service providers. In a statement attributed to C",
-        "cve": []
-    },
-    {
-        "title": "CISA Warns of 8 Actively Exploited Vulnerabilities in VMware, Trellix, and PaperCut",
-        "date": "Thu, 31 Dec 2026 11:52:14 +0000",
-        "url": "https://gbhackers.com/cisa-warns-vulnerabilities-in-vmware-trellix-and-papercut/",
-        "source": "GBHackers",
-        "summary": "The U.S. Cybersecurity and Infrastructure Security Agency added eight actively exploited vulnerabilities to its Known Exploited Vulnerabilities Catalog on December 30, 2026. The update covers four Pap",
         "cve": []
     }
 ]
